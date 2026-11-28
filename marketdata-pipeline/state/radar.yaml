@@ -1063,4 +1063,22 @@ rows:
   id: Z140
   status: offen
   added: '2026-11-21'
-updated: '2026-11-21T15:40:27+00:00'
+- date: '2027-01-27'
+  kat: 1
+  ereignis: Ablauf der am 2026-11-24 verlaengerten chinesischen Aussetzung von Artikel 2 der Bekanntmachung 46/2024 (Gallium, Germanium, Antimon, superharte Werkstoffe, strengere Endnutzungspruefung Graphit). MOFCOM-Mitteilung Nr. 59 von 2026, unterzeichnet 2026-11-23, veroeffentlicht 2026-11-24, wirksam ab 2026-11-28; ersetzt die Frist 2026-11-27 aus Bekanntmachung 72/2025. Gilt nur fuer Ausfuhren in die USA; das Verbot gegenueber US-Militaernutzern und die Lizenzpflicht bleiben in Kraft. Loeste das Falsifikat der These N11 aus (verworfen am 2026-11-28).
+  werte: MP, IFX.DE, Antimon- und Graphit-Lieferkette ausserhalb Chinas
+  wirkung: 'Fristenkalender, keine Richtungsaussage: die Zwei-Monats-Taktung haelt den Druck auf nicht-chinesische Kapazitaet aufrecht, ohne ihn auszuloesen. Als These unbrauchbar, weil die sauberen nicht-chinesischen Expressionen fuer Antimon und Graphit ueberwiegend an Munitionsnachfrage haengen und unter den Ethik-Ausschluss fallen. Nur als Termin fuehren.'
+  quelle: techtimes.com 2026-11-25 unter Berufung auf JBizNews (Notice No. 59 of 2026), Abruf 2026-11-28; MOFCOM-Primaertext nicht gegengelesen
+  id: Z141
+  status: offen
+  added: '2026-11-28'
+- date: '2026-11-29'
+  kat: 2
+  ereignis: OPEC+-Treffen zur Foerderpolitik 2027. Strittig sind die Maximalkapazitaetsschaetzungen, aus denen die kuenftigen Quoten abgeleitet werden; Irak und Kasachstan draengen auf hoehere Werte. Angelegt im Thesen-Lauf 2026-11-28 als Messpunkt fuer das Sofort-Falsifikat der These OEL (Brent-1D-Schluss unter 88 USD).
+  werte: BZ=F, VLO, MPC, XOM, PSX
+  wirkung: 'Angebotsseite: hoehere anerkannte Kapazitaeten begruenden hoehere Quoten 2027 und wirken preisdaempfend, ein Aufschub der Entscheidung wirkt stuetzend. Brent lag am Wochenschluss bei 90,84 USD und damit nur 3,13 % ueber der Falsifikat-Schwelle von OEL.'
+  quelle: wisevoter.com 2026-11-27 und sharetrader.com.au 2026-11-28, Abruf 2026-11-28; Uhrzeit und Format des Treffens nicht belegt
+  id: Z142
+  status: offen
+  added: '2026-11-28'
+updated: '2026-11-28T16:26:15+00:00'
