@@ -91,11 +91,44 @@
     }
   ],
   "reviews": {},
-  "kandidaten": [],
+  "kandidaten": [
+    {
+      "symbol": "UCG.MI",
+      "waehrung": "EUR",
+      "schluss": 76.94,
+      "r_eur_effektiv": 47.33,
+      "atr": 2.1037,
+      "atr_pct": 0.0273,
+      "stop_vorschlag": 73.7845,
+      "stop_vorschlag_eur": 73.78,
+      "schluss_eur": 76.94,
+      "stueck": 15,
+      "einsatz_eur": 1154.1,
+      "ext20_atr": 0.38,
+      "rang": 0.027341965561524836,
+      "zug": true
+    },
+    {
+      "symbol": "CFR.SW",
+      "waehrung": "CHF",
+      "schluss": 177.6,
+      "r_eur_effektiv": 43.01,
+      "atr": 5.2575,
+      "atr_pct": 0.0296,
+      "stop_vorschlag": 169.7137,
+      "stop_vorschlag_eur": 185.11,
+      "schluss_eur": 193.72,
+      "stueck": 5,
+      "einsatz_eur": 968.58,
+      "ext20_atr": 0.89,
+      "rang": 0.029603083028223526,
+      "zug": true
+    }
+  ],
   "sperre": null,
-  "stand": "2026-11-27",
-  "eurusd": 1.0972,
-  "aktualisiert": "2026-11-28T04:19+00:00",
+  "stand": "2026-12-01",
+  "eurusd": 1.0921,
+  "aktualisiert": "2026-12-01T11:16+00:00",
   "abgelehnt": [],
   "abgelehnt_abgeschlossen": [
     {
@@ -179,6 +212,6 @@
     "kapital_gebunden_eur": 0,
     "kapital_frei_eur": 12000
   },
-  "anzahl_zuege": 0,
-  "eurchf": 0.9155
+  "anzahl_zuege": 2,
+  "eurchf": 0.9168
 }
