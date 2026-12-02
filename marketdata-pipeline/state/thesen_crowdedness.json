@@ -1,5 +1,5 @@
 {
-  "aktualisiert": "2026-12-01T11:10+00:00",
+  "aktualisiert": "2026-12-02T13:52+00:00",
   "basis": {
     "fenster_tage": 30,
     "gate_feld": "rel_index_pp",
@@ -8,146 +8,146 @@
   },
   "thesen": {
     "OEL": {
-      "rel_index_pp": -11.46,
-      "mittelwert_pp": -14.56,
+      "rel_index_pp": -10.53,
+      "mittelwert_pp": -12.85,
       "n": 4,
       "n_rel": 4,
       "ausdruecke": [
         {
           "symbol": "VLO",
           "index": "^GSPC",
-          "move_pct": -15.02,
+          "move_pct": -12.07,
           "von": "2026-10-30",
-          "bis": "2026-11-30",
-          "index_move_pct": -3.1,
-          "rel_pp": -11.92
+          "bis": "2026-12-01",
+          "index_move_pct": -2.32,
+          "rel_pp": -9.75
         },
         {
           "symbol": "MPC",
           "index": "^GSPC",
-          "move_pct": -16.43,
+          "move_pct": -14.59,
           "von": "2026-10-30",
-          "bis": "2026-11-30",
-          "index_move_pct": -3.1,
-          "rel_pp": -13.33
+          "bis": "2026-12-01",
+          "index_move_pct": -2.32,
+          "rel_pp": -12.27
         },
         {
           "symbol": "XOM",
           "index": "^GSPC",
-          "move_pct": -13.75,
+          "move_pct": -13.43,
           "von": "2026-10-30",
-          "bis": "2026-11-30",
-          "index_move_pct": -3.1,
-          "rel_pp": -10.65
+          "bis": "2026-12-01",
+          "index_move_pct": -2.32,
+          "rel_pp": -11.11
         },
         {
           "symbol": "PSX",
           "index": "^GSPC",
-          "move_pct": -13.05,
+          "move_pct": -11.31,
           "von": "2026-10-30",
-          "bis": "2026-11-30",
-          "index_move_pct": -3.1,
-          "rel_pp": -9.95
+          "bis": "2026-12-01",
+          "index_move_pct": -2.32,
+          "rel_pp": -8.99
         }
       ],
       "fehler": [],
-      "gate_pp": -11.46,
+      "gate_pp": -10.53,
       "seit_katalysator": null
     },
     "STAHL": {
-      "rel_index_pp": -3.22,
-      "mittelwert_pp": -3.59,
+      "rel_index_pp": -7.42,
+      "mittelwert_pp": -7.47,
       "n": 3,
       "n_rel": 3,
       "ausdruecke": [
         {
           "symbol": "SZG.DE",
           "index": "^GDAXI",
-          "move_pct": 0.76,
-          "von": "2026-10-30",
-          "bis": "2026-12-01",
-          "index_move_pct": -0.97,
-          "rel_pp": 1.73
+          "move_pct": -5.94,
+          "von": "2026-11-02",
+          "bis": "2026-12-02",
+          "index_move_pct": -0.89,
+          "rel_pp": -5.05
         },
         {
           "symbol": "MT.AS",
           "index": "^STOXX50E",
-          "move_pct": 4.59,
-          "von": "2026-10-30",
-          "bis": "2026-12-01",
-          "index_move_pct": -0.08,
-          "rel_pp": 4.67
+          "move_pct": 1.59,
+          "von": "2026-11-02",
+          "bis": "2026-12-02",
+          "index_move_pct": 0.37,
+          "rel_pp": 1.22
         },
         {
           "symbol": "VOE.VI",
           "index": "^STOXX50E",
-          "move_pct": -16.13,
-          "von": "2026-10-30",
-          "bis": "2026-12-01",
-          "index_move_pct": -0.08,
-          "rel_pp": -16.05
+          "move_pct": -18.05,
+          "von": "2026-11-02",
+          "bis": "2026-12-02",
+          "index_move_pct": 0.37,
+          "rel_pp": -18.42
         }
       ],
       "fehler": [],
-      "gate_pp": -3.22,
+      "gate_pp": -7.42,
       "seit_katalysator": null
     },
     "N2": {
-      "rel_index_pp": -2.45,
-      "mittelwert_pp": -2.42,
+      "rel_index_pp": -7.66,
+      "mittelwert_pp": -6.66,
       "n": 1,
       "n_rel": 1,
       "ausdruecke": [
         {
           "symbol": "PSN.L",
           "index": "^FTSE",
-          "move_pct": -2.42,
-          "von": "2026-10-30",
-          "bis": "2026-12-01",
-          "index_move_pct": 0.03,
-          "rel_pp": -2.45
+          "move_pct": -6.66,
+          "von": "2026-11-02",
+          "bis": "2026-12-02",
+          "index_move_pct": 1.0,
+          "rel_pp": -7.66
         }
       ],
       "fehler": [],
-      "gate_pp": -2.45,
+      "gate_pp": -7.66,
       "seit_katalysator": null
     },
     "N3": {
-      "rel_index_pp": -2.66,
-      "mittelwert_pp": -4.34,
+      "rel_index_pp": -2.23,
+      "mittelwert_pp": -3.59,
       "n": 3,
       "n_rel": 3,
       "ausdruecke": [
         {
           "symbol": "ENR.DE",
           "index": "^GDAXI",
-          "move_pct": -0.41,
-          "von": "2026-10-30",
-          "bis": "2026-12-01",
-          "index_move_pct": -0.97,
-          "rel_pp": 0.56
+          "move_pct": -0.54,
+          "von": "2026-11-02",
+          "bis": "2026-12-02",
+          "index_move_pct": -0.89,
+          "rel_pp": 0.35
         },
         {
           "symbol": "SIE.DE",
           "index": "^GDAXI",
-          "move_pct": -3.09,
-          "von": "2026-10-30",
-          "bis": "2026-12-01",
-          "index_move_pct": -0.97,
-          "rel_pp": -2.12
+          "move_pct": -3.81,
+          "von": "2026-11-02",
+          "bis": "2026-12-02",
+          "index_move_pct": -0.89,
+          "rel_pp": -2.92
         },
         {
           "symbol": "GEV",
           "index": "^GSPC",
-          "move_pct": -9.51,
+          "move_pct": -6.43,
           "von": "2026-10-30",
-          "bis": "2026-11-30",
-          "index_move_pct": -3.1,
-          "rel_pp": -6.41
+          "bis": "2026-12-01",
+          "index_move_pct": -2.32,
+          "rel_pp": -4.11
         }
       ],
       "fehler": [],
-      "gate_pp": -2.66,
+      "gate_pp": -2.23,
       "seit_katalysator": null
     },
     "N5": {
@@ -163,279 +163,267 @@
       ]
     },
     "N7": {
-      "rel_index_pp": -6.81,
-      "mittelwert_pp": -9.91,
+      "rel_index_pp": -9.77,
+      "mittelwert_pp": -12.09,
       "n": 2,
       "n_rel": 2,
       "ausdruecke": [
         {
           "symbol": "UNH",
           "index": "^GSPC",
-          "move_pct": -12.74,
+          "move_pct": -13.85,
           "von": "2026-10-30",
-          "bis": "2026-11-30",
-          "index_move_pct": -3.1,
-          "rel_pp": -9.64
+          "bis": "2026-12-01",
+          "index_move_pct": -2.32,
+          "rel_pp": -11.53
         },
         {
           "symbol": "ELV",
           "index": "^GSPC",
-          "move_pct": -7.08,
+          "move_pct": -10.34,
           "von": "2026-10-30",
-          "bis": "2026-11-30",
-          "index_move_pct": -3.1,
-          "rel_pp": -3.98
+          "bis": "2026-12-01",
+          "index_move_pct": -2.32,
+          "rel_pp": -8.02
         }
       ],
       "fehler": [],
-      "gate_pp": -6.81,
+      "gate_pp": -9.77,
       "seit_katalysator": null
     },
     "N9": {
-      "rel_index_pp": -2.24,
-      "mittelwert_pp": -3.32,
+      "rel_index_pp": 1.18,
+      "mittelwert_pp": 0.66,
       "n": 3,
       "n_rel": 3,
       "ausdruecke": [
         {
           "symbol": "FLNC",
           "index": "^GSPC",
-          "move_pct": -7.87,
+          "move_pct": 2.1,
           "von": "2026-10-30",
-          "bis": "2026-11-30",
-          "index_move_pct": -3.1,
-          "rel_pp": -4.77
+          "bis": "2026-12-01",
+          "index_move_pct": -2.32,
+          "rel_pp": 4.42
         },
         {
           "symbol": "ENEL.MI",
           "index": "^STOXX50E",
-          "move_pct": 5.26,
-          "von": "2026-10-30",
-          "bis": "2026-12-01",
-          "index_move_pct": -0.08,
-          "rel_pp": 5.34
+          "move_pct": 5.4,
+          "von": "2026-11-02",
+          "bis": "2026-12-02",
+          "index_move_pct": 0.37,
+          "rel_pp": 5.03
         },
         {
           "symbol": "A2A.MI",
           "index": "^STOXX50E",
-          "move_pct": -7.36,
-          "von": "2026-10-30",
-          "bis": "2026-12-01",
-          "index_move_pct": -0.08,
-          "rel_pp": -7.28
+          "move_pct": -5.53,
+          "von": "2026-11-02",
+          "bis": "2026-12-02",
+          "index_move_pct": 0.37,
+          "rel_pp": -5.9
         }
       ],
       "fehler": [],
-      "gate_pp": -2.24,
+      "gate_pp": 1.18,
       "seit_katalysator": null
     },
     "TDIP": {
-      "rel_index_pp": -6.74,
-      "mittelwert_pp": -9.84,
+      "rel_index_pp": -5.46,
+      "mittelwert_pp": -7.78,
       "n": 1,
       "n_rel": 1,
       "ausdruecke": [
         {
           "symbol": "XLK",
           "index": "^GSPC",
-          "move_pct": -9.84,
+          "move_pct": -7.78,
           "von": "2026-10-30",
-          "bis": "2026-11-30",
-          "index_move_pct": -3.1,
-          "rel_pp": -6.74
+          "bis": "2026-12-01",
+          "index_move_pct": -2.32,
+          "rel_pp": -5.46
         }
       ],
       "fehler": [],
-      "gate_pp": -6.74,
-      "seit_katalysator": {
-        "datum": "2026-11-18",
-        "ereignis": "PANW Q1 FY2027 - GELIEFERT (Lauf 2026-11-28 geprueft): Umsatz +39 % auf 3,44 Mrd. USD, NGS ARR +66 %, Jahresguidance angehoben",
-        "rel_index_pp": -1.49,
-        "mittelwert_pp": -1.2,
-        "n": 1
-      }
+      "gate_pp": -5.46,
+      "seit_katalysator": null
     },
     "KZT": {
-      "rel_index_pp": -19.14,
-      "mittelwert_pp": -22.24,
+      "rel_index_pp": -19.16,
+      "mittelwert_pp": -21.48,
       "n": 4,
       "n_rel": 4,
       "ausdruecke": [
         {
           "symbol": "BTC-EUR",
           "index": "^GSPC",
-          "move_pct": -19.79,
-          "von": "2026-11-01",
-          "bis": "2026-12-01",
-          "index_move_pct": -3.1,
-          "rel_pp": -16.69
+          "move_pct": -19.59,
+          "von": "2026-11-02",
+          "bis": "2026-12-02",
+          "index_move_pct": -2.32,
+          "rel_pp": -17.27
         },
         {
           "symbol": "ETH-EUR",
           "index": "^GSPC",
-          "move_pct": -22.8,
-          "von": "2026-11-01",
-          "bis": "2026-12-01",
-          "index_move_pct": -3.1,
-          "rel_pp": -19.7
+          "move_pct": -23.06,
+          "von": "2026-11-02",
+          "bis": "2026-12-02",
+          "index_move_pct": -2.32,
+          "rel_pp": -20.74
         },
         {
           "symbol": "HYPE32196-USD",
           "index": "^GSPC",
-          "move_pct": -19.73,
-          "von": "2026-11-01",
-          "bis": "2026-12-01",
-          "index_move_pct": -3.1,
-          "rel_pp": -16.63
+          "move_pct": -20.48,
+          "von": "2026-11-02",
+          "bis": "2026-12-02",
+          "index_move_pct": -2.32,
+          "rel_pp": -18.16
         },
         {
           "symbol": "AAVE-USD",
           "index": "^GSPC",
-          "move_pct": -26.64,
-          "von": "2026-11-01",
-          "bis": "2026-12-01",
-          "index_move_pct": -3.1,
-          "rel_pp": -23.54
+          "move_pct": -22.79,
+          "von": "2026-11-02",
+          "bis": "2026-12-02",
+          "index_move_pct": -2.32,
+          "rel_pp": -20.47
         }
       ],
       "fehler": [],
-      "gate_pp": -19.14,
-      "seit_katalysator": {
-        "datum": "2026-11-26",
-        "ereignis": "Ethereum Go/No-Go fuer den Hoodi-Testnet-Fork von Glamsterdam - vergangen; Wirkung auf den Korb seit dem Termin rel_index_pp -1,21 PP (thesen_crowdedness.json 2026-11-28), Ergebnis selbst in diesem Lauf nicht recherchiert",
-        "rel_index_pp": 3.28,
-        "mittelwert_pp": 5.53,
-        "n": 4
-      }
+      "gate_pp": -19.16,
+      "seit_katalysator": null
     },
     "NLOW": {
-      "rel_index_pp": -2.01,
-      "mittelwert_pp": -2.09,
+      "rel_index_pp": -1.92,
+      "mittelwert_pp": -1.55,
       "n": 3,
       "n_rel": 3,
       "ausdruecke": [
         {
           "symbol": "VWS.CO",
           "index": "^STOXX50E",
-          "move_pct": -7.27,
-          "von": "2026-10-30",
-          "bis": "2026-12-01",
-          "index_move_pct": -0.08,
-          "rel_pp": -7.19
+          "move_pct": -4.01,
+          "von": "2026-11-02",
+          "bis": "2026-12-02",
+          "index_move_pct": 0.37,
+          "rel_pp": -4.38
         },
         {
           "symbol": "PRY.MI",
           "index": "^STOXX50E",
-          "move_pct": -2.36,
-          "von": "2026-10-30",
-          "bis": "2026-12-01",
-          "index_move_pct": -0.08,
-          "rel_pp": -2.28
+          "move_pct": -2.97,
+          "von": "2026-11-02",
+          "bis": "2026-12-02",
+          "index_move_pct": 0.37,
+          "rel_pp": -3.34
         },
         {
           "symbol": "NEX.PA",
           "index": "^STOXX50E",
-          "move_pct": 3.37,
-          "von": "2026-10-30",
-          "bis": "2026-12-01",
-          "index_move_pct": -0.08,
-          "rel_pp": 3.45
+          "move_pct": 2.32,
+          "von": "2026-11-02",
+          "bis": "2026-12-02",
+          "index_move_pct": 0.37,
+          "rel_pp": 1.95
         }
       ],
       "fehler": [],
-      "gate_pp": -2.01,
+      "gate_pp": -1.92,
       "seit_katalysator": null
     },
     "LUABS": {
-      "rel_index_pp": 1.46,
-      "mittelwert_pp": -1.64,
+      "rel_index_pp": 7.26,
+      "mittelwert_pp": 4.95,
       "n": 2,
       "n_rel": 2,
       "ausdruecke": [
         {
           "symbol": "QNT",
           "index": "^GSPC",
-          "move_pct": 9.97,
+          "move_pct": 16.7,
           "von": "2026-10-30",
-          "bis": "2026-11-30",
-          "index_move_pct": -3.1,
-          "rel_pp": 13.07
+          "bis": "2026-12-01",
+          "index_move_pct": -2.32,
+          "rel_pp": 19.02
         },
         {
           "symbol": "INIO",
           "index": "^GSPC",
-          "move_pct": -13.25,
+          "move_pct": -6.81,
           "von": "2026-10-30",
-          "bis": "2026-11-30",
-          "index_move_pct": -3.1,
-          "rel_pp": -10.15
+          "bis": "2026-12-01",
+          "index_move_pct": -2.32,
+          "rel_pp": -4.49
         }
       ],
       "fehler": [],
-      "gate_pp": 1.46,
+      "gate_pp": 7.26,
       "seit_katalysator": null
     },
     "DESOL": {
-      "rel_index_pp": 10.15,
-      "mittelwert_pp": 9.18,
+      "rel_index_pp": 9.41,
+      "mittelwert_pp": 8.52,
       "n": 1,
       "n_rel": 1,
       "ausdruecke": [
         {
           "symbol": "S92.DE",
           "index": "^GDAXI",
-          "move_pct": 9.18,
-          "von": "2026-10-30",
-          "bis": "2026-12-01",
-          "index_move_pct": -0.97,
-          "rel_pp": 10.15
+          "move_pct": 8.52,
+          "von": "2026-11-02",
+          "bis": "2026-12-02",
+          "index_move_pct": -0.89,
+          "rel_pp": 9.41
         }
       ],
       "fehler": [],
-      "gate_pp": 10.15,
+      "gate_pp": 9.41,
       "seit_katalysator": null
     },
     "FRTB": {
-      "rel_index_pp": 5.7,
-      "mittelwert_pp": 5.33,
+      "rel_index_pp": 6.4,
+      "mittelwert_pp": 6.35,
       "n": 3,
       "n_rel": 3,
       "ausdruecke": [
         {
           "symbol": "DBK.DE",
           "index": "^GDAXI",
-          "move_pct": 2.58,
-          "von": "2026-10-30",
-          "bis": "2026-12-01",
-          "index_move_pct": -0.97,
-          "rel_pp": 3.55
+          "move_pct": 2.97,
+          "von": "2026-11-02",
+          "bis": "2026-12-02",
+          "index_move_pct": -0.89,
+          "rel_pp": 3.86
         },
         {
           "symbol": "BNP.PA",
           "index": "^STOXX50E",
-          "move_pct": 8.13,
-          "von": "2026-10-30",
-          "bis": "2026-12-01",
-          "index_move_pct": -0.08,
-          "rel_pp": 8.21
+          "move_pct": 9.29,
+          "von": "2026-11-02",
+          "bis": "2026-12-02",
+          "index_move_pct": 0.37,
+          "rel_pp": 8.92
         },
         {
           "symbol": "UCG.MI",
           "index": "^STOXX50E",
-          "move_pct": 5.27,
-          "von": "2026-10-30",
-          "bis": "2026-12-01",
-          "index_move_pct": -0.08,
-          "rel_pp": 5.35
+          "move_pct": 6.79,
+          "von": "2026-11-02",
+          "bis": "2026-12-02",
+          "index_move_pct": 0.37,
+          "rel_pp": 6.42
         }
       ],
       "fehler": [],
-      "gate_pp": 5.7,
+      "gate_pp": 6.4,
       "seit_katalysator": null
     },
     "MASCH": {
-      "rel_index_pp": -0.64,
-      "mittelwert_pp": -0.67,
+      "rel_index_pp": -0.77,
+      "mittelwert_pp": -0.08,
       "n": 2,
       "n_rel": 2,
       "ausdruecke": [
@@ -443,81 +431,81 @@
           "symbol": "ITRK.L",
           "index": "^FTSE",
           "move_pct": -0.51,
-          "von": "2026-10-30",
-          "bis": "2026-12-01",
-          "index_move_pct": 0.03,
-          "rel_pp": -0.54
+          "von": "2026-11-02",
+          "bis": "2026-12-02",
+          "index_move_pct": 1.0,
+          "rel_pp": -1.51
         },
         {
           "symbol": "SGSN.SW",
           "index": "^STOXX50E",
-          "move_pct": -0.82,
-          "von": "2026-10-30",
-          "bis": "2026-12-01",
-          "index_move_pct": -0.08,
-          "rel_pp": -0.74
+          "move_pct": 0.34,
+          "von": "2026-11-02",
+          "bis": "2026-12-02",
+          "index_move_pct": 0.37,
+          "rel_pp": -0.03
         }
       ],
       "fehler": [],
-      "gate_pp": -0.64,
+      "gate_pp": -0.77,
       "seit_katalysator": null
     },
     "BATPA": {
-      "rel_index_pp": -8.08,
-      "mittelwert_pp": -10.11,
+      "rel_index_pp": -8.68,
+      "mittelwert_pp": -10.28,
       "n": 2,
       "n_rel": 2,
       "ausdruecke": [
         {
           "symbol": "373220.KS",
           "index": "^GSPC",
-          "move_pct": -10.29,
-          "von": "2026-10-30",
-          "bis": "2026-12-01",
-          "index_move_pct": -3.1,
-          "rel_pp": -7.19
+          "move_pct": -10.25,
+          "von": "2026-11-02",
+          "bis": "2026-12-02",
+          "index_move_pct": -2.32,
+          "rel_pp": -7.93
         },
         {
           "symbol": "SAP.DE",
           "index": "^GDAXI",
-          "move_pct": -9.94,
-          "von": "2026-10-30",
-          "bis": "2026-12-01",
-          "index_move_pct": -0.97,
-          "rel_pp": -8.97
+          "move_pct": -10.31,
+          "von": "2026-11-02",
+          "bis": "2026-12-02",
+          "index_move_pct": -0.89,
+          "rel_pp": -9.42
         }
       ],
       "fehler": [],
-      "gate_pp": -8.08,
+      "gate_pp": -8.68,
       "seit_katalysator": null
     },
     "EUDR": {
-      "rel_index_pp": -0.83,
-      "mittelwert_pp": -0.91,
+      "rel_index_pp": -1.12,
+      "mittelwert_pp": -0.75,
       "n": 2,
       "n_rel": 2,
       "ausdruecke": [
         {
           "symbol": "NESN.SW",
           "index": "^STOXX50E",
-          "move_pct": 1.3,
-          "von": "2026-10-30",
-          "bis": "2026-12-01",
-          "index_move_pct": -0.08,
-          "rel_pp": 1.38
+          "move_pct": 2.92,
+          "von": "2026-11-02",
+          "bis": "2026-12-02",
+          "index_move_pct": 0.37,
+          "rel_pp": 2.55
         },
         {
           "symbol": "UPM.HE",
           "index": "^STOXX50E",
-          "move_pct": -3.13,
-          "von": "2026-10-30",
-          "bis": "2026-12-01",
-          "index_move_pct": -0.08,
-          "rel_pp": -3.05
+          "move_pct": -4.42,
+          "von": "2026-11-02",
+          "bis": "2026-12-02",
+          "index_move_pct": 0.37,
+          "rel_pp": -4.79
         }
       ],
       "fehler": [],
-      "gate_pp": -0.83,
+      "gate_pp": -1.12,
       "seit_katalysator": null
     }
   }

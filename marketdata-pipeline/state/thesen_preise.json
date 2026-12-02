@@ -1,46 +1,46 @@
 {
-  "aktualisiert": "2026-12-01T11:10+00:00",
+  "aktualisiert": "2026-12-02T13:52+00:00",
   "thesen": {
     "TDIP": {
       "XLK": {
-        "datum": "2026-11-30",
-        "schluss": 161.85,
+        "datum": "2026-12-01",
+        "schluss": 165.54,
         "hoch_52w": 202.0,
-        "abstand_hoch_pct": -19.88,
+        "abstand_hoch_pct": -18.05,
         "preis_falsifikat": {
           "op": "<",
           "level": 131.3,
           "erreicht": false,
-          "abstand_pct": 23.27,
+          "abstand_pct": 26.08,
           "erstmals": null
         },
         "einstieg": {
           "op": "<",
           "level": 161.6,
           "erreicht": false,
-          "abstand_pct": 0.15,
+          "abstand_pct": 2.44,
           "erstmals": null
         }
       }
     },
     "KZT": {
       "BTC-EUR": {
-        "datum": "2026-12-01",
-        "schluss": 56244.8281,
+        "datum": "2026-12-02",
+        "schluss": 55085.0898,
         "hoch_52w": 76833.4297,
-        "abstand_hoch_pct": -26.8,
+        "abstand_hoch_pct": -28.31,
         "preis_falsifikat": {
           "op": "<",
           "level": 46000.0,
           "erreicht": false,
-          "abstand_pct": 22.27,
+          "abstand_pct": 19.75,
           "erstmals": null
         },
         "einstieg": {
           "op": "<",
           "level": 60000.0,
           "erreicht": true,
-          "abstand_pct": -6.26,
+          "abstand_pct": -8.19,
           "erstmals": "2026-11-21"
         }
       }
