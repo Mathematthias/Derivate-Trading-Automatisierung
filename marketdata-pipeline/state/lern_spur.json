@@ -1,6 +1,24 @@
 {
   "version": "LS-2 2026-11-07",
-  "positionen": [],
+  "positionen": [
+    {
+      "symbol": "UCG.MI",
+      "waehrung": "EUR",
+      "einstieg_datum": "2026-12-02",
+      "einstieg_kurs": 79.01,
+      "einstieg_eur": 79.01,
+      "stueck": 15,
+      "einsatz_eur": 1185.15,
+      "stop_initial": 73.7845,
+      "stop": 73.7845,
+      "checkliste": {
+        "score": "6/7",
+        "doc": "trading/Lern-Kandidaten_2026-12-02.md"
+      },
+      "stop_platz": "Xetra",
+      "notiz": "Fill 15 x 79,01 EUR (User 2026-12-02, Mittag), ISIN IT0005239360, Journal #27 AV. Handelsplatz und Gebuehr nicht genannt: Annahme gettex, Gebuehr 0,00 (Volumen >= 500 EUR). Signal 2026-12-01 aus dem verspaeteten Lauf 2026-12-01T11:15Z auf einem Intraday-Balken (Job-Schluss 76,94; echter Schluss Borsa 78,02). Stop = Job-Vorschlag 73,7845 EUR (1,5 ATR unter 76,94); vom echten Schluss waere er 74,86 EUR - Entscheidung User offen, bis dahin gilt der Job-Wert. Kreuz EMA20/EMA50 nur auf dividendenbereinigten Kursen (Zwischendividende 3,0034 EUR ex 2026-11-23), auf Rohkursen (TradingView) noch kein Kreuz - fuer das Review nach Trade 5 vorgemerkt. Anfangsrisiko (79,01 - 73,7845) x 15 = 78,38 EUR = 1,57 x r_eur 50 (Plan 47,33 EUR). Stop auf Xetra (EUR-Regel 2026-11-11), nach dem ersten Nachzug auf gettex. Lern-Trade 4 von 20."
+    }
+  ],
   "abgeschlossen": [
     {
       "symbol": "NDX1.DE",
