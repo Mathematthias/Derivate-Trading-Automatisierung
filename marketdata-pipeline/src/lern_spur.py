@@ -78,6 +78,27 @@ def waehrung(sym: str) -> str:
     return "EUR"
 
 
+# Bugfix 2026-12-02 (User): Der GitHub-Cron 22:50 UTC lief 3-13 h zu spaet, am 2026-12-01 um 11:15 UTC
+# mitten im europaeischen Handel. yfinance lieferte unfertige Tagesbalken (UCG.MI 76,94 statt Schluss
+# 78,02), Stops hingen am Mittagskurs, US-Werte fielen wegen des fehlenden Tagesbalkens ganz heraus.
+# Seit 2026-12-02 startet cron-job.org den Job; dieser Schutz haelt die Regel auch bei verspaeteten oder
+# manuellen Laeufen auf Schlusskursen: Ein Balken von heute (Boersenzeit) gilt erst nach Schluss + Puffer.
+BOERSENSCHLUSS = {"EUR": ("Europe/Berlin", 17, 45), "CHF": ("Europe/Zurich", 17, 40),
+                  "USD": ("America/New_York", 16, 15)}
+
+
+def ohne_offenen_balken(sym: str, d: pd.DataFrame, jetzt: datetime) -> pd.DataFrame:
+    """Letzten Tagesbalken verwerfen, solange die Heimatboerse heute noch nicht geschlossen hat."""
+    from zoneinfo import ZoneInfo
+    if d.empty:
+        return d
+    tz, h, m = BOERSENSCHLUSS.get(waehrung(sym), BOERSENSCHLUSS["USD"])
+    lokal = jetzt.astimezone(ZoneInfo(tz))
+    letzter = pd.Timestamp(d.index[-1]).date()
+    offen = letzter > lokal.date() or (letzter == lokal.date() and (lokal.hour, lokal.minute) < (h, m))
+    return d.iloc[:-1] if offen else d
+
+
 def fx_kurs(w: str, fx) -> float:
     """Einheiten Fremdwaehrung je EUR. fx: dict {"USD": .., "CHF": ..} oder (alt) float = EURUSD."""
     if w == "EUR":
@@ -383,6 +404,8 @@ def main(argv: Optional[list[str]] = None) -> int:
         "version": cfg["version"], "positionen": [], "abgeschlossen": [], "reviews": {}}
     pos_syms = [p["symbol"] for p in st.get("positionen", []) + st.get("abgelehnt", [])]
     daten = _lade(sorted(set(syms) | set(pos_syms)))
+    jetzt = datetime.now(timezone.utc)
+    daten = {s: ohne_offenen_balken(s, d, jetzt) for s, d in daten.items()}   # Bugfix 2026-12-02
     import yfinance as yf
     fx_usd: dict[str, float] = {}
     for w, tick, ersatz in (("USD", "EURUSD=X", 1.10), ("CHF", "EURCHF=X", 0.94)):
