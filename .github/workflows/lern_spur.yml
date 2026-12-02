@@ -5,9 +5,10 @@ name: Lern-Spur LS-1 (Frueh-Stack-Scanner + Chandelier-Stops)
 # Laeuft Mo-Fr nach US-Schluss: Signale des Tages, neue Stops fuer offene Lern-Trades,
 # Review-Sperre. Regel: src/lern_spur.py, config/lern_spur.yaml. Zustand: state/lern_spur.json.
 
+# Trigger seit 2026-12-02 (User): cron-job.org -> workflow_dispatch via PAT, Mo-Fr 23:15 Berlin,
+# wie alle anderen Jobs. KEIN `on: schedule` mehr: Der GitHub-Cron lief 3-13 h zu spaet, am 2026-12-01
+# um 11:15 UTC mitten im Handel (Intraday-Balken als Schluss). PAT-Renewal: auch diesen Header pflegen.
 on:
-  schedule:
-    - cron: '50 22 * * 1-5'
   workflow_dispatch:
 
 permissions:

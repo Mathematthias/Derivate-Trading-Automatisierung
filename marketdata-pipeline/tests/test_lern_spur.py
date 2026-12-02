@@ -229,3 +229,31 @@ def test_papier_laufender_alteintrag_unveraendert():
          "geprueft_bis": "2026-11-06", "handelstage": 0}
     q = ls.papier_update(p, _papier_df(), cfg)
     assert q["einstieg_kurs"] == 100.0 and q["handelstage"] == 2 and "signal_datum" not in q
+
+
+def test_offener_balken_wird_verworfen():
+    """Bugfix 2026-12-02: Lauf um 12:15 Berlin darf den unfertigen Tagesbalken nicht als Schluss nehmen."""
+    from datetime import datetime, timezone
+    idx = pd.to_datetime(["2026-11-27", "2026-11-30", "2026-12-01"])
+    d = pd.DataFrame({"Close": [77.0, 76.24, 76.94]}, index=idx)
+    mittag = datetime(2026, 12, 1, 11, 15, tzinfo=timezone.utc)        # 12:15 Berlin, 06:15 New York
+    assert ls.ohne_offenen_balken("UCG.MI", d, mittag).index[-1].date().isoformat() == "2026-11-30"
+    assert ls.ohne_offenen_balken("CFR.SW", d, mittag).index[-1].date().isoformat() == "2026-11-30"
+    assert ls.ohne_offenen_balken("WFC", d, mittag).index[-1].date().isoformat() == "2026-11-30"
+    abend = datetime(2026, 12, 1, 22, 15, tzinfo=timezone.utc)         # 23:15 Berlin, 17:15 New York
+    for s in ("UCG.MI", "CFR.SW", "WFC"):
+        assert len(ls.ohne_offenen_balken(s, d, abend)) == 3
+    nach_eu = datetime(2026, 12, 1, 17, 0, tzinfo=timezone.utc)        # 18:00 Berlin, 12:00 New York
+    assert len(ls.ohne_offenen_balken("UCG.MI", d, nach_eu)) == 3
+    assert len(ls.ohne_offenen_balken("WFC", d, nach_eu)) == 2
+
+
+def test_offener_balken_wochenende_und_sommerzeit():
+    from datetime import datetime, timezone
+    idx = pd.to_datetime(["2026-07-02", "2026-07-03"])                 # Freitag
+    d = pd.DataFrame({"Close": [1.0, 2.0]}, index=idx)
+    samstag = datetime(2026, 7, 4, 9, 0, tzinfo=timezone.utc)
+    assert len(ls.ohne_offenen_balken("SAP.DE", d, samstag)) == 2
+    # Sommerzeit: 17:30 Berlin = 15:30 UTC, Xetra noch nicht fertig (Puffer bis 17:45)
+    assert len(ls.ohne_offenen_balken("SAP.DE", d, datetime(2026, 7, 3, 15, 30, tzinfo=timezone.utc))) == 1
+    assert len(ls.ohne_offenen_balken("SAP.DE", d, datetime(2026, 7, 3, 15, 50, tzinfo=timezone.utc))) == 2
