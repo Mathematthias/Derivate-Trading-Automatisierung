@@ -780,7 +780,7 @@ thesen:
         risiko_annahme: XLK ~168,91 USD beim Fill (Schluss 2026-11-10), Abstand zum Preis-Falsifikat 22,3 %
 - id: KZT
   titel: Krypto-Zyklustief (Korb BTC, ETH, HYPE, AAVE), getrennte Krypto-Karte
-  verdikt: freigabe
+  verdikt: spielen
   korb_budget_pct: null
   crowdedness_pp: -17.84
   re_check: '2026-12-12'
@@ -810,6 +810,10 @@ thesen:
     verdikt: freigabe
     crowdedness_pp: -17.84
     source: thesen-lauf
+  - date: '2026-12-03'
+    verdikt: spielen
+    crowdedness_pp: -20.55
+    source: chat
   spur: krypto
   budget_r: 2
   r_eur: 1000
@@ -891,6 +895,60 @@ thesen:
         punkt: Vehikel handelbar und ethisch zulaessig
         status: ja
         text: Kraken Spot; HYPE/EUR-Paar vor dem Kauf pruefen. Kein Ruestungsbezug.
+    position:
+      datum: '2026-12-02'
+      vehikel: Kraken Spot (Instant-Kaeufe) BTC, ETH, HYPE, AAVE
+      zuordnung: 'User 2026-12-03 im Chat: "Die Kryptokaeufe gehen auf die KZT-Karte" - Kaeufe vom 2026-12-02/03. HYPE-Kauf vom 2026-11-03 (vor der Karte) nicht zugeordnet.'
+      betrag_eur: 7081.0
+      gebuehr_eur: 0.0
+      gebuehr_annahme: Instant-Kauf, keine Gebuehr ausgewiesen (Spread im Kurs)
+      journal: Krypto §23 Nr. 37-42 (Trading_Journal_20261203a)
+      fills:
+      - datum: '2026-12-02'
+        zeit_utc: '14:10'
+        coin: BTC
+        menge: 0.0365
+        betrag_eur: 2000.0
+        kurs_eur: 54794.52
+      - datum: '2026-12-02'
+        zeit_utc: '23:14'
+        coin: AAVE
+        menge: 11.3734
+        betrag_eur: 1000.0
+        kurs_eur: 87.92
+      - datum: '2026-12-02'
+        zeit_utc: '23:22'
+        coin: ETH
+        menge: 0.9887
+        betrag_eur: 1500.0
+        kurs_eur: 1517.14
+      - datum: '2026-12-03'
+        zeit_utc: 09:53
+        coin: BTC
+        menge: 0.0118
+        betrag_eur: 581.0
+        kurs_eur: 49237.29
+      - datum: '2026-12-03'
+        zeit_utc: '12:12'
+        coin: HYPE
+        menge: 28.0938
+        betrag_eur: 1500.0
+        kurs_eur: 53.39
+      - datum: '2026-12-03'
+        zeit_utc: '12:14'
+        coin: BTC
+        menge: 0.0105
+        betrag_eur: 500.0
+        kurs_eur: 47619.05
+      je_coin_eur:
+        BTC: 3081.0
+        ETH: 1500.0
+        HYPE: 1500.0
+        AAVE: 1000.0
+      risiko_eur: 1068.0
+      risiko_annahme: Kartenformel je Kauf (Korbverlust 23,0 % x BTC-Abstand bis 46.000 / 17,69 %) mit dem BTC-EUR-Kurs zum Kaufzeitpunkt (Crypto.com BTC_EUR bzw. aus dem Fill), Summe rund 1.068 EUR = 1,07 R von 2 R. Mengen laut Kraken-Ledger-PDF auf 4 Stellen gerundet.
+      tranche: Tranche 1 (Risiko ~1 R). Betrag 7.081 EUR liegt ueber der Formelgroesse vom 2026-11-28 (4.766 EUR), weil die Kaeufe vom 2026-12-03 nahe am Preis-Falsifikat wenig Risiko tragen. Tranche 2 erst bei BTC-EUR-Schluss ueber der SMA200. Deckel-Frage aus der Notiz durch den Kauf nicht ausdruecklich entschieden.
+      stand_2026_12_03: BTC-EUR 47.796 (12:28 UTC, Tagestief 47.000), 3,8 % ueber dem Preis-Falsifikat 46.000. Korb ~6.604 EUR (-477 EUR); bei Ausloesung am Falsifikat nach Formel zusaetzlich ~-323 EUR, zusammen ~-0,8 R.
 - id: NLOW
   titel: Niederlande IJmuiden Ver Gamma-A und Gamma-B - 2 GW Offshore-Wind-Ausschreibung
   verdikt: beobachten
