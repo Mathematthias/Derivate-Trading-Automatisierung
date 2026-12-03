@@ -49,6 +49,30 @@
       "r_offen": 0.24,
       "geprueft_bis": "2026-12-03",
       "abgesichert": false
+    },
+    {
+      "symbol": "NSC",
+      "waehrung": "USD",
+      "einstieg_datum": "2026-12-03",
+      "einstieg_kurs": 338.535,
+      "einstieg_eur": 312.85,
+      "stueck": 3,
+      "einsatz_eur": 938.55,
+      "stop_initial": 327.2379,
+      "stop": 327.2379,
+      "stop_eur": 301.78,
+      "checkliste": {
+        "score": "5/7",
+        "doc": "trading/Lern-Kandidaten_2026-12-03.md"
+      },
+      "stop_platz": "gettex",
+      "notiz": "Fill 3 x 312,85 EUR (User 2026-12-03, Abendcheck-Chat), ISIN US6558441084, Journal #29 AV. Handelsplatz und Gebuehr nicht genannt: Annahme gettex, Gebuehr 0,00 (Volumen 938,55 EUR >= 500). einstieg_kurs = 312,85 x EURUSD 1,0821 (Digest 2026-12-03 18:04, Annahme) = 338.5350 USD. Job-Vorschlag 4 Stk, gekauft 3 (Abweichung User, Grund nicht genannt). Signal 2026-12-02 aus dem Lauf 2026-12-02T22:16Z auf Schlusskursen (Schluss 338,26 USD, ATR 7,3481). Stop = Job-Vorschlag 327,2379 USD = 301,78 EUR (EURUSD 1,0844); zum Fill-Kurs 1,0821 waeren es 302,41 EUR, Abweichung 0,21 % < 0,3 %, keine Anpassung noetig. Stop auf gettex (USD-Regel 2026-11-11). Anfangsrisiko (einstieg - stop_initial) x 3 / 1,0821 = 31.32 EUR (Plan 4 Stk 40,66 EUR). Uebernahmeziel UNP (Deal 1 UNP + 88,82 USD bar), fuer das Review nach Trade 5 vorgemerkt: gehoeren Uebernahmeziele ins Universum? Lern-Trade 6 von 20.",
+      "stop_beruehrt": false,
+      "hoechster_schluss": 338.26,
+      "handelstage": 0,
+      "zeitausstieg_faellig": false,
+      "geprueft_bis": "2026-12-02",
+      "abgesichert": false
     }
   ],
   "abgeschlossen": [
@@ -156,7 +180,8 @@
       "einsatz_eur": 1974.25,
       "ext20_atr": 0.95,
       "rang": 0.010677153409722438,
-      "zug": true
+      "zug": false,
+      "grund": "Budget"
     },
     {
       "symbol": "RWE.DE",
@@ -308,15 +333,15 @@
   ],
   "budget": {
     "budget_r": 3.0,
-    "risiko_offen_r": 2.0,
-    "risiko_frei_r": 1.0,
+    "risiko_offen_r": 3.0,
+    "risiko_frei_r": 0.0,
     "budget_eur": 150.0,
-    "risiko_offen_eur": 108.23,
-    "risiko_frei_eur": 50.0,
+    "risiko_offen_eur": 139.56,
+    "risiko_frei_eur": 0.0,
     "kapital_eur": 12000,
-    "kapital_gebunden_eur": 2162.15,
-    "kapital_frei_eur": 9837.85
+    "kapital_gebunden_eur": 3100.7,
+    "kapital_frei_eur": 8899.3
   },
-  "anzahl_zuege": 1,
+  "anzahl_zuege": 0,
   "eurchf": 0.9208
 }
