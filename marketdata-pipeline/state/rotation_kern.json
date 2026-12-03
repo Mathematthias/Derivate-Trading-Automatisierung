@@ -101,7 +101,9 @@
         "isin": "IE00BWBXM831"
       }
     ],
-    "umgesetzt": false
+    "umgesetzt": true,
+    "umgesetzt_am": "2026-12-03",
+    "notiz": "User 2026-12-03 (Chat nach Morning Check): \"Kern-Rotation umgesetzt\". Signal 2026-11-30 = viermal halten, keine Order, keine Fills, Bestand XLE/XLV/XLP/XLB unveraendert."
   },
   "vorschau": {
     "datum": "2026-12-02",
