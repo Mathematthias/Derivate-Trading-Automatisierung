@@ -19,10 +19,10 @@
       "notiz": "Fill 15 x 79,01 EUR (User 2026-12-02, Mittag), ISIN IT0005239360, Journal #27 AV. Handelsplatz und Gebuehr nicht genannt: Annahme gettex, Gebuehr 0,00 (Volumen >= 500 EUR). Signal 2026-12-01 aus dem verspaeteten Lauf 2026-12-01T11:15Z auf einem Intraday-Balken (Job-Schluss 76,94; echter Schluss Borsa 78,02). Stop = Job-Vorschlag 73,7845 EUR (1,5 ATR unter 76,94); vom echten Schluss waere er 74,86 EUR - Entscheidung User offen, bis dahin gilt der Job-Wert. Kreuz EMA20/EMA50 nur auf dividendenbereinigten Kursen (Zwischendividende 3,0034 EUR ex 2026-11-23), auf Rohkursen (TradingView) noch kein Kreuz - fuer das Review nach Trade 5 vorgemerkt. Anfangsrisiko (79,01 - 73,7845) x 15 = 78,38 EUR = 1,57 x r_eur 50 (Plan 47,33 EUR). Stop auf Xetra (EUR-Regel 2026-11-11), nach dem ersten Nachzug auf gettex. Lern-Trade 4 von 20. || STOP AUF SCHLUSSKURS-BASIS 2026-12-02 (User): 74,86 EUR hart im Broker (Xetra) gesetzt = echter Schluss 01.12. 78,02 - 1,5 x ATR 2,1037 (Job-ATR). Ersetzt den Job-Vorschlag 73,7845 (Intraday-Balken, verspaeteter Lauf). Bugfix-Logik, keine Regelaenderung. Anfangsrisiko neu (79,01 - 74,8645) x 15 = 62,18 EUR.",
       "stop_beruehrt": false,
       "hoechster_schluss": 80.24,
-      "handelstage": 1,
+      "handelstage": 2,
       "zeitausstieg_faellig": false,
-      "r_offen": -0.18,
-      "geprueft_bis": "2026-12-03",
+      "r_offen": -0.29,
+      "geprueft_bis": "2026-12-04",
       "abgesichert": false
     },
     {
@@ -35,7 +35,7 @@
       "einsatz_eur": 977.0,
       "stop_initial": 171.1325,
       "stop": 171.1325,
-      "stop_eur": 185.86,
+      "stop_eur": 185.5,
       "checkliste": {
         "score": "5/7",
         "doc": "trading/Lern-Kandidaten_2026-12-02.md"
@@ -44,10 +44,10 @@
       "notiz": "Fill 5 x 195,40 EUR (User 2026-12-02), ISIN CH0210483332, Journal #28 AV. Handelsplatz und Gebuehr nicht genannt: Annahme gettex, Gebuehr 0,00 (Volumen 977 EUR >= 500). einstieg_kurs = 195,40 x EURCHF 0,9192 (Digest 2026-12-02 08:03, Annahme) = 179.6117 CHF. Signal 2026-12-01 aus dem verspaeteten Lauf 2026-12-01T11:15Z auf einem Intraday-Balken (Job-Schluss 177,60; echter Schluss 179,10). Stop = Job-Vorschlag 169,7137 CHF = 184,63 EUR auf gettex (CHF-Regel 2026-11-11); vom echten Schluss waere er 171,13 CHF = 186,18 EUR - Entscheidung User offen, bis dahin gilt der Job-Wert. Kreuz EMA20/EMA50 nur auf dividendenbereinigten Kursen (Dividende CHF 3,30 + 1,00 im September), unbereinigt (Digest) noch kein Kreuz - fuer das Review nach Trade 5 vorgemerkt. Anfangsrisiko (einstieg - stop_initial) x 5 / 0,9192 = 53.84 EUR (Plan 43,01 EUR). Einzige CHF-Position (Deckel 1). Lern-Trade 5 von 20. || STOP AUF SCHLUSSKURS-BASIS 2026-12-02 (User): 186,18 EUR hart im Broker (gettex) gesetzt = 171,1325 CHF = echter Schluss 01.12. 179,10 - 1,5 x ATR 5,3117 (Digest-ATR). Ersetzt den Job-Vorschlag 169,7137 CHF (Intraday-Balken). Bugfix-Logik, keine Regelaenderung. Anfangsrisiko neu (179,6117 - 171,1325) x 5 / 0,9192 = 46,12 EUR.",
       "stop_beruehrt": false,
       "hoechster_schluss": 181.65,
-      "handelstage": 1,
+      "handelstage": 2,
       "zeitausstieg_faellig": false,
-      "r_offen": 0.24,
-      "geprueft_bis": "2026-12-03",
+      "r_offen": -0.3,
+      "geprueft_bis": "2026-12-04",
       "abgesichert": false
     },
     {
@@ -60,7 +60,7 @@
       "einsatz_eur": 938.55,
       "stop_initial": 327.2379,
       "stop": 327.2379,
-      "stop_eur": 301.78,
+      "stop_eur": 302.17,
       "checkliste": {
         "score": "5/7",
         "doc": "trading/Lern-Kandidaten_2026-12-03.md"
@@ -68,11 +68,12 @@
       "stop_platz": "gettex",
       "notiz": "Fill 3 x 312,85 EUR (User 2026-12-03, Abendcheck-Chat), ISIN US6558441084, Journal #29 AV. Handelsplatz und Gebuehr nicht genannt: Annahme gettex, Gebuehr 0,00 (Volumen 938,55 EUR >= 500). einstieg_kurs = 312,85 x EURUSD 1,0821 (Digest 2026-12-03 18:04, Annahme) = 338.5350 USD. Job-Vorschlag 4 Stk, gekauft 3 (Abweichung User, Grund nicht genannt). Signal 2026-12-02 aus dem Lauf 2026-12-02T22:16Z auf Schlusskursen (Schluss 338,26 USD, ATR 7,3481). Stop = Job-Vorschlag 327,2379 USD = 301,78 EUR (EURUSD 1,0844); zum Fill-Kurs 1,0821 waeren es 302,41 EUR, Abweichung 0,21 % < 0,3 %, keine Anpassung noetig. Stop auf gettex (USD-Regel 2026-11-11). Anfangsrisiko (einstieg - stop_initial) x 3 / 1,0821 = 31.32 EUR (Plan 4 Stk 40,66 EUR). Uebernahmeziel UNP (Deal 1 UNP + 88,82 USD bar), fuer das Review nach Trade 5 vorgemerkt: gehoeren Uebernahmeziele ins Universum? Lern-Trade 6 von 20.",
       "stop_beruehrt": false,
-      "hoechster_schluss": 338.26,
-      "handelstage": 0,
+      "hoechster_schluss": 338.91,
+      "handelstage": 1,
       "zeitausstieg_faellig": false,
-      "geprueft_bis": "2026-12-02",
-      "abgesichert": false
+      "geprueft_bis": "2026-12-04",
+      "abgesichert": false,
+      "r_offen": 0.03
     }
   ],
   "abgeschlossen": [
@@ -167,78 +168,27 @@
   "reviews": {},
   "kandidaten": [
     {
-      "symbol": "DHER.DE",
+      "symbol": "F3C.DE",
       "waehrung": "EUR",
-      "schluss": 37.25,
-      "r_eur_effektiv": 31.62,
-      "atr": 0.3977,
-      "atr_pct": 0.0107,
-      "stop_vorschlag": 36.6534,
-      "stop_vorschlag_eur": 36.65,
-      "schluss_eur": 37.25,
-      "stueck": 53,
-      "einsatz_eur": 1974.25,
-      "ext20_atr": 0.95,
-      "rang": 0.010677153409722438,
-      "zug": false,
-      "grund": "Budget"
-    },
-    {
-      "symbol": "RWE.DE",
-      "waehrung": "EUR",
-      "schluss": 60.88,
-      "r_eur_effektiv": 49.92,
-      "atr": 1.3311,
-      "atr_pct": 0.0219,
-      "stop_vorschlag": 58.8833,
-      "stop_vorschlag_eur": 58.88,
-      "schluss_eur": 60.88,
-      "stueck": 25,
-      "einsatz_eur": 1522.0,
-      "ext20_atr": 2.05,
-      "rang": 0.021864565122168653,
-      "zug": false,
-      "grund": "Budget"
-    },
-    {
-      "symbol": "BMY",
-      "waehrung": "USD",
-      "schluss": 63.13,
-      "r_eur_effektiv": 48.3,
-      "atr": 1.6587,
-      "atr_pct": 0.0263,
-      "stop_vorschlag": 60.6419,
-      "stop_vorschlag_eur": 56.06,
-      "schluss_eur": 58.36,
-      "stueck": 21,
-      "einsatz_eur": 1225.64,
-      "ext20_atr": 0.87,
-      "rang": 0.026274656538120618,
-      "zug": false,
-      "grund": "Budget"
-    },
-    {
-      "symbol": "DTG.DE",
-      "waehrung": "EUR",
-      "schluss": 45.75,
-      "r_eur_effektiv": 49.63,
-      "atr": 1.2727,
-      "atr_pct": 0.0278,
-      "stop_vorschlag": 43.841,
-      "stop_vorschlag_eur": 43.84,
-      "schluss_eur": 45.75,
-      "stueck": 26,
-      "einsatz_eur": 1189.5,
-      "ext20_atr": 2.69,
-      "rang": 0.027817843629500624,
+      "schluss": 21.45,
+      "r_eur_effektiv": 49.97,
+      "atr": 0.7932,
+      "atr_pct": 0.037,
+      "stop_vorschlag": 20.2602,
+      "stop_vorschlag_eur": 20.26,
+      "schluss_eur": 21.45,
+      "stueck": 42,
+      "einsatz_eur": 900.9,
+      "ext20_atr": 2.98,
+      "rang": 0.03697869835626887,
       "zug": false,
       "grund": "Budget"
     }
   ],
   "sperre": null,
-  "stand": "2026-12-03",
-  "eurusd": 1.0817,
-  "aktualisiert": "2026-12-03T22:16+00:00",
+  "stand": "2026-12-04",
+  "eurusd": 1.083,
+  "aktualisiert": "2026-12-04T22:16+00:00",
   "abgelehnt": [
     {
       "symbol": "HAG.DE",
@@ -255,9 +205,9 @@
       "notiz": "Veto 2026-12-02 (User), als Papier-Trade weiterfuehren. Signal 2026-12-02 aus dem Lauf 2026-12-02T22:16Z auf Schlusskursen (Schluss 88.88, Stop 83.5995, ATR 3.5204, 9 Stk geplant). Signal hatte kein zug (grund Budget). Erstmals im Testlauf 13:49Z auf Mittagskursen gesehen (88,80). Blockiert kein Budget. Ethik-Ausschluss in tickers_tier_a.yaml nicht beauftragt, beim User nachgefragt.",
       "signal_datum": "2026-12-02",
       "signal_kurs": 88.88,
-      "geprueft_bis": "2026-12-03",
-      "hoechster_schluss": 91.8,
-      "handelstage": 0
+      "geprueft_bis": "2026-12-04",
+      "hoechster_schluss": 91.94,
+      "handelstage": 1
     }
   ],
   "abgelehnt_abgeschlossen": [
@@ -336,12 +286,12 @@
     "risiko_offen_r": 3.0,
     "risiko_frei_r": 0.0,
     "budget_eur": 150.0,
-    "risiko_offen_eur": 139.56,
+    "risiko_offen_eur": 139.43,
     "risiko_frei_eur": 0.0,
     "kapital_eur": 12000,
     "kapital_gebunden_eur": 3100.7,
     "kapital_frei_eur": 8899.3
   },
   "anzahl_zuege": 0,
-  "eurchf": 0.9208
+  "eurchf": 0.9226
 }
