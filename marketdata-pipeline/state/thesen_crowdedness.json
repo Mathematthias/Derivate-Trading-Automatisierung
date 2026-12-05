@@ -1,5 +1,5 @@
 {
-  "aktualisiert": "2026-12-04T22:05+00:00",
+  "aktualisiert": "2026-12-05T22:05+00:00",
   "basis": {
     "fenster_tage": 30,
     "gate_feld": "rel_index_pp",
@@ -248,64 +248,11 @@
       "fehler": [],
       "gate_pp": -3.8,
       "seit_katalysator": {
-        "datum": "2026-12-01",
-        "ereignis": "CRWD Q3 - naechster Messpunkt",
-        "rel_index_pp": -1.41,
-        "mittelwert_pp": -2.86,
+        "datum": "2026-11-23",
+        "ereignis": "CRWD Q3 FY2027 - GELIEFERT, vom 2026-12-01 vorgezogen (Lauf 2026-12-05 geprueft): Umsatz 1,58 Mrd. USD +28 %, Ending ARR 6,26 Mrd. +27 %, Rekord-Net-New-ARR 419,2 Mio., Jahresguidance angehoben, dazu Zscaler-Uebernahme in Aktien rund 43,9 Mrd. USD",
+        "rel_index_pp": -1.8,
+        "mittelwert_pp": -0.97,
         "n": 1
-      }
-    },
-    "KZT": {
-      "rel_index_pp": -28.35,
-      "mittelwert_pp": -33.44,
-      "n": 4,
-      "n_rel": 4,
-      "ausdruecke": [
-        {
-          "symbol": "BTC-EUR",
-          "index": "^GSPC",
-          "move_pct": -37.52,
-          "von": "2026-11-04",
-          "bis": "2026-12-04",
-          "index_move_pct": -5.09,
-          "rel_pp": -32.43
-        },
-        {
-          "symbol": "ETH-EUR",
-          "index": "^GSPC",
-          "move_pct": -35.47,
-          "von": "2026-11-04",
-          "bis": "2026-12-04",
-          "index_move_pct": -5.09,
-          "rel_pp": -30.38
-        },
-        {
-          "symbol": "HYPE32196-USD",
-          "index": "^GSPC",
-          "move_pct": -25.57,
-          "von": "2026-11-04",
-          "bis": "2026-12-04",
-          "index_move_pct": -5.09,
-          "rel_pp": -20.48
-        },
-        {
-          "symbol": "AAVE-USD",
-          "index": "^GSPC",
-          "move_pct": -35.19,
-          "von": "2026-11-04",
-          "bis": "2026-12-04",
-          "index_move_pct": -5.09,
-          "rel_pp": -30.1
-        }
-      ],
-      "fehler": [],
-      "gate_pp": -28.35,
-      "seit_katalysator": {
-        "datum": "2026-12-02",
-        "ereignis": "Halving-Regel S8 (nur Rechenlogik, kein Ereignis)",
-        "rel_index_pp": -8.14,
-        "mittelwert_pp": -9.55,
-        "n": 4
       }
     },
     "NLOW": {
@@ -492,8 +439,8 @@
       "seit_katalysator": null
     },
     "EUDR": {
-      "rel_index_pp": 1.06,
-      "mittelwert_pp": 0.04,
+      "rel_index_pp": -0.55,
+      "mittelwert_pp": -1.57,
       "n": 2,
       "n_rel": 2,
       "ausdruecke": [
@@ -509,15 +456,140 @@
         {
           "symbol": "UPM.HE",
           "index": "^STOXX50E",
-          "move_pct": -2.76,
-          "von": "2026-11-03",
-          "bis": "2026-12-03",
+          "move_pct": -5.98,
+          "von": "2026-11-04",
+          "bis": "2026-12-04",
           "index_move_pct": -1.02,
-          "rel_pp": -1.74
+          "rel_pp": -4.96
         }
       ],
       "fehler": [],
-      "gate_pp": 1.06,
+      "gate_pp": -0.55,
+      "seit_katalysator": null
+    },
+    "HFKW": {
+      "rel_index_pp": -6.58,
+      "mittelwert_pp": -9.63,
+      "n": 2,
+      "n_rel": 2,
+      "ausdruecke": [
+        {
+          "symbol": "NIBE-B.ST",
+          "index": "^GSPC",
+          "move_pct": -1.66,
+          "von": "2026-11-04",
+          "bis": "2026-12-04",
+          "index_move_pct": -5.09,
+          "rel_pp": 3.43
+        },
+        {
+          "symbol": "ARIS.MI",
+          "index": "^STOXX50E",
+          "move_pct": -17.61,
+          "von": "2026-11-04",
+          "bis": "2026-12-04",
+          "index_move_pct": -1.02,
+          "rel_pp": -16.59
+        }
+      ],
+      "fehler": [],
+      "gate_pp": -6.58,
+      "seit_katalysator": null
+    },
+    "UKCBM": {
+      "rel_index_pp": 5.42,
+      "mittelwert_pp": 1.37,
+      "n": 3,
+      "n_rel": 3,
+      "ausdruecke": [
+        {
+          "symbol": "CRH",
+          "index": "^GSPC",
+          "move_pct": -2.76,
+          "von": "2026-11-04",
+          "bis": "2026-12-04",
+          "index_move_pct": -5.09,
+          "rel_pp": 2.33
+        },
+        {
+          "symbol": "HEI.DE",
+          "index": "^GDAXI",
+          "move_pct": 10.52,
+          "von": "2026-11-04",
+          "bis": "2026-12-04",
+          "index_move_pct": -1.97,
+          "rel_pp": 12.49
+        },
+        {
+          "symbol": "NHY.OL",
+          "index": "^GSPC",
+          "move_pct": -3.65,
+          "von": "2026-11-04",
+          "bis": "2026-12-04",
+          "index_move_pct": -5.09,
+          "rel_pp": 1.44
+        }
+      ],
+      "fehler": [],
+      "gate_pp": 5.42,
+      "seit_katalysator": null
+    },
+    "LNGEU": {
+      "rel_index_pp": 11.67,
+      "mittelwert_pp": 6.58,
+      "n": 2,
+      "n_rel": 2,
+      "ausdruecke": [
+        {
+          "symbol": "LNG",
+          "index": "^GSPC",
+          "move_pct": 11.16,
+          "von": "2026-11-04",
+          "bis": "2026-12-04",
+          "index_move_pct": -5.09,
+          "rel_pp": 16.25
+        },
+        {
+          "symbol": "VG",
+          "index": "^GSPC",
+          "move_pct": 2.0,
+          "von": "2026-11-04",
+          "bis": "2026-12-04",
+          "index_move_pct": -5.09,
+          "rel_pp": 7.09
+        }
+      ],
+      "fehler": [],
+      "gate_pp": 11.67,
+      "seit_katalysator": null
+    },
+    "METH": {
+      "rel_index_pp": -1.29,
+      "mittelwert_pp": -1.12,
+      "n": 2,
+      "n_rel": 2,
+      "ausdruecke": [
+        {
+          "symbol": "TTE.PA",
+          "index": "^STOXX50E",
+          "move_pct": -1.25,
+          "von": "2026-11-04",
+          "bis": "2026-12-04",
+          "index_move_pct": -1.02,
+          "rel_pp": -0.23
+        },
+        {
+          "symbol": "SHEL.L",
+          "index": "^FTSE",
+          "move_pct": -1.0,
+          "von": "2026-11-04",
+          "bis": "2026-12-04",
+          "index_move_pct": 1.36,
+          "rel_pp": -2.36
+        }
+      ],
+      "fehler": [],
+      "gate_pp": -1.29,
       "seit_katalysator": null
     }
   }
