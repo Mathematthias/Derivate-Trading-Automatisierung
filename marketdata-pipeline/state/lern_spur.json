@@ -35,7 +35,7 @@
       "einsatz_eur": 977.0,
       "stop_initial": 171.1325,
       "stop": 171.1325,
-      "stop_eur": 185.5,
+      "stop_eur": 185.39,
       "checkliste": {
         "score": "5/7",
         "doc": "trading/Lern-Kandidaten_2026-12-02.md"
@@ -60,7 +60,7 @@
       "einsatz_eur": 938.55,
       "stop_initial": 327.2379,
       "stop": 327.2379,
-      "stop_eur": 302.17,
+      "stop_eur": 302.63,
       "checkliste": {
         "score": "5/7",
         "doc": "trading/Lern-Kandidaten_2026-12-03.md"
@@ -187,8 +187,8 @@
   ],
   "sperre": null,
   "stand": "2026-12-04",
-  "eurusd": 1.083,
-  "aktualisiert": "2026-12-04T22:16+00:00",
+  "eurusd": 1.0813,
+  "aktualisiert": "2026-12-05T22:16+00:00",
   "abgelehnt": [
     {
       "symbol": "HAG.DE",
@@ -286,12 +286,12 @@
     "risiko_offen_r": 3.0,
     "risiko_frei_r": 0.0,
     "budget_eur": 150.0,
-    "risiko_offen_eur": 139.43,
+    "risiko_offen_eur": 139.45,
     "risiko_frei_eur": 0.0,
     "kapital_eur": 12000,
     "kapital_gebunden_eur": 3100.7,
     "kapital_frei_eur": 8899.3
   },
   "anzahl_zuege": 0,
-  "eurchf": 0.9226
+  "eurchf": 0.9231
 }
