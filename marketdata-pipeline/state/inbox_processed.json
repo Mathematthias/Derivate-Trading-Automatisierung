@@ -319,6 +319,14 @@
   "status": "ok",
   "verworfen": 0
  },
+ "1X-EbvH8RqXRBwc2zd41AxfGdG1KQCDr3": {
+  "actions": 22,
+  "at": "2026-12-05T16:39:04+00:00",
+  "name": "INBOX-thesen-lauf-20261205-0904.json",
+  "source": "thesen-lauf",
+  "status": "ok",
+  "verworfen": 0
+ },
  "1X7N14fLRnI1PAJmMLPBZIvPQxuReqCw5": {
   "actions": 2,
   "at": "2026-10-28T12:59:55+00:00",

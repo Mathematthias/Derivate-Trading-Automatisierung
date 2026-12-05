@@ -1081,4 +1081,22 @@ rows:
   id: Z142
   status: offen
   added: '2026-11-28'
-updated: '2026-11-28T16:26:15+00:00'
+- date: '2026-12-09'
+  kat: 4
+  ereignis: NVDA 10-Q Q3 FY2027 - Ablauf der Fuenf-Tage-Verlaengerung nach Rule 12b-25; NT 10-Q am 2026-12-04 eingereicht mit material weaknesses in der ICFR, entzogener Verlaesslichkeit des PwC-ICFR-Berichts und Board-Untersuchung von Jen-Hsun Huang
+  werte: NVDA, XLK, QQQ, SMH
+  wirkung: 'Falsifikat-relevant fuer die Karte TDIP: das 10-Q ist der erste Ort, an dem eine SEC-Untersuchung mit Umsatzbezug, ein Restatement oder eine Umsatz-korrektur stehen koennte - genau die drei Ausloeser des dritten Falsifikat-Teils. Das NT 10-Q selbst nennt keine SEC-Untersuchung und sagt ausdruecklich, die material weaknesses haetten zu keiner Falschdarstellung fruehrer Abschluesse gefuehrt. Datum ist eigene Herleitung aus Rule 12b-25 (fuenf Kalendertage fuer ein 10-Q), nicht aus der Einreichung zitiert.'
+  quelle: NT 10-Q NVIDIA Corp, Form 12b-25, Periode zum 2026-10-25, EDGAR-Annahme 2026-12-04; Volltext ueber stocktitan.net gelesen, sec.gov-Original in dieser Umgebung nicht abrufbar. Abruf 2026-12-05.
+  id: Z143
+  status: offen
+  added: '2026-12-05'
+- date: '2026-12-22'
+  kat: 2
+  ereignis: 'StromVKG 2. Gebotstermin: Ablauf der Authentifizierungsfrist (eine Woche vor der Gebotsfrist 2026-12-29 24:00); Ausschreibungsvolumen 3.840,031 MW rL, Hoechstwert 244.000 EUR je MW rL und Jahr, Verpflichtungszeitraum 15 Jahre'
+  werte: ENR.DE, SIE.DE, GEV, RWE.DE, UN01.DE
+  quelle: bundesnetzagentur.de/1119730, woertlich 'Die Authentifizierung ist bis einschliesslich zum 22. Dezember 2026 (eine Woche vor Gebotstermin) moeglich'. Abruf 2026-12-05.
+  wirkung: 'Harte Vorstufe zur Gebotsfrist und erster beobachtbarer Hinweis auf die Teilnehmerzahl der zweiten Runde; relevant fuer N3. Erste Runde am 2026-11-03: 4.500 rMW ausgeschrieben, 41 Gebote ueber 11.958 rMW, 11 Zuschlaege ueber 5.159,969 rMW zu mengengewichtet 155.296 EUR je rMW und Jahr. Ein Zuschlags- oder Bekanntgabetermin fuer Runde 2 ist nicht publiziert.'
+  id: Z144
+  status: offen
+  added: '2026-12-05'
+updated: '2026-12-05T16:39:04+00:00'
