@@ -59,6 +59,10 @@ krypto:
   SOL-EUR:    "SOL-EUR"
   BNB-EUR:    "BNB-EUR"
   BAT-EUR:    "BAT-EUR"      # ggf. dünn auf Yahoo, fallback BAT-USD beobachten
+  # KZT-Korb (Kraken Spot, User 2026-12-08): USD-Ticker, weil auf Yahoo im Thesen-Job
+  # nachweislich lieferbar; EUR-Wert im Check ueber EURUSD=X.
+  HYPE-USD:   "HYPE32196-USD"
+  AAVE-USD:   "AAVE-USD"
 
 # ============================================================
 # OFFENE POSITIONEN — Underlying-Ticker

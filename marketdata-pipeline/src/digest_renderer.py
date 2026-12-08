@@ -107,7 +107,7 @@ def _assert_schema(digest: dict) -> None:
 MACRO_HEADER_SYMBOLS: tuple[str, ...] = (
     "^GDAXI", "^MDAXI", "^SDAXI", "^TECDAX", "^STOXX50E",
     "^GSPC", "^IXIC", "^DJI", "^RUT", "^N225", "^HSI", "^FTSE", "^VIX",
-    "BTC-EUR", "ETH-EUR", "SOL-EUR", "BNB-EUR",
+    "BTC-EUR", "ETH-EUR", "SOL-EUR", "BNB-EUR", "HYPE32196-USD", "AAVE-USD",
     "EURUSD=X", "USDJPY=X", "EURGBP=X",
     "GC=F", "SI=F", "HG=F", "CL=F", "BZ=F", "NG=F",
 )
