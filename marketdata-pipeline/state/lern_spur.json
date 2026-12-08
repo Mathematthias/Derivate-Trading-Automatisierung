@@ -26,31 +26,6 @@
       "abgesichert": false
     },
     {
-      "symbol": "CFR.SW",
-      "waehrung": "CHF",
-      "einstieg_datum": "2026-12-02",
-      "einstieg_kurs": 179.6117,
-      "einstieg_eur": 195.4,
-      "stueck": 5,
-      "einsatz_eur": 977.0,
-      "stop_initial": 171.1325,
-      "stop": 171.1325,
-      "stop_eur": 184.78,
-      "checkliste": {
-        "score": "5/7",
-        "doc": "trading/Lern-Kandidaten_2026-12-02.md"
-      },
-      "stop_platz": "gettex",
-      "notiz": "Fill 5 x 195,40 EUR (User 2026-12-02), ISIN CH0210483332, Journal #28 AV. Handelsplatz und Gebuehr nicht genannt: Annahme gettex, Gebuehr 0,00 (Volumen 977 EUR >= 500). einstieg_kurs = 195,40 x EURCHF 0,9192 (Digest 2026-12-02 08:03, Annahme) = 179.6117 CHF. Signal 2026-12-01 aus dem verspaeteten Lauf 2026-12-01T11:15Z auf einem Intraday-Balken (Job-Schluss 177,60; echter Schluss 179,10). Stop = Job-Vorschlag 169,7137 CHF = 184,63 EUR auf gettex (CHF-Regel 2026-11-11); vom echten Schluss waere er 171,13 CHF = 186,18 EUR - Entscheidung User offen, bis dahin gilt der Job-Wert. Kreuz EMA20/EMA50 nur auf dividendenbereinigten Kursen (Dividende CHF 3,30 + 1,00 im September), unbereinigt (Digest) noch kein Kreuz - fuer das Review nach Trade 5 vorgemerkt. Anfangsrisiko (einstieg - stop_initial) x 5 / 0,9192 = 53.84 EUR (Plan 43,01 EUR). Einzige CHF-Position (Deckel 1). Lern-Trade 5 von 20. || STOP AUF SCHLUSSKURS-BASIS 2026-12-02 (User): 186,18 EUR hart im Broker (gettex) gesetzt = 171,1325 CHF = echter Schluss 01.12. 179,10 - 1,5 x ATR 5,3117 (Digest-ATR). Ersetzt den Job-Vorschlag 169,7137 CHF (Intraday-Balken). Bugfix-Logik, keine Regelaenderung. Anfangsrisiko neu (179,6117 - 171,1325) x 5 / 0,9192 = 46,12 EUR. || STOP NACHGEZOGEN IN EUR 2026-12-08 (User, Chat nach Morning Check: \"Die Stops sind scharf\"): Broker-Stop 184,78 EUR auf gettex = stop_eur des Jobs (Stand 2026-12-07, EURCHF 0,9262; 171,1325 CHF unveraendert). Vorher 186,18 EUR (2026-12-02). Aenderung gegen Vortag 185,80 EUR = -0,55 % > 0,3 %, reine Waehrungsanpassung, keine Lockerung in CHF.",
-      "stop_beruehrt": false,
-      "hoechster_schluss": 181.65,
-      "handelstage": 3,
-      "zeitausstieg_faellig": false,
-      "r_offen": -0.56,
-      "geprueft_bis": "2026-12-07",
-      "abgesichert": false
-    },
-    {
       "symbol": "NSC",
       "waehrung": "USD",
       "einstieg_datum": "2026-12-03",
@@ -163,6 +138,36 @@
       "ausstieg_eur": 73.97,
       "grund_ausstieg": "stop",
       "r": -0.96
+    },
+    {
+      "symbol": "CFR.SW",
+      "waehrung": "CHF",
+      "einstieg_datum": "2026-12-02",
+      "einstieg_kurs": 179.6117,
+      "einstieg_eur": 195.4,
+      "stueck": 5,
+      "einsatz_eur": 977.0,
+      "stop_initial": 171.1325,
+      "stop": 171.1325,
+      "stop_eur": 184.78,
+      "checkliste": {
+        "score": "5/7",
+        "doc": "trading/Lern-Kandidaten_2026-12-02.md"
+      },
+      "stop_platz": "gettex",
+      "notiz": "Fill 5 x 195,40 EUR (User 2026-12-02), ISIN CH0210483332, Journal #28 AV. Handelsplatz und Gebuehr nicht genannt: Annahme gettex, Gebuehr 0,00 (Volumen 977 EUR >= 500). einstieg_kurs = 195,40 x EURCHF 0,9192 (Digest 2026-12-02 08:03, Annahme) = 179.6117 CHF. Signal 2026-12-01 aus dem verspaeteten Lauf 2026-12-01T11:15Z auf einem Intraday-Balken (Job-Schluss 177,60; echter Schluss 179,10). Stop = Job-Vorschlag 169,7137 CHF = 184,63 EUR auf gettex (CHF-Regel 2026-11-11); vom echten Schluss waere er 171,13 CHF = 186,18 EUR - Entscheidung User offen, bis dahin gilt der Job-Wert. Kreuz EMA20/EMA50 nur auf dividendenbereinigten Kursen (Dividende CHF 3,30 + 1,00 im September), unbereinigt (Digest) noch kein Kreuz - fuer das Review nach Trade 5 vorgemerkt. Anfangsrisiko (einstieg - stop_initial) x 5 / 0,9192 = 53.84 EUR (Plan 43,01 EUR). Einzige CHF-Position (Deckel 1). Lern-Trade 5 von 20. || STOP AUF SCHLUSSKURS-BASIS 2026-12-02 (User): 186,18 EUR hart im Broker (gettex) gesetzt = 171,1325 CHF = echter Schluss 01.12. 179,10 - 1,5 x ATR 5,3117 (Digest-ATR). Ersetzt den Job-Vorschlag 169,7137 CHF (Intraday-Balken). Bugfix-Logik, keine Regelaenderung. Anfangsrisiko neu (179,6117 - 171,1325) x 5 / 0,9192 = 46,12 EUR. || STOP NACHGEZOGEN IN EUR 2026-12-08 (User, Chat nach Morning Check: \"Die Stops sind scharf\"): Broker-Stop 184,78 EUR auf gettex = stop_eur des Jobs (Stand 2026-12-07, EURCHF 0,9262; 171,1325 CHF unveraendert). Vorher 186,18 EUR (2026-12-02). Aenderung gegen Vortag 185,80 EUR = -0,55 % > 0,3 %, reine Waehrungsanpassung, keine Lockerung in CHF. || KORREKTUR 2026-12-08: Der Nachzug auf 184,78 EUR war beim Ausloesen noch NICHT im Broker (User: \"Stop ausgeloest weil ich den noch nicht nachgezogen hatte\"); es galt weiter 186,18 EUR. || VERKAUF 2026-12-08 (User): 5 x 186,05 EUR, alter gettex-Stop 186,18 EUR ausgeloest, Gebuehr 0,00 (Annahme gettex, Volumen 930,25 EUR >= 500), Erloes 930,25 EUR, Journal #28 AV zu schliessen. ausstieg_kurs = 186,05 x EURCHF 0,9274 (Digest 2026-12-08 08:03, Annahme) = 172,5428 CHF, also UEBER dem Regel-Stop 171,1325 CHF: regelgemaess waere die Position offen, daher grund_ausstieg fehler (Ausfuehrung: EUR-Stop nach FX-Bewegung nicht nachgezogen), Klassifikation analog NDX1 #22. G/V 930,25 - 977,00 = -46.75 EUR / Anfangsrisiko 46.12 EUR = -1.01 R, davon Slippage unter Broker-Stop (186,18 - 186,05) x 5 = 0,65 EUR = 0,01 R. Fuer das Review nach Trade 5: zweiter Ausfuehrungsfehler mit FX-/Handelsplatz-Bezug (vgl. NDX1 #22, WFC).",
+      "stop_beruehrt": false,
+      "hoechster_schluss": 181.65,
+      "handelstage": 3,
+      "zeitausstieg_faellig": false,
+      "r_offen": -0.56,
+      "geprueft_bis": "2026-12-07",
+      "abgesichert": false,
+      "ausstieg_datum": "2026-12-08",
+      "ausstieg_kurs": 172.5428,
+      "ausstieg_eur": 186.05,
+      "grund_ausstieg": "fehler",
+      "r": -1.01
     }
   ],
   "reviews": {},
