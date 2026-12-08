@@ -41,7 +41,7 @@
         "doc": "trading/Lern-Kandidaten_2026-12-02.md"
       },
       "stop_platz": "gettex",
-      "notiz": "Fill 5 x 195,40 EUR (User 2026-12-02), ISIN CH0210483332, Journal #28 AV. Handelsplatz und Gebuehr nicht genannt: Annahme gettex, Gebuehr 0,00 (Volumen 977 EUR >= 500). einstieg_kurs = 195,40 x EURCHF 0,9192 (Digest 2026-12-02 08:03, Annahme) = 179.6117 CHF. Signal 2026-12-01 aus dem verspaeteten Lauf 2026-12-01T11:15Z auf einem Intraday-Balken (Job-Schluss 177,60; echter Schluss 179,10). Stop = Job-Vorschlag 169,7137 CHF = 184,63 EUR auf gettex (CHF-Regel 2026-11-11); vom echten Schluss waere er 171,13 CHF = 186,18 EUR - Entscheidung User offen, bis dahin gilt der Job-Wert. Kreuz EMA20/EMA50 nur auf dividendenbereinigten Kursen (Dividende CHF 3,30 + 1,00 im September), unbereinigt (Digest) noch kein Kreuz - fuer das Review nach Trade 5 vorgemerkt. Anfangsrisiko (einstieg - stop_initial) x 5 / 0,9192 = 53.84 EUR (Plan 43,01 EUR). Einzige CHF-Position (Deckel 1). Lern-Trade 5 von 20. || STOP AUF SCHLUSSKURS-BASIS 2026-12-02 (User): 186,18 EUR hart im Broker (gettex) gesetzt = 171,1325 CHF = echter Schluss 01.12. 179,10 - 1,5 x ATR 5,3117 (Digest-ATR). Ersetzt den Job-Vorschlag 169,7137 CHF (Intraday-Balken). Bugfix-Logik, keine Regelaenderung. Anfangsrisiko neu (179,6117 - 171,1325) x 5 / 0,9192 = 46,12 EUR.",
+      "notiz": "Fill 5 x 195,40 EUR (User 2026-12-02), ISIN CH0210483332, Journal #28 AV. Handelsplatz und Gebuehr nicht genannt: Annahme gettex, Gebuehr 0,00 (Volumen 977 EUR >= 500). einstieg_kurs = 195,40 x EURCHF 0,9192 (Digest 2026-12-02 08:03, Annahme) = 179.6117 CHF. Signal 2026-12-01 aus dem verspaeteten Lauf 2026-12-01T11:15Z auf einem Intraday-Balken (Job-Schluss 177,60; echter Schluss 179,10). Stop = Job-Vorschlag 169,7137 CHF = 184,63 EUR auf gettex (CHF-Regel 2026-11-11); vom echten Schluss waere er 171,13 CHF = 186,18 EUR - Entscheidung User offen, bis dahin gilt der Job-Wert. Kreuz EMA20/EMA50 nur auf dividendenbereinigten Kursen (Dividende CHF 3,30 + 1,00 im September), unbereinigt (Digest) noch kein Kreuz - fuer das Review nach Trade 5 vorgemerkt. Anfangsrisiko (einstieg - stop_initial) x 5 / 0,9192 = 53.84 EUR (Plan 43,01 EUR). Einzige CHF-Position (Deckel 1). Lern-Trade 5 von 20. || STOP AUF SCHLUSSKURS-BASIS 2026-12-02 (User): 186,18 EUR hart im Broker (gettex) gesetzt = 171,1325 CHF = echter Schluss 01.12. 179,10 - 1,5 x ATR 5,3117 (Digest-ATR). Ersetzt den Job-Vorschlag 169,7137 CHF (Intraday-Balken). Bugfix-Logik, keine Regelaenderung. Anfangsrisiko neu (179,6117 - 171,1325) x 5 / 0,9192 = 46,12 EUR. || STOP NACHGEZOGEN IN EUR 2026-12-08 (User, Chat nach Morning Check: \"Die Stops sind scharf\"): Broker-Stop 184,78 EUR auf gettex = stop_eur des Jobs (Stand 2026-12-07, EURCHF 0,9262; 171,1325 CHF unveraendert). Vorher 186,18 EUR (2026-12-02). Aenderung gegen Vortag 185,80 EUR = -0,55 % > 0,3 %, reine Waehrungsanpassung, keine Lockerung in CHF.",
       "stop_beruehrt": false,
       "hoechster_schluss": 181.65,
       "handelstage": 3,
@@ -66,7 +66,7 @@
         "doc": "trading/Lern-Kandidaten_2026-12-03.md"
       },
       "stop_platz": "gettex",
-      "notiz": "Fill 3 x 312,85 EUR (User 2026-12-03, Abendcheck-Chat), ISIN US6558441084, Journal #29 AV. Handelsplatz und Gebuehr nicht genannt: Annahme gettex, Gebuehr 0,00 (Volumen 938,55 EUR >= 500). einstieg_kurs = 312,85 x EURUSD 1,0821 (Digest 2026-12-03 18:04, Annahme) = 338.5350 USD. Job-Vorschlag 4 Stk, gekauft 3 (Abweichung User, Grund nicht genannt). Signal 2026-12-02 aus dem Lauf 2026-12-02T22:16Z auf Schlusskursen (Schluss 338,26 USD, ATR 7,3481). Stop = Job-Vorschlag 327,2379 USD = 301,78 EUR (EURUSD 1,0844); zum Fill-Kurs 1,0821 waeren es 302,41 EUR, Abweichung 0,21 % < 0,3 %, keine Anpassung noetig. Stop auf gettex (USD-Regel 2026-11-11). Anfangsrisiko (einstieg - stop_initial) x 3 / 1,0821 = 31.32 EUR (Plan 4 Stk 40,66 EUR). Uebernahmeziel UNP (Deal 1 UNP + 88,82 USD bar), fuer das Review nach Trade 5 vorgemerkt: gehoeren Uebernahmeziele ins Universum? Lern-Trade 6 von 20.",
+      "notiz": "Fill 3 x 312,85 EUR (User 2026-12-03, Abendcheck-Chat), ISIN US6558441084, Journal #29 AV. Handelsplatz und Gebuehr nicht genannt: Annahme gettex, Gebuehr 0,00 (Volumen 938,55 EUR >= 500). einstieg_kurs = 312,85 x EURUSD 1,0821 (Digest 2026-12-03 18:04, Annahme) = 338.5350 USD. Job-Vorschlag 4 Stk, gekauft 3 (Abweichung User, Grund nicht genannt). Signal 2026-12-02 aus dem Lauf 2026-12-02T22:16Z auf Schlusskursen (Schluss 338,26 USD, ATR 7,3481). Stop = Job-Vorschlag 327,2379 USD = 301,78 EUR (EURUSD 1,0844); zum Fill-Kurs 1,0821 waeren es 302,41 EUR, Abweichung 0,21 % < 0,3 %, keine Anpassung noetig. Stop auf gettex (USD-Regel 2026-11-11). Anfangsrisiko (einstieg - stop_initial) x 3 / 1,0821 = 31.32 EUR (Plan 4 Stk 40,66 EUR). Uebernahmeziel UNP (Deal 1 UNP + 88,82 USD bar), fuer das Review nach Trade 5 vorgemerkt: gehoeren Uebernahmeziele ins Universum? Lern-Trade 6 von 20. || STOP IM BROKER 2026-12-08 (User, Chat nach Morning Check: \"Die Stops sind scharf\"): 301,03 EUR auf gettex = stop_eur des Jobs (Stand 2026-12-07, EURUSD 1,0871; 327,2379 USD unveraendert). Aenderung gegen Vortag 302,30 EUR = -0,42 % > 0,3 %, reine Waehrungsanpassung.",
       "stop_beruehrt": false,
       "hoechster_schluss": 338.91,
       "handelstage": 2,
@@ -208,6 +208,20 @@
       "geprueft_bis": "2026-12-07",
       "hoechster_schluss": 91.94,
       "handelstage": 2
+    },
+    {
+      "symbol": "DE",
+      "waehrung": "USD",
+      "einstieg_datum": "2026-12-07",
+      "einstieg_kurs": 661.22,
+      "stop_initial": 628.6025,
+      "stop": 628.6025,
+      "grund": "kein Platz (Budget 3/3 R belegt), Papier-Trade auf User-Wunsch 2026-12-08 - kein Veto",
+      "checkliste": {
+        "score": "ohne Dossier",
+        "doc": null
+      },
+      "notiz": "User 2026-12-08 (Chat nach Morning Check): \"DE als Papertrade\". Signal 2026-12-07 aus dem Lauf 2026-12-07T22:16Z auf Schlusskursen (Schluss 661,22 USD, ATR 21,745, ext20_atr 0,34, Job-Vorschlag 1 Stk, r_eur_effektiv 30 EUR, Stop 628,6025 USD = 578,25 EUR). zug=false, grund Budget. Papier-Start wie realer Fill: Eroeffnung 2026-12-08 traegt der Job ein, Stop vom Signalschluss, R auf das geplante Risiko. Fuer das Review: KEIN Veto, sondern Signal ohne Platz - getrennt von echten Vetos auswerten (Vergleich HAG.DE: Ethik-Veto, ebenfalls ohne zug). Blockiert kein Budget."
     }
   ],
   "abgelehnt_abgeschlossen": [
