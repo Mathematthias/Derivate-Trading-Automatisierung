@@ -1,24 +1,24 @@
 {
-  "aktualisiert": "2026-12-07T22:05+00:00",
+  "aktualisiert": "2026-12-08T22:05+00:00",
   "thesen": {
     "TDIP": {
       "XLK": {
-        "datum": "2026-12-07",
-        "schluss": 157.23,
+        "datum": "2026-12-08",
+        "schluss": 159.55,
         "hoch_52w": 202.0,
-        "abstand_hoch_pct": -22.16,
+        "abstand_hoch_pct": -21.01,
         "preis_falsifikat": {
           "op": "<",
           "level": 131.3,
           "erreicht": false,
-          "abstand_pct": 19.75,
+          "abstand_pct": 21.52,
           "erstmals": null
         },
         "einstieg": {
           "op": "<",
           "level": 161.6,
           "erreicht": true,
-          "abstand_pct": -2.7,
+          "abstand_pct": -1.27,
           "erstmals": null
         }
       }
