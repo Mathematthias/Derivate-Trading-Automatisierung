@@ -1036,4 +1036,67 @@ rows:
   id: Z137
   status: offen
   added: '2026-11-14'
-updated: '2026-11-14T14:34:24+00:00'
+- date: '2026-11-30'
+  kat: 3
+  ereignis: 'Lockup-Cluster aus dem IPO-Tag 2026-06-03: INIO, QNT, LFTO und SSMR laufen am selben Tag aus 180-Tage-Lockups (Datum von tickerlaunch.com aus dem Prospekt gerechnet, keine bestaetigte Freigabe)'
+  werte: INIO, QNT, LFTO, SSMR
+  wirkung: Angebotsueberhang; nach der CBRS-Messung vom 2026-11-21 liegt der Abverkauf aber VOR dem Datum - Testpunkt fuer den Kandidaten LUABS
+  quelle: tickerlaunch.com/ipo-lockups/2026-11/, Abruf 2026-11-21
+  id: Z138
+  status: offen
+  added: '2026-11-21'
+- date: '2026-12-10'
+  kat: 2
+  ereignis: Niederlande, Bewerbungsfenster Offshore-Wind IJmuiden Ver Gamma-A und Gamma-B (2 GW) schliesst
+  werte: VWS.CO, PRY.MI, NEX.PA, ORSTED.CO, ENR.DE
+  wirkung: 'Nachfrageseitig: Zuschlag begruendet Bestellmengen fuer Turbinen, Seekabel und Installation; Kandidat NLOW'
+  quelle: Termin-Radar-Zeile 2026-11-26 (Bewerbungsfenster 26.11.-10.12.2026), ergaenzt im Thesen-Lauf 2026-11-21
+  id: Z139
+  status: offen
+  added: '2026-11-21'
+- date: '2026-12-21'
+  kat: 4
+  ereignis: Nasdaq-100 Jahres-Rekonstitution wirksam zur Eroeffnung; Bekanntgabe nach Schluss 2026-12-11, Reference Date 2026-11-30 (Methodik indexes.nasdaqomx.com/docs/methodology_NDX.pdf, Praezedenz PM 2025-12-12 fuer den 2025-12-22). Zusaetzlich moegliche Fast-Entry-Aufnahme von ANT nach der Top-40-Regel am siebten Handelstag
+  werte: QQQ, NDX-Auf- und Absteiger, ANT
+  wirkung: 'Passive Umschichtung; Praezedenz Dezember 2025 rund 50 Mrd. USD Zwei-Weg-Umsatz bei >11 % Turnover (Nasdaq Index Research). Konkrete Auf- und Absteiger sind vor dem Reference Date 2026-11-30 nicht prognostiziert. Fast-Entry-Flow fuer ANT: rund 4,6 Mrd. USD (Bloomberg Intelligence), index-uebergreifend rund 19 Mrd. USD (Berenberg). HINWEIS DES LAUFS: aus ANT wird bewusst KEIN Thesen-Kandidat gebaut - Anthropic ist der Hersteller des analysierenden Modells, das ist ein Interessenkonflikt. Nur als Termin gefuehrt'
+  quelle: indexes.nasdaqomx.com/docs/methodology_NDX.pdf, ir.nasdaq.com PM 2025-12-12, techtimes.com 2026-11-18, tradingkey.com 2026-11-17, Abruf 2026-11-21
+  id: Z140
+  status: offen
+  added: '2026-11-21'
+- date: '2027-01-27'
+  kat: 1
+  ereignis: Ablauf der am 2026-11-24 verlaengerten chinesischen Aussetzung von Artikel 2 der Bekanntmachung 46/2024 (Gallium, Germanium, Antimon, superharte Werkstoffe, strengere Endnutzungspruefung Graphit). MOFCOM-Mitteilung Nr. 59 von 2026, unterzeichnet 2026-11-23, veroeffentlicht 2026-11-24, wirksam ab 2026-11-28; ersetzt die Frist 2026-11-27 aus Bekanntmachung 72/2025. Gilt nur fuer Ausfuhren in die USA; das Verbot gegenueber US-Militaernutzern und die Lizenzpflicht bleiben in Kraft. Loeste das Falsifikat der These N11 aus (verworfen am 2026-11-28).
+  werte: MP, IFX.DE, Antimon- und Graphit-Lieferkette ausserhalb Chinas
+  wirkung: 'Fristenkalender, keine Richtungsaussage: die Zwei-Monats-Taktung haelt den Druck auf nicht-chinesische Kapazitaet aufrecht, ohne ihn auszuloesen. Als These unbrauchbar, weil die sauberen nicht-chinesischen Expressionen fuer Antimon und Graphit ueberwiegend an Munitionsnachfrage haengen und unter den Ethik-Ausschluss fallen. Nur als Termin fuehren.'
+  quelle: techtimes.com 2026-11-25 unter Berufung auf JBizNews (Notice No. 59 of 2026), Abruf 2026-11-28; MOFCOM-Primaertext nicht gegengelesen
+  id: Z141
+  status: offen
+  added: '2026-11-28'
+- date: '2026-11-29'
+  kat: 2
+  ereignis: OPEC+-Treffen zur Foerderpolitik 2027. Strittig sind die Maximalkapazitaetsschaetzungen, aus denen die kuenftigen Quoten abgeleitet werden; Irak und Kasachstan draengen auf hoehere Werte. Angelegt im Thesen-Lauf 2026-11-28 als Messpunkt fuer das Sofort-Falsifikat der These OEL (Brent-1D-Schluss unter 88 USD).
+  werte: BZ=F, VLO, MPC, XOM, PSX
+  wirkung: 'Angebotsseite: hoehere anerkannte Kapazitaeten begruenden hoehere Quoten 2027 und wirken preisdaempfend, ein Aufschub der Entscheidung wirkt stuetzend. Brent lag am Wochenschluss bei 90,84 USD und damit nur 3,13 % ueber der Falsifikat-Schwelle von OEL.'
+  quelle: wisevoter.com 2026-11-27 und sharetrader.com.au 2026-11-28, Abruf 2026-11-28; Uhrzeit und Format des Treffens nicht belegt
+  id: Z142
+  status: offen
+  added: '2026-11-28'
+- date: '2026-12-09'
+  kat: 4
+  ereignis: NVDA 10-Q Q3 FY2027 - Ablauf der Fuenf-Tage-Verlaengerung nach Rule 12b-25; NT 10-Q am 2026-12-04 eingereicht mit material weaknesses in der ICFR, entzogener Verlaesslichkeit des PwC-ICFR-Berichts und Board-Untersuchung von Jen-Hsun Huang
+  werte: NVDA, XLK, QQQ, SMH
+  wirkung: 'Falsifikat-relevant fuer die Karte TDIP: das 10-Q ist der erste Ort, an dem eine SEC-Untersuchung mit Umsatzbezug, ein Restatement oder eine Umsatz-korrektur stehen koennte - genau die drei Ausloeser des dritten Falsifikat-Teils. Das NT 10-Q selbst nennt keine SEC-Untersuchung und sagt ausdruecklich, die material weaknesses haetten zu keiner Falschdarstellung fruehrer Abschluesse gefuehrt. Datum ist eigene Herleitung aus Rule 12b-25 (fuenf Kalendertage fuer ein 10-Q), nicht aus der Einreichung zitiert.'
+  quelle: NT 10-Q NVIDIA Corp, Form 12b-25, Periode zum 2026-10-25, EDGAR-Annahme 2026-12-04; Volltext ueber stocktitan.net gelesen, sec.gov-Original in dieser Umgebung nicht abrufbar. Abruf 2026-12-05.
+  id: Z143
+  status: offen
+  added: '2026-12-05'
+- date: '2026-12-22'
+  kat: 2
+  ereignis: 'StromVKG 2. Gebotstermin: Ablauf der Authentifizierungsfrist (eine Woche vor der Gebotsfrist 2026-12-29 24:00); Ausschreibungsvolumen 3.840,031 MW rL, Hoechstwert 244.000 EUR je MW rL und Jahr, Verpflichtungszeitraum 15 Jahre'
+  werte: ENR.DE, SIE.DE, GEV, RWE.DE, UN01.DE
+  quelle: bundesnetzagentur.de/1119730, woertlich 'Die Authentifizierung ist bis einschliesslich zum 22. Dezember 2026 (eine Woche vor Gebotstermin) moeglich'. Abruf 2026-12-05.
+  wirkung: 'Harte Vorstufe zur Gebotsfrist und erster beobachtbarer Hinweis auf die Teilnehmerzahl der zweiten Runde; relevant fuer N3. Erste Runde am 2026-11-03: 4.500 rMW ausgeschrieben, 41 Gebote ueber 11.958 rMW, 11 Zuschlaege ueber 5.159,969 rMW zu mengengewichtet 155.296 EUR je rMW und Jahr. Ein Zuschlags- oder Bekanntgabetermin fuer Runde 2 ist nicht publiziert.'
+  id: Z144
+  status: offen
+  added: '2026-12-05'
+updated: '2026-12-05T16:39:04+00:00'

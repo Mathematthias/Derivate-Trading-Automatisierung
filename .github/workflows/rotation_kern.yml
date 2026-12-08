@@ -5,9 +5,10 @@ name: Kern-Rotation (Monatssignal + taegliche Vorschau)
 # (Kauf-/Verkaufsliste), sonst nur die Vorschau. Regel und Universum: src/rotation_kern.py,
 # config/rotation_kern.yaml. force=true erzwingt ein Signal (z. B. fuer den Erststart).
 
+# Trigger seit 2026-12-02 (User): cron-job.org -> workflow_dispatch via PAT, Mo-Fr 23:05 Berlin,
+# wie alle anderen Jobs. KEIN `on: schedule` mehr: Der GitHub-Cron lief 3-13 h zu spaet, am 2026-12-01
+# um 11:15 UTC mitten im Handel (Intraday-Balken als Schluss). PAT-Renewal: auch diesen Header pflegen.
 on:
-  schedule:
-    - cron: '35 22 * * 1-5'
   workflow_dispatch:
     inputs:
       force:

@@ -1,6 +1,56 @@
 {
   "version": "LS-2 2026-11-07",
-  "positionen": [],
+  "positionen": [
+    {
+      "symbol": "UCG.MI",
+      "waehrung": "EUR",
+      "einstieg_datum": "2026-12-02",
+      "einstieg_kurs": 79.01,
+      "einstieg_eur": 79.01,
+      "stueck": 15,
+      "einsatz_eur": 1185.15,
+      "stop_initial": 74.8645,
+      "stop": 74.8645,
+      "checkliste": {
+        "score": "6/7",
+        "doc": "trading/Lern-Kandidaten_2026-12-02.md"
+      },
+      "stop_platz": "Xetra",
+      "notiz": "Fill 15 x 79,01 EUR (User 2026-12-02, Mittag), ISIN IT0005239360, Journal #27 AV. Handelsplatz und Gebuehr nicht genannt: Annahme gettex, Gebuehr 0,00 (Volumen >= 500 EUR). Signal 2026-12-01 aus dem verspaeteten Lauf 2026-12-01T11:15Z auf einem Intraday-Balken (Job-Schluss 76,94; echter Schluss Borsa 78,02). Stop = Job-Vorschlag 73,7845 EUR (1,5 ATR unter 76,94); vom echten Schluss waere er 74,86 EUR - Entscheidung User offen, bis dahin gilt der Job-Wert. Kreuz EMA20/EMA50 nur auf dividendenbereinigten Kursen (Zwischendividende 3,0034 EUR ex 2026-11-23), auf Rohkursen (TradingView) noch kein Kreuz - fuer das Review nach Trade 5 vorgemerkt. Anfangsrisiko (79,01 - 73,7845) x 15 = 78,38 EUR = 1,57 x r_eur 50 (Plan 47,33 EUR). Stop auf Xetra (EUR-Regel 2026-11-11), nach dem ersten Nachzug auf gettex. Lern-Trade 4 von 20. || STOP AUF SCHLUSSKURS-BASIS 2026-12-02 (User): 74,86 EUR hart im Broker (Xetra) gesetzt = echter Schluss 01.12. 78,02 - 1,5 x ATR 2,1037 (Job-ATR). Ersetzt den Job-Vorschlag 73,7845 (Intraday-Balken, verspaeteter Lauf). Bugfix-Logik, keine Regelaenderung. Anfangsrisiko neu (79,01 - 74,8645) x 15 = 62,18 EUR.",
+      "stop_beruehrt": false,
+      "hoechster_schluss": 80.24,
+      "handelstage": 3,
+      "zeitausstieg_faellig": false,
+      "r_offen": -0.36,
+      "geprueft_bis": "2026-12-07",
+      "abgesichert": false
+    },
+    {
+      "symbol": "NSC",
+      "waehrung": "USD",
+      "einstieg_datum": "2026-12-03",
+      "einstieg_kurs": 338.535,
+      "einstieg_eur": 312.85,
+      "stueck": 3,
+      "einsatz_eur": 938.55,
+      "stop_initial": 327.2379,
+      "stop": 327.2379,
+      "stop_eur": 301.03,
+      "checkliste": {
+        "score": "5/7",
+        "doc": "trading/Lern-Kandidaten_2026-12-03.md"
+      },
+      "stop_platz": "gettex",
+      "notiz": "Fill 3 x 312,85 EUR (User 2026-12-03, Abendcheck-Chat), ISIN US6558441084, Journal #29 AV. Handelsplatz und Gebuehr nicht genannt: Annahme gettex, Gebuehr 0,00 (Volumen 938,55 EUR >= 500). einstieg_kurs = 312,85 x EURUSD 1,0821 (Digest 2026-12-03 18:04, Annahme) = 338.5350 USD. Job-Vorschlag 4 Stk, gekauft 3 (Abweichung User, Grund nicht genannt). Signal 2026-12-02 aus dem Lauf 2026-12-02T22:16Z auf Schlusskursen (Schluss 338,26 USD, ATR 7,3481). Stop = Job-Vorschlag 327,2379 USD = 301,78 EUR (EURUSD 1,0844); zum Fill-Kurs 1,0821 waeren es 302,41 EUR, Abweichung 0,21 % < 0,3 %, keine Anpassung noetig. Stop auf gettex (USD-Regel 2026-11-11). Anfangsrisiko (einstieg - stop_initial) x 3 / 1,0821 = 31.32 EUR (Plan 4 Stk 40,66 EUR). Uebernahmeziel UNP (Deal 1 UNP + 88,82 USD bar), fuer das Review nach Trade 5 vorgemerkt: gehoeren Uebernahmeziele ins Universum? Lern-Trade 6 von 20. || STOP IM BROKER 2026-12-08 (User, Chat nach Morning Check: \"Die Stops sind scharf\"): 301,03 EUR auf gettex = stop_eur des Jobs (Stand 2026-12-07, EURUSD 1,0871; 327,2379 USD unveraendert). Aenderung gegen Vortag 302,30 EUR = -0,42 % > 0,3 %, reine Waehrungsanpassung.",
+      "stop_beruehrt": false,
+      "hoechster_schluss": 338.91,
+      "handelstage": 2,
+      "zeitausstieg_faellig": false,
+      "geprueft_bis": "2026-12-07",
+      "abgesichert": false,
+      "r_offen": -0.33
+    }
+  ],
   "abgeschlossen": [
     {
       "symbol": "NDX1.DE",
@@ -88,33 +138,95 @@
       "ausstieg_eur": 73.97,
       "grund_ausstieg": "stop",
       "r": -0.96
+    },
+    {
+      "symbol": "CFR.SW",
+      "waehrung": "CHF",
+      "einstieg_datum": "2026-12-02",
+      "einstieg_kurs": 179.6117,
+      "einstieg_eur": 195.4,
+      "stueck": 5,
+      "einsatz_eur": 977.0,
+      "stop_initial": 171.1325,
+      "stop": 171.1325,
+      "stop_eur": 184.78,
+      "checkliste": {
+        "score": "5/7",
+        "doc": "trading/Lern-Kandidaten_2026-12-02.md"
+      },
+      "stop_platz": "gettex",
+      "notiz": "Fill 5 x 195,40 EUR (User 2026-12-02), ISIN CH0210483332, Journal #28 AV. Handelsplatz und Gebuehr nicht genannt: Annahme gettex, Gebuehr 0,00 (Volumen 977 EUR >= 500). einstieg_kurs = 195,40 x EURCHF 0,9192 (Digest 2026-12-02 08:03, Annahme) = 179.6117 CHF. Signal 2026-12-01 aus dem verspaeteten Lauf 2026-12-01T11:15Z auf einem Intraday-Balken (Job-Schluss 177,60; echter Schluss 179,10). Stop = Job-Vorschlag 169,7137 CHF = 184,63 EUR auf gettex (CHF-Regel 2026-11-11); vom echten Schluss waere er 171,13 CHF = 186,18 EUR - Entscheidung User offen, bis dahin gilt der Job-Wert. Kreuz EMA20/EMA50 nur auf dividendenbereinigten Kursen (Dividende CHF 3,30 + 1,00 im September), unbereinigt (Digest) noch kein Kreuz - fuer das Review nach Trade 5 vorgemerkt. Anfangsrisiko (einstieg - stop_initial) x 5 / 0,9192 = 53.84 EUR (Plan 43,01 EUR). Einzige CHF-Position (Deckel 1). Lern-Trade 5 von 20. || STOP AUF SCHLUSSKURS-BASIS 2026-12-02 (User): 186,18 EUR hart im Broker (gettex) gesetzt = 171,1325 CHF = echter Schluss 01.12. 179,10 - 1,5 x ATR 5,3117 (Digest-ATR). Ersetzt den Job-Vorschlag 169,7137 CHF (Intraday-Balken). Bugfix-Logik, keine Regelaenderung. Anfangsrisiko neu (179,6117 - 171,1325) x 5 / 0,9192 = 46,12 EUR. || STOP NACHGEZOGEN IN EUR 2026-12-08 (User, Chat nach Morning Check: \"Die Stops sind scharf\"): Broker-Stop 184,78 EUR auf gettex = stop_eur des Jobs (Stand 2026-12-07, EURCHF 0,9262; 171,1325 CHF unveraendert). Vorher 186,18 EUR (2026-12-02). Aenderung gegen Vortag 185,80 EUR = -0,55 % > 0,3 %, reine Waehrungsanpassung, keine Lockerung in CHF. || KORREKTUR 2026-12-08: Der Nachzug auf 184,78 EUR war beim Ausloesen noch NICHT im Broker (User: \"Stop ausgeloest weil ich den noch nicht nachgezogen hatte\"); es galt weiter 186,18 EUR. || VERKAUF 2026-12-08 (User): 5 x 186,05 EUR, alter gettex-Stop 186,18 EUR ausgeloest, Gebuehr 0,00 (Annahme gettex, Volumen 930,25 EUR >= 500), Erloes 930,25 EUR, Journal #28 AV zu schliessen. ausstieg_kurs = 186,05 x EURCHF 0,9274 (Digest 2026-12-08 08:03, Annahme) = 172,5428 CHF, also UEBER dem Regel-Stop 171,1325 CHF: regelgemaess waere die Position offen, daher grund_ausstieg fehler (Ausfuehrung: EUR-Stop nach FX-Bewegung nicht nachgezogen), Klassifikation analog NDX1 #22. G/V 930,25 - 977,00 = -46.75 EUR / Anfangsrisiko 46.12 EUR = -1.01 R, davon Slippage unter Broker-Stop (186,18 - 186,05) x 5 = 0,65 EUR = 0,01 R. Fuer das Review nach Trade 5: zweiter Ausfuehrungsfehler mit FX-/Handelsplatz-Bezug (vgl. NDX1 #22, WFC).",
+      "stop_beruehrt": false,
+      "hoechster_schluss": 181.65,
+      "handelstage": 3,
+      "zeitausstieg_faellig": false,
+      "r_offen": -0.56,
+      "geprueft_bis": "2026-12-07",
+      "abgesichert": false,
+      "ausstieg_datum": "2026-12-08",
+      "ausstieg_kurs": 172.5428,
+      "ausstieg_eur": 186.05,
+      "grund_ausstieg": "fehler",
+      "r": -1.01
     }
   ],
   "reviews": {},
-  "kandidaten": [],
+  "kandidaten": [
+    {
+      "symbol": "DE",
+      "waehrung": "USD",
+      "schluss": 661.22,
+      "r_eur_effektiv": 30.0,
+      "atr": 21.745,
+      "atr_pct": 0.0329,
+      "stop_vorschlag": 628.6025,
+      "stop_vorschlag_eur": 578.25,
+      "schluss_eur": 608.26,
+      "stueck": 1,
+      "einsatz_eur": 608.26,
+      "ext20_atr": 0.34,
+      "rang": 0.03288616418944711,
+      "zug": false,
+      "grund": "Budget"
+    }
+  ],
   "sperre": null,
-  "stand": "2026-11-18",
-  "eurusd": 1.096,
-  "aktualisiert": "2026-11-19T03:53+00:00",
+  "stand": "2026-12-07",
+  "eurusd": 1.0871,
+  "aktualisiert": "2026-12-07T22:16+00:00",
   "abgelehnt": [
     {
-      "symbol": "AMZN",
-      "waehrung": "USD",
-      "signal_datum": "2026-11-06",
-      "signal_kurs": 259.3,
-      "einstieg_datum": "2026-11-09",
-      "einstieg_kurs": 269.32,
-      "stop_initial": 245.5169,
-      "stop": 245.5169,
-      "grund": "Gap ueber 1 ATR, zur Eroeffnung sogar mehr",
+      "symbol": "HAG.DE",
+      "waehrung": "EUR",
+      "einstieg_datum": "2026-12-03",
+      "einstieg_kurs": 89.78,
+      "stop_initial": 83.5995,
+      "stop": 83.5996,
+      "grund": "Ethik-Regel: Ruestungselektronik, Ruestungsumsatz ueber 30 % (User 2026-12-02)",
       "checkliste": {
-        "score": "5/7",
-        "doc": "trading/Lern-Kandidaten_2026-11-09.md"
+        "score": "ohne Dossier",
+        "doc": null
       },
-      "notiz": "Veto 2026-11-09 (User). Papier-Start umgestellt 2026-11-09 (User): Einstieg Eroeffnung T+1 269,32 USD laut Chart, Stop vom Signalschluss 259,30, R auf das geplante Risiko 13,78 USD. Tagesdaten: Eroeffnung +1,09 ATR ueber Signalschluss, Hoch 275,34, Kurs beim Veto 269,87.",
-      "geprueft_bis": "2026-11-18",
-      "hoechster_schluss": 270.87,
-      "handelstage": 7
+      "notiz": "Veto 2026-12-02 (User), als Papier-Trade weiterfuehren. Signal 2026-12-02 aus dem Lauf 2026-12-02T22:16Z auf Schlusskursen (Schluss 88.88, Stop 83.5995, ATR 3.5204, 9 Stk geplant). Signal hatte kein zug (grund Budget). Erstmals im Testlauf 13:49Z auf Mittagskursen gesehen (88,80). Blockiert kein Budget. Ethik-Ausschluss in tickers_tier_a.yaml nicht beauftragt, beim User nachgefragt.",
+      "signal_datum": "2026-12-02",
+      "signal_kurs": 88.88,
+      "geprueft_bis": "2026-12-07",
+      "hoechster_schluss": 91.94,
+      "handelstage": 2
+    },
+    {
+      "symbol": "DE",
+      "waehrung": "USD",
+      "einstieg_datum": "2026-12-07",
+      "einstieg_kurs": 661.22,
+      "stop_initial": 628.6025,
+      "stop": 628.6025,
+      "grund": "kein Platz (Budget 3/3 R belegt), Papier-Trade auf User-Wunsch 2026-12-08 - kein Veto",
+      "checkliste": {
+        "score": "ohne Dossier",
+        "doc": null
+      },
+      "notiz": "User 2026-12-08 (Chat nach Morning Check): \"DE als Papertrade\". Signal 2026-12-07 aus dem Lauf 2026-12-07T22:16Z auf Schlusskursen (Schluss 661,22 USD, ATR 21,745, ext20_atr 0,34, Job-Vorschlag 1 Stk, r_eur_effektiv 30 EUR, Stop 628,6025 USD = 578,25 EUR). zug=false, grund Budget. Papier-Start wie realer Fill: Eroeffnung 2026-12-08 traegt der Job ein, Stop vom Signalschluss, R auf das geplante Risiko. Fuer das Review: KEIN Veto, sondern Signal ohne Platz - getrennt von echten Vetos auswerten (Vergleich HAG.DE: Ethik-Veto, ebenfalls ohne zug). Blockiert kein Budget."
     }
   ],
   "abgelehnt_abgeschlossen": [
@@ -163,19 +275,42 @@
       "ausstieg_kurs": 333.57,
       "grund_ausstieg": "stop",
       "r": -1.13
+    },
+    {
+      "symbol": "AMZN",
+      "waehrung": "USD",
+      "signal_datum": "2026-11-06",
+      "signal_kurs": 259.3,
+      "einstieg_datum": "2026-11-09",
+      "einstieg_kurs": 269.32,
+      "stop_initial": 245.5169,
+      "stop": 245.5169,
+      "grund": "Gap ueber 1 ATR, zur Eroeffnung sogar mehr",
+      "checkliste": {
+        "score": "5/7",
+        "doc": "trading/Lern-Kandidaten_2026-11-09.md"
+      },
+      "notiz": "Veto 2026-11-09 (User). Papier-Start umgestellt 2026-11-09 (User): Einstieg Eroeffnung T+1 269,32 USD laut Chart, Stop vom Signalschluss 259,30, R auf das geplante Risiko 13,78 USD. Tagesdaten: Eroeffnung +1,09 ATR ueber Signalschluss, Hoch 275,34, Kurs beim Veto 269,87.",
+      "geprueft_bis": "2026-11-19",
+      "hoechster_schluss": 270.87,
+      "handelstage": 9,
+      "ausstieg_datum": "2026-11-20",
+      "ausstieg_kurs": 245.5169,
+      "grund_ausstieg": "stop",
+      "r": -1.73
     }
   ],
   "budget": {
     "budget_r": 3.0,
-    "risiko_offen_r": 0,
-    "risiko_frei_r": 3.0,
+    "risiko_offen_r": 3.0,
+    "risiko_frei_r": 0.0,
     "budget_eur": 150.0,
-    "risiko_offen_eur": 0,
-    "risiko_frei_eur": 150.0,
+    "risiko_offen_eur": 139.14,
+    "risiko_frei_eur": 0.0,
     "kapital_eur": 12000,
-    "kapital_gebunden_eur": 0,
-    "kapital_frei_eur": 12000
+    "kapital_gebunden_eur": 3100.7,
+    "kapital_frei_eur": 8899.3
   },
   "anzahl_zuege": 0,
-  "eurchf": 0.925
+  "eurchf": 0.9262
 }

@@ -1,7 +1,7 @@
 {
   "bestand": [
-    "XLV",
     "XLE",
+    "XLV",
     "XLP",
     "XLB"
   ],
@@ -57,34 +57,44 @@
           "broker": "Trade Republic"
         }
       ]
+    },
+    {
+      "datum": "2026-11-30",
+      "bestand": [
+        "XLE",
+        "XLV",
+        "XLP",
+        "XLB"
+      ],
+      "erzwungen": false
     }
   ],
   "signal": {
-    "datum": "2026-11-06",
+    "datum": "2026-11-30",
     "aktionen": [
       {
-        "aktion": "kaufen",
-        "signal": "XLV",
-        "ziel_eur": 2000.0,
-        "name": "SPDR S&P U.S. Health Care Select Sector UCITS ETF",
-        "isin": "IE00BWBXM617"
-      },
-      {
-        "aktion": "kaufen",
+        "aktion": "halten",
         "signal": "XLE",
         "ziel_eur": 2000.0,
         "name": "SPDR S&P U.S. Energy Select Sector UCITS ETF",
         "isin": "IE00BWBXM492"
       },
       {
-        "aktion": "kaufen",
+        "aktion": "halten",
+        "signal": "XLV",
+        "ziel_eur": 2000.0,
+        "name": "SPDR S&P U.S. Health Care Select Sector UCITS ETF",
+        "isin": "IE00BWBXM617"
+      },
+      {
+        "aktion": "halten",
         "signal": "XLP",
         "ziel_eur": 2000.0,
         "name": "SPDR S&P U.S. Consumer Staples Select Sector UCITS ETF",
         "isin": "IE00BWBXM385"
       },
       {
-        "aktion": "kaufen",
+        "aktion": "halten",
         "signal": "XLB",
         "ziel_eur": 2000.0,
         "name": "SPDR S&P U.S. Materials Select Sector UCITS ETF",
@@ -92,34 +102,36 @@
       }
     ],
     "umgesetzt": true,
-    "umgesetzt_datum": "2026-11-09"
+    "umgesetzt_am": "2026-12-03",
+    "notiz": "User 2026-12-03 (Chat nach Morning Check): \"Kern-Rotation umgesetzt\". Signal 2026-11-30 = viermal halten, keine Order, keine Fills, Bestand XLE/XLV/XLP/XLB unveraendert."
   },
   "vorschau": {
-    "datum": "2026-11-18",
+    "datum": "2026-12-07",
     "auswahl": [
       "XLV",
       "XLE",
       "XLP",
-      "XLF"
+      "XLB"
     ],
     "scores": {
-      "XLK": -0.0055,
-      "XLF": 0.0693,
-      "XLV": 0.1702,
-      "XLE": 0.1337,
-      "XLY": 0.0299,
-      "XLP": 0.1256,
-      "XLU": -0.0018,
-      "XLB": 0.0643,
-      "SMH": -0.0049,
-      "SKYY": 0.065,
-      "QQQ": -0.0156,
-      "IWM": 0.0174,
-      "EFA": 0.0066,
-      "EEM": -0.0519,
-      "TLT": -0.0307,
-      "IEF": -0.0169
-    }
+      "XLK": -0.0735,
+      "XLF": 0.0466,
+      "XLV": 0.1873,
+      "XLE": 0.15,
+      "XLY": 0.0154,
+      "XLP": 0.1488,
+      "XLU": 0.0305,
+      "XLB": 0.0782,
+      "SMH": -0.1267,
+      "SKYY": 0.056,
+      "QQQ": -0.054,
+      "IWM": -0.0091,
+      "EFA": 0.0135,
+      "EEM": -0.0602,
+      "TLT": -0.0298,
+      "IEF": -0.0135
+    },
+    "daten_fehlen": []
   },
-  "aktualisiert": "2026-11-19T03:48+00:00"
+  "aktualisiert": "2026-12-07T22:05+00:00"
 }
