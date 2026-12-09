@@ -176,10 +176,43 @@ def kandidat(sym: str, d: pd.DataFrame, cfg: dict, fx_usd: float) -> dict:
             "atr": round(float(x.atr), 4), "atr_pct": round(float(x.atrp), 4),
             "stop_vorschlag": round(float(x.Close - cfg["stop_atr"] * x.atr), 4),
             "stop_vorschlag_eur": round(float(x.Close - cfg["stop_atr"] * x.atr) / k, 2),
+            "stop_broker_vorschlag_eur": (round(float(x.Close - cfg["stop_atr"] * x.atr) / k
+                                                * (1 - float((cfg.get("broker_stop") or {}).get("puffer_pct", 0.0)) / 100), 2)
+                                          if waehrung(sym) != "EUR" else None),
             "schluss_eur": round(float(kurs_eur), 2),
             "stueck": stueck, "einsatz_eur": round(stueck * kurs_eur, 2),
             "ext20_atr": round(rangwert(d, "ext20"), 2),
             "rang": rangwert(d, cfg["auswahl"]["feld"])}
+
+
+# ------------------------------------------------------------------ Broker-Stop (USD/CHF)
+def broker_stop(pos: dict, fx: float, cfg: dict) -> dict:
+    """Review nach Trade 5 (User 2026-12-09, Entscheid A1 + A2). Die Regel rechnet in Heimatwaehrung auf
+    Tagesdaten der Heimatboerse, der Broker-Stop liegt in EUR auf gettex. Drei von vier Ausstiegen bis
+    Trade 5 hatten dort eine Ausfuehrungsluecke (NDX1 #22, WFC, CFR).
+      A2 Puffer: Broker-Stop = Regel-Stop in EUR minus puffer_pct, damit FX-Rauschen und vorboersliche
+         gettex-Kurse keinen Fehl-Stop ausloesen. Beruehrt der Kurs an der Heimatboerse den Regel-Stop
+         (stop_beruehrt), ist der Ausstieg von Hand faellig (ausstieg_von_hand_faellig).
+      A1 Quittung: stop_broker_eur traegt Claude ein, wenn der User den Broker-Stop meldet. Weicht er um
+         mehr als toleranz_pct vom Vorschlag ab oder fehlt er, bleibt stop_broker_quittung_offen = True,
+         und der Morning Check fuehrt den Punkt, bis er erledigt ist. Aendert LS-2 nicht."""
+    bs = cfg.get("broker_stop") or {}
+    puffer = float(bs.get("puffer_pct", 0.0)) / 100
+    tol = float(bs.get("toleranz_pct", 0.3))
+    p = dict(pos)
+    p["stop_eur"] = round(float(p["stop"]) / fx, 2)
+    soll = round(p["stop_eur"] * (1 - puffer), 2)
+    p["stop_broker_vorschlag_eur"] = soll
+    ist = p.get("stop_broker_eur")
+    if ist is None:
+        p["stop_broker_abweichung_pct"] = None
+        p["stop_broker_quittung_offen"] = True
+    else:
+        abw = (float(ist) / soll - 1) * 100
+        p["stop_broker_abweichung_pct"] = round(abw, 2)
+        p["stop_broker_quittung_offen"] = abs(abw) > tol
+    p["ausstieg_von_hand_faellig"] = bool(p.get("stop_beruehrt"))
+    return p
 
 
 # ------------------------------------------------------------------ Positionen
@@ -357,8 +390,18 @@ def render(st: dict, cfg: dict) -> str:
     if pos:
         L += ["Offene Lern-Trades:", "", "| Symbol | Einstieg | Stop neu | R offen | HT | Hinweis |", "|---|---|---|---|---|---|"]
         for p in pos:
-            hinweis = "Stop berührt?" if p.get("stop_beruehrt") else ("Zeitausstieg fällig" if p.get("zeitausstieg_faellig")
-                                                                     else ("abgesichert, Platz frei" if p.get("abgesichert") else ""))
+            if p.get("ausstieg_von_hand_faellig"):
+                hinweis = "AUSSTIEG von Hand fällig (Regel-Stop berührt)"
+            elif p.get("stop_beruehrt"):
+                hinweis = "Stop berührt?"
+            elif p.get("zeitausstieg_faellig"):
+                hinweis = "Zeitausstieg fällig"
+            elif p.get("stop_broker_quittung_offen"):
+                hinweis = f"Broker-Stop auf {p['stop_broker_vorschlag_eur']} € setzen und melden"
+            elif p.get("abgesichert"):
+                hinweis = "abgesichert, Platz frei"
+            else:
+                hinweis = ""
             L.append(f"| {p['symbol']} | {p['einstieg_kurs']} ({p['einstieg_datum']}) | {p['stop']} | {p.get('r_offen', '–')} | {p.get('handelstage', '–')} | {hinweis} |")
         L.append("")
     b = st.get("budget") or {}
@@ -470,7 +513,7 @@ def main(argv: Optional[list[str]] = None) -> int:
     for p in st["positionen"]:
         w = p.get("waehrung", waehrung(p["symbol"]))
         if w != "EUR":
-            p["stop_eur"] = round(float(p["stop"]) / fx_kurs(w, fx_usd), 2)
+            p.update(broker_stop(p, fx_kurs(w, fx_usd), cfg))
     lauf, fertig = [], st.get("abgelehnt_abgeschlossen", [])
     for p in st.get("abgelehnt", []):
         q = papier_update(p, dd[p["symbol"]], cfg) if p["symbol"] in dd else p

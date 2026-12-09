@@ -307,3 +307,27 @@ def test_offener_balken_wochenende_und_sommerzeit():
     # Sommerzeit: 17:30 Berlin = 15:30 UTC, Xetra noch nicht fertig (Puffer bis 17:45)
     assert len(ls.ohne_offenen_balken("SAP.DE", d, datetime(2026, 7, 3, 15, 30, tzinfo=timezone.utc))) == 1
     assert len(ls.ohne_offenen_balken("SAP.DE", d, datetime(2026, 7, 3, 15, 50, tzinfo=timezone.utc))) == 2
+
+
+# ------------------------------------------------------------ Broker-Stop (Review Trade 5, User 2026-12-09)
+def test_broker_stop_puffer_und_quittung():
+    cfg = {"broker_stop": {"puffer_pct": 1.0, "toleranz_pct": 0.3}}
+    p = {"symbol": "NSC", "stop": 327.2379, "stop_beruehrt": False}
+    q = ls.broker_stop(p, 1.0867, cfg)
+    assert q["stop_eur"] == round(327.2379 / 1.0867, 2)
+    assert q["stop_broker_vorschlag_eur"] == round(q["stop_eur"] * 0.99, 2)
+    assert q["stop_broker_quittung_offen"] is True and q["stop_broker_abweichung_pct"] is None
+    assert q["ausstieg_von_hand_faellig"] is False
+    ok = ls.broker_stop({**p, "stop_broker_eur": q["stop_broker_vorschlag_eur"]}, 1.0867, cfg)
+    assert ok["stop_broker_quittung_offen"] is False and ok["stop_broker_abweichung_pct"] == 0.0
+    # FX bewegt sich um 0,5 %: Quittung wieder offen
+    fx = ls.broker_stop({**p, "stop_broker_eur": q["stop_broker_vorschlag_eur"]}, 1.0867 * 1.005, cfg)
+    assert fx["stop_broker_quittung_offen"] is True
+    # Regel-Stop an der Heimatboerse beruehrt: Ausstieg von Hand
+    assert ls.broker_stop({**p, "stop_beruehrt": True}, 1.0867, cfg)["ausstieg_von_hand_faellig"] is True
+    assert p.get("stop_eur") is None                       # Eingabe bleibt unveraendert
+
+
+def test_broker_stop_ohne_config_ohne_puffer():
+    q = ls.broker_stop({"stop": 100.0}, 1.25, {})
+    assert q["stop_eur"] == 80.0 and q["stop_broker_vorschlag_eur"] == 80.0
