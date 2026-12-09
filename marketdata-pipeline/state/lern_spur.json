@@ -214,6 +214,20 @@
       "geprueft_bis": "2026-12-08",
       "hoechster_schluss": 652.95,
       "handelstage": 0
+    },
+    {
+      "symbol": "ANET",
+      "waehrung": "USD",
+      "einstieg_datum": "2026-12-08",
+      "einstieg_kurs": 193.62,
+      "stop_initial": 175.7049,
+      "stop": 175.7049,
+      "grund": "ATR ueber 6-%-Grenze (6,17 %), Papier-Trade auf User-Wunsch 2026-12-08 - kein Veto",
+      "checkliste": {
+        "score": "ohne Dossier",
+        "doc": null
+      },
+      "notiz": "User 2026-12-08: \"Als Papertrade auf jeden Fall\". Kreuz EMA20/EMA50 am Schluss 2026-12-08 laut Digest 2026-12-09 08:33 (EMA20 187,53 > EMA50 187,33; Vortag 186,89 < 187,07), Schluss 193,62 USD ueber EMA200 173,39, EMA50 > EMA200. ATR 11,9434 = 6,17 % > atr_pct_max 6 %, deshalb kein LS-2-Signal. Stop 193,62 - 1,5 x 11,9434 = 175,7049 USD (= 161,69 EUR bei EURUSD 1,0867). Werte aus dem Digest, nicht aus dem Lern-Job (ATR kann minimal abweichen). Papier-Start wie Vetos: Eroeffnung 2026-12-09 traegt der Job ein. Gehoert inhaltlich in die Hoch-ATR-Sonderspur (PR #94, noch nicht gemergt) - beim Review nach Trade 20 getrennt von echten Vetos auswerten."
     }
   ],
   "abgelehnt_abgeschlossen": [
