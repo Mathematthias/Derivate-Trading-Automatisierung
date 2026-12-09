@@ -24,31 +24,6 @@
       "r_offen": -0.0,
       "geprueft_bis": "2026-12-08",
       "abgesichert": false
-    },
-    {
-      "symbol": "NSC",
-      "waehrung": "USD",
-      "einstieg_datum": "2026-12-03",
-      "einstieg_kurs": 338.535,
-      "einstieg_eur": 312.85,
-      "stueck": 3,
-      "einsatz_eur": 938.55,
-      "stop_initial": 327.2379,
-      "stop": 327.2379,
-      "stop_eur": 301.12,
-      "checkliste": {
-        "score": "5/7",
-        "doc": "trading/Lern-Kandidaten_2026-12-03.md"
-      },
-      "stop_platz": "gettex",
-      "notiz": "Fill 3 x 312,85 EUR (User 2026-12-03, Abendcheck-Chat), ISIN US6558441084, Journal #29 AV. Handelsplatz und Gebuehr nicht genannt: Annahme gettex, Gebuehr 0,00 (Volumen 938,55 EUR >= 500). einstieg_kurs = 312,85 x EURUSD 1,0821 (Digest 2026-12-03 18:04, Annahme) = 338.5350 USD. Job-Vorschlag 4 Stk, gekauft 3 (Abweichung User, Grund nicht genannt). Signal 2026-12-02 aus dem Lauf 2026-12-02T22:16Z auf Schlusskursen (Schluss 338,26 USD, ATR 7,3481). Stop = Job-Vorschlag 327,2379 USD = 301,78 EUR (EURUSD 1,0844); zum Fill-Kurs 1,0821 waeren es 302,41 EUR, Abweichung 0,21 % < 0,3 %, keine Anpassung noetig. Stop auf gettex (USD-Regel 2026-11-11). Anfangsrisiko (einstieg - stop_initial) x 3 / 1,0821 = 31.32 EUR (Plan 4 Stk 40,66 EUR). Uebernahmeziel UNP (Deal 1 UNP + 88,82 USD bar), fuer das Review nach Trade 5 vorgemerkt: gehoeren Uebernahmeziele ins Universum? Lern-Trade 6 von 20. || STOP IM BROKER 2026-12-08 (User, Chat nach Morning Check: \"Die Stops sind scharf\"): 301,03 EUR auf gettex = stop_eur des Jobs (Stand 2026-12-07, EURUSD 1,0871; 327,2379 USD unveraendert). Aenderung gegen Vortag 302,30 EUR = -0,42 % > 0,3 %, reine Waehrungsanpassung.",
-      "stop_beruehrt": true,
-      "hoechster_schluss": 338.91,
-      "handelstage": 3,
-      "zeitausstieg_faellig": false,
-      "geprueft_bis": "2026-12-08",
-      "abgesichert": false,
-      "r_offen": -0.8
     }
   ],
   "abgeschlossen": [
@@ -168,9 +143,41 @@
       "ausstieg_eur": 186.05,
       "grund_ausstieg": "fehler",
       "r": -1.01
+    },
+    {
+      "symbol": "NSC",
+      "waehrung": "USD",
+      "einstieg_datum": "2026-12-03",
+      "einstieg_kurs": 338.535,
+      "einstieg_eur": 312.85,
+      "stueck": 3,
+      "einsatz_eur": 938.55,
+      "stop_initial": 327.2379,
+      "stop": 327.2379,
+      "stop_eur": 301.12,
+      "checkliste": {
+        "score": "5/7",
+        "doc": "trading/Lern-Kandidaten_2026-12-03.md"
+      },
+      "stop_platz": "gettex",
+      "notiz": "Fill 3 x 312,85 EUR (User 2026-12-03, Abendcheck-Chat), ISIN US6558441084, Journal #29 AV. Handelsplatz und Gebuehr nicht genannt: Annahme gettex, Gebuehr 0,00 (Volumen 938,55 EUR >= 500). einstieg_kurs = 312,85 x EURUSD 1,0821 (Digest 2026-12-03 18:04, Annahme) = 338.5350 USD. Job-Vorschlag 4 Stk, gekauft 3 (Abweichung User, Grund nicht genannt). Signal 2026-12-02 aus dem Lauf 2026-12-02T22:16Z auf Schlusskursen (Schluss 338,26 USD, ATR 7,3481). Stop = Job-Vorschlag 327,2379 USD = 301,78 EUR (EURUSD 1,0844); zum Fill-Kurs 1,0821 waeren es 302,41 EUR, Abweichung 0,21 % < 0,3 %, keine Anpassung noetig. Stop auf gettex (USD-Regel 2026-11-11). Anfangsrisiko (einstieg - stop_initial) x 3 / 1,0821 = 31.32 EUR (Plan 4 Stk 40,66 EUR). Uebernahmeziel UNP (Deal 1 UNP + 88,82 USD bar), fuer das Review nach Trade 5 vorgemerkt: gehoeren Uebernahmeziele ins Universum? Lern-Trade 6 von 20. || STOP IM BROKER 2026-12-08 (User, Chat nach Morning Check: \"Die Stops sind scharf\"): 301,03 EUR auf gettex = stop_eur des Jobs (Stand 2026-12-07, EURUSD 1,0871; 327,2379 USD unveraendert). Aenderung gegen Vortag 302,30 EUR = -0,42 % > 0,3 %, reine Waehrungsanpassung. || VERKAUF 2026-12-08 abends (User, gemeldet 2026-12-09): 3 x 300,15 EUR auf gettex, Broker-Stop 301,03 EUR ausgeloest, Gebuehr 0,00 (Annahme, Volumen 900,45 EUR >= 500), Journal #29 AV zu schliessen. Regel-Stop 327,2379 USD am 2026-12-08 an der NYSE beruehrt (Job: stop_beruehrt true, Schluss ~329,50 USD) -> grund_ausstieg stop. ausstieg_kurs = 300,15 x EURUSD 1,0867 (Job 2026-12-08, Annahme) = 326,17 USD. G/V 900,45 - 938,55 = -38.10 EUR / Anfangsrisiko 31.32 EUR = -1.22 R; davon Slippage unter Broker-Stop (301,03 - 300,15) x 3 = 2,64 EUR = 0,08 R und FX seit Einstieg (Stop 302,41 EUR zum Fill-Kurs gegen 301,03) x 3 = 4,14 EUR = 0,13 R.",
+      "stop_beruehrt": true,
+      "hoechster_schluss": 338.91,
+      "handelstage": 3,
+      "zeitausstieg_faellig": false,
+      "geprueft_bis": "2026-12-08",
+      "abgesichert": false,
+      "r_offen": -0.8,
+      "ausstieg_datum": "2026-12-08",
+      "ausstieg_kurs": 326.173,
+      "ausstieg_eur": 300.15,
+      "grund_ausstieg": "stop",
+      "r": -1.22
     }
   ],
-  "reviews": {},
+  "reviews": {
+    "5": "2026-12-09"
+  },
   "kandidaten": [],
   "sperre": null,
   "stand": "2026-12-08",
