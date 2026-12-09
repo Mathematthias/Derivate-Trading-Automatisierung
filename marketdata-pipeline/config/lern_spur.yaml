@@ -43,6 +43,16 @@ weitere_suffixe: {".SW": "CHF"}
 max_je_waehrung: {CHF: 1}
 
 reviews: [5, 10, 15, 20]
+
+# Broker-Stop fuer USD- und CHF-Werte (Review nach Trade 5, User 2026-12-09, Entscheid A1 + A2).
+# Bis Trade 5 hatten drei von vier Ausstiegen eine Luecke zwischen Regel (Heimatwaehrung, Heimatboerse)
+# und Broker-Stop (EUR, gettex). A2: Broker-Stop puffer_pct unter dem Regel-Stop in EUR; beruehrt der Kurs
+# an der Heimatboerse den Regel-Stop, ist der Ausstieg von Hand faellig. A1: Der vom User gemeldete
+# Broker-Stop steht in stop_broker_eur; weicht er um mehr als toleranz_pct vom Vorschlag ab, bleibt die
+# Quittung offen. Die Regel LS-2 selbst bleibt unveraendert.
+broker_stop:
+  puffer_pct: 1.0
+  toleranz_pct: 0.3
 notbremse_r: -10         # User 2026-11-07: -6 R loeste in 23-26 % der 20er-Fenster aus (LERNSPUR_NOTBREMSE.md), -10 R in 9 %
 
 # Papier-Sonderspur Hoch-ATR (User 2026-11-19, ANET/NET fielen durch die 6-%-Grenze, die nie gemessen wurde):
