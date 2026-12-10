@@ -40,7 +40,8 @@
         "doc": "trading/Lern-Kandidaten_2026-12-10.md"
       },
       "stop_platz": "gettex",
-      "notiz": "Fill 1 x 589,00 EUR (User 2026-12-10, nach 15:30), ISIN US74762E1029, Journal #30 AV (Trading_Journal_20261210.xlsx). Handelsplatz und Gebuehr nicht genannt: Annahme gettex, Gebuehr 0,00 (Volumen 589 EUR >= 500). einstieg_kurs = 589,00 x EURUSD 1,0803 (Digest 2026-12-10 16:04, Annahme) = 636.2967 USD. Signal 2026-12-09 aus dem Lauf 2026-12-09T22:16Z auf Schlusskursen (Schluss 640,31 USD, ATR 33,8945, ext20_atr 0,60). Stop = Job-Vorschlag 589,4683 USD = 545,65 EUR bei EURUSD 1,0803; Broker-Stop 1 % darunter ~540,20 EUR auf gettex, Quittung offen bis 'Stop gesetzt'. Anfangsrisiko (636,2967 - 589,4683) x 1 / 1,0803 = 43,35 EUR (Plan 46,70 EUR). Vertiefung trading/PWR_Vertiefung_2026-12-10.md. Lern-Trade 7 von 20."
+      "notiz": "Fill 1 x 589,00 EUR (User 2026-12-10, nach 15:30), ISIN US74762E1029, Journal #30 AV (Trading_Journal_20261210.xlsx). Handelsplatz und Gebuehr nicht genannt: Annahme gettex, Gebuehr 0,00 (Volumen 589 EUR >= 500). einstieg_kurs = 589,00 x EURUSD 1,0803 (Digest 2026-12-10 16:04, Annahme) = 636.2967 USD. Signal 2026-12-09 aus dem Lauf 2026-12-09T22:16Z auf Schlusskursen (Schluss 640,31 USD, ATR 33,8945, ext20_atr 0,60). Stop = Job-Vorschlag 589,4683 USD = 545,65 EUR bei EURUSD 1,0803; Broker-Stop 1 % darunter ~540,20 EUR auf gettex, Quittung offen bis 'Stop gesetzt'. Anfangsrisiko (636,2967 - 589,4683) x 1 / 1,0803 = 43,35 EUR (Plan 46,70 EUR). Vertiefung trading/PWR_Vertiefung_2026-12-10.md. Lern-Trade 7 von 20. || STOP GESETZT 2026-12-10 (User, Chat): Broker-Stop 540,00 EUR auf gettex = Vorschlag ~540,20 EUR (545,65 x 0,99 bei EURUSD 1,0803), Abweichung -0,04 % < 0,3 %.",
+      "stop_broker_eur": 540.0
     }
   ],
   "abgeschlossen": [
