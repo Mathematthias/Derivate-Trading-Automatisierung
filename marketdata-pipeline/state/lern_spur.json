@@ -293,6 +293,20 @@
       "geprueft_bis": "2026-12-09",
       "hoechster_schluss": 195.0,
       "handelstage": 0
+    },
+    {
+      "symbol": "CSCO",
+      "waehrung": "USD",
+      "einstieg_datum": "2026-12-09",
+      "einstieg_kurs": 120.57,
+      "stop_initial": 113.9256,
+      "stop": 113.9256,
+      "grund": "Schattenwertung 3/7 und +20 % in den letzten Tagen (User 2026-12-10)",
+      "checkliste": {
+        "score": "3/7",
+        "doc": "trading/Lern-Kandidaten_2026-12-10.md"
+      },
+      "notiz": "Veto 2026-12-10 (User, Chat nach Morning Check). Signal 2026-12-09 aus dem Lauf 2026-12-09T22:16Z auf Schlusskursen (Schluss 120.57 USD, ATR 4.4296, ext20_atr 3.57, Job-Vorschlag 8 Stk, r_eur_effektiv 48.83 EUR, Stop 113.9256 USD = 104.65 EUR). Signal hatte zug=true. Papier-Start wie realer Fill: Eroeffnung 2026-12-10 traegt der Job ein, Stop vom Signalschluss, R auf das geplante Risiko. Blockiert kein Budget."
     }
   ],
   "abgelehnt_abgeschlossen": [
