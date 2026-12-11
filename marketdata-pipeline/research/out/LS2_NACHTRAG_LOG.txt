@@ -1,4 +1,4 @@
-# Nachtrag LS-2-Diagnose (2026-12-11 22:13 UTC), explorativ
+# Nachtrag LS-2-Diagnose (2026-12-11 22:29 UTC), explorativ
 
 Siehe Kopf von `research/nachtrag_ls2.py`. Nicht im vorab festgelegten Protokoll.
 
@@ -50,9 +50,9 @@ Backtest-Signale 38, Job-Logik-Signale 36, beide 36. Signale, die die Job-Logik 
 
 ## N2 Ergebnis zum Alter von 15 Handelstagen (geschlossen = Endergebnis, offen = Schlusskurs)
 
-Backtest-Monatskohorten 2009 bis 2026-10 (n >= 15): 186, Mittel +0.16 R, 10-%-Quantil -0.58, 5-%-Quantil -0.73. Kohorte ab 2026-11-06 mit Alter >= 15 HT: n = 38, Mittel -0.45 R, schlechter als 84% der Monatskohorten.
+Backtest-Monatskohorten 2009 bis 2026-10 (n >= 15): 186, Mittel +0.16 R, 10-%-Quantil -0.58, 5-%-Quantil -0.73. Kohorte ab 2026-11-06 mit Alter >= 15 HT: n = 27, Mittel -0.69 R, schlechter als 94% der Monatskohorten.
 
-Zum Vergleich je Signal (Backtest): Anteil mit R15 > 0: 44%, Median -0.47. Live-Kohorte: Anteil > 0: 18%.
+Zum Vergleich je Signal (Backtest): Anteil mit R15 > 0: 44%, Median -0.47. Live-Kohorte: Anteil > 0: 7%.
 
 ## N3 Regeltreues LS-2-Portfolio ab 2026-11-06 (vereinfachter Budget-Zaehler)
 
