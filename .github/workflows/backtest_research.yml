@@ -1,0 +1,56 @@
+name: Research-Backtest (LS-2-Diagnose 2026-12-12)
+
+# Reine Messung (L24). Laeuft bei Push auf research/**-Branches (kein Merge nach main noetig)
+# und schreibt den Bericht nach marketdata-pipeline/research/out/ auf denselben Branch.
+# 2026-12-12: LS-2-Diagnose, Chart-Einstieg, Chart-Veto, Hoch-ATR (User-Auftrag 2026-12-11).
+
+on:
+  push:
+    branches: ['research/**']
+    paths: ['marketdata-pipeline/research/*.py', 'marketdata-pipeline/research/in/*', '.github/workflows/backtest_research.yml']
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  backtest:
+    runs-on: ubuntu-latest
+    timeout-minutes: 170
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+          cache: 'pip'
+      - name: Install
+        working-directory: marketdata-pipeline
+        run: |
+          pip install --upgrade pip
+          pip install -r requirements.txt
+      - name: Cache Kursdaten
+        uses: actions/cache/restore@v4
+        with:
+          path: marketdata-pipeline/work
+          key: bt-diag-${{ github.run_id }}
+          restore-keys: bt-diag-
+      - name: Backtest
+        working-directory: marketdata-pipeline
+        run: |
+          mkdir -p work research/out
+          python research/diagnose_ls2.py --cfg config --out research/out 2>&1 | tee research/out/LS2_DIAG_LOG.txt
+      - name: Cache sichern
+        if: always()
+        uses: actions/cache/save@v4
+        with:
+          path: marketdata-pipeline/work
+          key: bt-diag-${{ github.run_id }}
+      - name: Commit
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add marketdata-pipeline/research/out
+          git commit -m "research: Backtest-Ergebnis ($(date -u +%Y-%m-%dT%H:%MZ))" || exit 0
+          git pull --rebase origin "${GITHUB_REF_NAME}"
+          git push origin "HEAD:${GITHUB_REF_NAME}"
