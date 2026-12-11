@@ -74,6 +74,8 @@ def r_alter(A, i, alter=15):
     if not np.isfinite(e) or e <= stop:
         return np.nan
     r, x, art, ht, mae = dg.sim(A, i + 1, e, stop, rp, "open")
+    if art == "offen" and x < i + 1 + alter:
+        return np.nan  # Korrektur 2026-12-12 (Pruefagent): offene Trades juenger als `alter` nicht mitzaehlen
     if x <= i + 1 + alter:
         return r
     k = i + 1 + alter

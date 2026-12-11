@@ -41,7 +41,8 @@ jobs:
           # Lauf 1 (2026-12-11 22:05Z): diagnose_ls2.py, Ergebnis im Branch. Lauf 2: Nachtrag auf denselben Daten (Cache).
           if [ ! -f work/bt_cache_diag.pkl ]; then python research/diagnose_ls2.py --cfg config --out research/out; fi
           # Lauf 2 (22:13Z): nachtrag_ls2.py. Lauf 3: Datumsfehler im Job-Download.
-          python research/datum_ls2.py 2>&1 | tee research/out/LS2_DATUM_LOG.txt
+          # Lauf 3: datum_ls2.py. Lauf 4: Nachtrag mit korrigierter Altersgrenze (N2).
+          python research/nachtrag_ls2.py --out research/out 2>&1 | tee research/out/LS2_NACHTRAG_LOG.txt
       - name: Cache sichern
         if: always()
         uses: actions/cache/save@v4
