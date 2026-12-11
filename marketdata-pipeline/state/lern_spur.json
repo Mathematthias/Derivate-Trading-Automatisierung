@@ -24,36 +24,6 @@
       "r_offen": 0.05,
       "geprueft_bis": "2026-12-10",
       "abgesichert": false
-    },
-    {
-      "symbol": "PWR",
-      "waehrung": "USD",
-      "einstieg_datum": "2026-12-10",
-      "einstieg_kurs": 636.2967,
-      "einstieg_eur": 589.0,
-      "stueck": 1,
-      "einsatz_eur": 589.0,
-      "stop_initial": 589.4683,
-      "stop": 589.4683,
-      "checkliste": {
-        "score": "6/7",
-        "doc": "trading/Lern-Kandidaten_2026-12-10.md"
-      },
-      "stop_platz": "gettex",
-      "notiz": "Fill 1 x 589,00 EUR (User 2026-12-10, nach 15:30), ISIN US74762E1029, Journal #30 AV (Trading_Journal_20261210.xlsx). Handelsplatz und Gebuehr nicht genannt: Annahme gettex, Gebuehr 0,00 (Volumen 589 EUR >= 500). einstieg_kurs = 589,00 x EURUSD 1,0803 (Digest 2026-12-10 16:04, Annahme) = 636.2967 USD. Signal 2026-12-09 aus dem Lauf 2026-12-09T22:16Z auf Schlusskursen (Schluss 640,31 USD, ATR 33,8945, ext20_atr 0,60). Stop = Job-Vorschlag 589,4683 USD = 545,65 EUR bei EURUSD 1,0803; Broker-Stop 1 % darunter ~540,20 EUR auf gettex, Quittung offen bis 'Stop gesetzt'. Anfangsrisiko (636,2967 - 589,4683) x 1 / 1,0803 = 43,35 EUR (Plan 46,70 EUR). Vertiefung trading/PWR_Vertiefung_2026-12-10.md. Lern-Trade 7 von 20. || STOP GESETZT 2026-12-10 (User, Chat): Broker-Stop 540,00 EUR auf gettex = Vorschlag ~540,20 EUR (545,65 x 0,99 bei EURUSD 1,0803), Abweichung -0,04 % < 0,3 %.",
-      "stop_broker_eur": 540.0,
-      "stop_beruehrt": false,
-      "hoechster_schluss": 636.2967,
-      "handelstage": 0,
-      "zeitausstieg_faellig": false,
-      "r_offen": -0.81,
-      "geprueft_bis": "2026-12-10",
-      "abgesichert": false,
-      "stop_eur": 546.97,
-      "stop_broker_vorschlag_eur": 541.5,
-      "stop_broker_abweichung_pct": -0.28,
-      "stop_broker_quittung_offen": false,
-      "ausstieg_von_hand_faellig": false
     }
   ],
   "abgeschlossen": [
@@ -203,6 +173,41 @@
       "ausstieg_eur": 300.15,
       "grund_ausstieg": "stop",
       "r": -1.22
+    },
+    {
+      "symbol": "PWR",
+      "waehrung": "USD",
+      "einstieg_datum": "2026-12-10",
+      "einstieg_kurs": 636.2967,
+      "einstieg_eur": 589.0,
+      "stueck": 1,
+      "einsatz_eur": 589.0,
+      "stop_initial": 589.4683,
+      "stop": 589.4683,
+      "checkliste": {
+        "score": "6/7",
+        "doc": "trading/Lern-Kandidaten_2026-12-10.md"
+      },
+      "stop_platz": "gettex",
+      "notiz": "Fill 1 x 589,00 EUR (User 2026-12-10, nach 15:30), ISIN US74762E1029, Journal #30 AV (Trading_Journal_20261210.xlsx). Handelsplatz und Gebuehr nicht genannt: Annahme gettex, Gebuehr 0,00 (Volumen 589 EUR >= 500). einstieg_kurs = 589,00 x EURUSD 1,0803 (Digest 2026-12-10 16:04, Annahme) = 636.2967 USD. Signal 2026-12-09 aus dem Lauf 2026-12-09T22:16Z auf Schlusskursen (Schluss 640,31 USD, ATR 33,8945, ext20_atr 0,60). Stop = Job-Vorschlag 589,4683 USD = 545,65 EUR bei EURUSD 1,0803; Broker-Stop 1 % darunter ~540,20 EUR auf gettex, Quittung offen bis 'Stop gesetzt'. Anfangsrisiko (636,2967 - 589,4683) x 1 / 1,0803 = 43,35 EUR (Plan 46,70 EUR). Vertiefung trading/PWR_Vertiefung_2026-12-10.md. Lern-Trade 7 von 20. || STOP GESETZT 2026-12-10 (User, Chat): Broker-Stop 540,00 EUR auf gettex = Vorschlag ~540,20 EUR (545,65 x 0,99 bei EURUSD 1,0803), Abweichung -0,04 % < 0,3 %. || VERKAUF 2026-12-11 vor 15:30 (User, Chat 2026-12-11 abends): 1 x 535,20 EUR auf gettex, Broker-Stop 540,00 EUR VORBOERSLICH ausgeloest, Gebuehr 0,00 (Annahme gettex, Volumen 535,20 EUR >= 500), Journal #30 AV geschlossen. Regel-Stop 589,4683 USD an der NYSE NICHT beruehrt: Tagestief 2026-12-11 589,50 USD (3 Cent darueber), Schluss 596,07 USD (Digest 2026-12-11 22:04); 2026-12-10 laut Job ebenfalls nicht beruehrt. Regelgemaess waere die Position offen, daher grund_ausstieg fehler (Ausfuehrung/Handelsplatz: vorboerslicher gettex-Kurs rund 2 % unter dem NYSE-Gegenwert, 1-%-Puffer aus Entscheid A2 reichte nicht), Klassifikation analog NDX1 #22. ausstieg_kurs = 535,20 x EURUSD 1.0786 (Digest 2026-12-11 22:04, Annahme; genaue Uhrzeit nicht genannt) = 577.27 USD. G/V 535,20 - 589,00 = -53.80 EUR / Anfangsrisiko 43.35 EUR = -1.24 R; davon Puffer Broker-Stop (545,65 - 540,00) = 5,65 EUR = 0,13 R und Slippage unter Broker-Stop (540,00 - 535,20) = 4,80 EUR = 0,11 R. Dritter Ausfuehrungsfehler mit Handelsplatz-/FX-Bezug (NDX1 #22, CFR, PWR) - fuer die naechste Review-Runde vorgemerkt.",
+      "stop_broker_eur": 540.0,
+      "stop_beruehrt": false,
+      "hoechster_schluss": 636.2967,
+      "handelstage": 0,
+      "zeitausstieg_faellig": false,
+      "r_offen": -0.81,
+      "geprueft_bis": "2026-12-10",
+      "abgesichert": false,
+      "stop_eur": 546.97,
+      "stop_broker_vorschlag_eur": 541.5,
+      "stop_broker_abweichung_pct": -0.28,
+      "stop_broker_quittung_offen": false,
+      "ausstieg_von_hand_faellig": false,
+      "ausstieg_datum": "2026-12-11",
+      "ausstieg_kurs": 577.2667,
+      "ausstieg_eur": 535.2,
+      "grund_ausstieg": "fehler",
+      "r": -1.24
     }
   ],
   "reviews": {
@@ -307,6 +312,20 @@
       "geprueft_bis": "2026-12-10",
       "hoechster_schluss": 119.5,
       "handelstage": 0
+    },
+    {
+      "symbol": "YSN.DE",
+      "waehrung": "EUR",
+      "einstieg_datum": "2026-12-10",
+      "einstieg_kurs": 253.5,
+      "stop_initial": 235.5767,
+      "stop": 235.5767,
+      "grund": "Einstieg unguenstig: +27 % in sechs Handelstagen, am 52W-Hoch/Widerstand 255-268, RSI 1D 71 / 4h 76 (User 2026-12-11)",
+      "checkliste": {
+        "score": "6/7",
+        "doc": "trading/Lern-Kandidaten_2026-12-11.md"
+      },
+      "notiz": "Veto 2026-12-11 (User, Chat nach Abend-Check, Auswahl 'Ja, als Veto'; Chart 4h+1D TradingView). Signal 2026-12-10 aus dem Lauf 2026-12-10T22:16Z auf Schlusskursen (Schluss 253,50 EUR, ATR 11,9489, ext20_atr 2,79, Job-Vorschlag 2 Stk, r_eur_effektiv 35,85 EUR, Stop 235,5767 EUR). Signal hatte zug=true. Papier-Start wie realer Fill: Eroeffnung 2026-12-11 (Xetra 252,00 laut Digest) traegt der Job ein, Stop vom Signalschluss, R auf das geplante Risiko. Hinweis fuers Review: zweites Veto mit Laufmuster-Grund nach CSCO (2026-12-10); Backtest-Bucket ext20 2-3 ATR lag bei +0,36 R, also nicht schlechter als der Schnitt. Ethik-Frage (Bundeswehr-Kunde) nicht entschieden, nicht Vetogrund. Blockiert kein Budget."
     }
   ],
   "abgelehnt_abgeschlossen": [
