@@ -1099,4 +1099,40 @@ rows:
   id: Z144
   status: offen
   added: '2026-12-05'
-updated: '2026-12-05T16:39:04+00:00'
+- date: '2026-12-15'
+  kat: 4
+  ereignis: 'Anthropic (ANT) Lockup-Tranche 1: 303 Mio Stueck frei (174 Mio Klasse A, 129 Mio Klasse N), rund 26,9 % des IPO-Streubesitzes von 1.127 Mio Stueck. Weitere Tranchen 2027-01-05 (303 Mio), 2027-01-19 (353 Mio), 2027-02-26 (353 Mio)'
+  werte: ANT, QQQ
+  wirkung: 'Angebotsseite mit Datum: freigegebene Menge gegen Streubesitz; vier Handelstage spaeter erzwingt die Nasdaq-100-Fast-Entry (Z140) passive Kaeufe. Grundlage der Kandidaten ANTLU und LUABS'
+  quelle: fool.com 2026-11-27 (Tranchentabelle), Abruf 2026-12-12
+  id: Z145
+  status: offen
+  added: '2026-12-12'
+- date: '2027-01-05'
+  kat: 4
+  ereignis: 'Anthropic (ANT) Lockup-Tranche 2: 303 Mio Stueck frei (174 Mio Klasse A, 129 Mio Klasse N)'
+  werte: ANT
+  wirkung: Angebotsseite mit Datum, zweite Stufe der Treppe; erste Stufe, die nach der Index-Aufnahme vom 2026-12-21 liegt und damit ohne begleitende passive Nachfrage trifft
+  quelle: fool.com 2026-11-27 (Tranchentabelle), Abruf 2026-12-12
+  id: Z146
+  status: offen
+  added: '2026-12-12'
+- date: '2027-02-01'
+  kat: 2
+  ereignis: 'RVO gibt die Gewinner der niederlaendischen Ausschreibung IJmuiden Ver Gamma-A und Gamma-B (2 x 1 GW) bekannt. ACHTUNG: belegt ist nur der MONAT Februar 2027, der Tag ist nicht veroeffentlicht - Datum als Monatsanfang gesetzt, beim Pflegelauf nachziehen'
+  werte: VWS.CO, PRY.MI, NEX.PA
+  wirkung: 'Mengensignal: der Zuschlag begruendet die Bestellmenge fuer Turbinen und Kabel, Inbetriebnahme 2032. Messpunkt des dritten Falsifikat-Teils von NLOW (ohne Zuschlag bzw. nur ein Bieter je Los)'
+  quelle: ocean-energyresources.com 2026-12-11, Abruf 2026-12-12
+  id: Z147
+  status: offen
+  added: '2026-12-12'
+- date: '2027-02-15'
+  kat: 2
+  ereignis: 'Erwartete Bekanntgabe der BNetzA-Zuschlaege fuer PV-Freiflaechenanlagen zum Gebotstermin 2026-12-01. ACHTUNG: EIGENE HERLEITUNG aus dem Vorlauf vergangener Runden (Termin 2026-07-01 bekanntgegeben 2026-08-18, Termin 2025-12-01 bekanntgegeben 2026-02-13), KEIN publizierter Termin'
+  werte: S92.DE
+  wirkung: 'Mengen- und Preissignal: Zuschlagsvolumen gegen die Basis von 3.300 MW und Hoehe der Zuschlagswerte. Einziger Messpunkt des Falsifikats von DESOL'
+  quelle: bundesnetzagentur.de, pv-magazine.de 2026-02-13, anschlusskraft.de; Abruf 2026-12-12
+  id: Z148
+  status: offen
+  added: '2026-12-12'
+updated: '2026-12-12T23:25:37+00:00'
