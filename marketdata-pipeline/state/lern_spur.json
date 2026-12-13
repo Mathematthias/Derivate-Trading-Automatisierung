@@ -218,15 +218,15 @@
       "symbol": "PLTR",
       "waehrung": "USD",
       "schluss": 179.83,
-      "r_eur_effektiv": 49.39,
+      "r_eur_effektiv": 49.25,
       "atr": 8.8585,
       "atr_pct": 0.0493,
       "stop_vorschlag": 166.5423,
-      "stop_vorschlag_eur": 154.75,
-      "stop_broker_vorschlag_eur": 153.2,
-      "schluss_eur": 167.1,
+      "stop_vorschlag_eur": 154.32,
+      "stop_broker_vorschlag_eur": 152.77,
+      "schluss_eur": 166.63,
       "stueck": 4,
-      "einsatz_eur": 668.39,
+      "einsatz_eur": 666.52,
       "ext20_atr": 0.44,
       "rang": 0.049260319763306915,
       "zug": true
@@ -234,8 +234,8 @@
   ],
   "sperre": null,
   "stand": "2026-12-11",
-  "eurusd": 1.0762,
-  "aktualisiert": "2026-12-12T22:16+00:00",
+  "eurusd": 1.0792,
+  "aktualisiert": "2026-12-13T22:16+00:00",
   "abgelehnt": [
     {
       "symbol": "HAG.DE",
@@ -420,7 +420,7 @@
     "kapital_frei_eur": 10814.85
   },
   "anzahl_zuege": 1,
-  "eurchf": 0.9309,
+  "eurchf": 0.9287,
   "hoch_atr": [],
   "hoch_atr_abgeschlossen": []
 }
