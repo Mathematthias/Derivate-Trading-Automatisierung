@@ -1,5 +1,5 @@
 {
-  "aktualisiert": "2026-12-12T22:05+00:00",
+  "aktualisiert": "2026-12-13T22:06+00:00",
   "basis": {
     "fenster_tage": 30,
     "gate_feld": "rel_index_pp",
@@ -7,53 +7,6 @@
     "hinweis": "gate_pp ist das Feld, das gate_feld nennt. mittelwert_pp ist die Rechnung der Laeufe bis 2026-11-07 (Index NICHT abgezogen), rel_index_pp die Definition der Regel."
   },
   "thesen": {
-    "OEL": {
-      "rel_index_pp": -2.59,
-      "mittelwert_pp": -9.85,
-      "n": 4,
-      "n_rel": 4,
-      "ausdruecke": [
-        {
-          "symbol": "VLO",
-          "index": "^GSPC",
-          "move_pct": -8.59,
-          "von": "2026-11-11",
-          "bis": "2026-12-11",
-          "index_move_pct": -7.26,
-          "rel_pp": -1.33
-        },
-        {
-          "symbol": "MPC",
-          "index": "^GSPC",
-          "move_pct": -13.69,
-          "von": "2026-11-11",
-          "bis": "2026-12-11",
-          "index_move_pct": -7.26,
-          "rel_pp": -6.43
-        },
-        {
-          "symbol": "XOM",
-          "index": "^GSPC",
-          "move_pct": -8.5,
-          "von": "2026-11-11",
-          "bis": "2026-12-11",
-          "index_move_pct": -7.26,
-          "rel_pp": -1.24
-        },
-        {
-          "symbol": "PSX",
-          "index": "^GSPC",
-          "move_pct": -8.61,
-          "von": "2026-11-11",
-          "bis": "2026-12-11",
-          "index_move_pct": -7.26,
-          "rel_pp": -1.35
-        }
-      ],
-      "fehler": [],
-      "gate_pp": -2.59,
-      "seit_katalysator": null
-    },
     "STAHL": {
       "rel_index_pp": -4.13,
       "mittelwert_pp": -9.12,
@@ -249,7 +202,7 @@
       "gate_pp": -3.23,
       "seit_katalysator": {
         "datum": "2026-12-09",
-        "ereignis": "NVDA 10-Q Q3 FY2027 - verlaengerte Frist nach Rule 12b-25 (NT 10-Q am 2026-12-04 eingereicht). Erster Ort, an dem eine SEC-Untersuchung mit Umsatzbezug oder eine Umsatzkorrektur stehen koennte; Frist eigene Herleitung aus der Regel",
+        "ereignis": "NVDA 10-Q Q3 FY2027 - GELIEFERT am 2026-12-09 (Lauf 2026-12-12 geprueft): SEC-Ermittlung erstmals von NVDA bestaetigt, Gegenstaende Megaspeed/Kunden, Exportkontrolle, interne Kontrolle, oeffentliche Angaben; KEIN Restatement, KEINE Umsatzkorrektur, Zahlen identisch zur Mitteilung 2026-11-17; zusaetzlich Grand-Jury-Subpoena N.D. Cal. (Dezember 2025) und Exportstrafen 'reasonably possible and could be material' ohne Rueckstellung. Falsifikat loest nach Wortlaut nicht aus, Schaerfung liegt Matthias vor",
         "rel_index_pp": -0.34,
         "mittelwert_pp": -2.98,
         "n": 1
@@ -590,6 +543,172 @@
       ],
       "fehler": [],
       "gate_pp": -0.42,
+      "seit_katalysator": null
+    },
+    "ANTLU": {
+      "rel_index_pp": null,
+      "mittelwert_pp": null,
+      "n": 0,
+      "n_rel": 0,
+      "ausdruecke": [],
+      "fehler": [
+        "ANT: Fenster 30d nicht abgedeckt"
+      ],
+      "gate_pp": null,
+      "seit_katalysator": null
+    },
+    "IPAY": {
+      "rel_index_pp": 1.9,
+      "mittelwert_pp": -5.36,
+      "n": 3,
+      "n_rel": 3,
+      "ausdruecke": [
+        {
+          "symbol": "SWED-A.ST",
+          "index": "^GSPC",
+          "move_pct": -4.03,
+          "von": "2026-11-11",
+          "bis": "2026-12-11",
+          "index_move_pct": -7.26,
+          "rel_pp": 3.23
+        },
+        {
+          "symbol": "DNB.OL",
+          "index": "^GSPC",
+          "move_pct": -3.44,
+          "von": "2026-11-11",
+          "bis": "2026-12-11",
+          "index_move_pct": -7.26,
+          "rel_pp": 3.82
+        },
+        {
+          "symbol": "PKO.WA",
+          "index": "^GSPC",
+          "move_pct": -8.62,
+          "von": "2026-11-10",
+          "bis": "2026-12-11",
+          "index_move_pct": -7.26,
+          "rel_pp": -1.36
+        }
+      ],
+      "fehler": [],
+      "gate_pp": 1.9,
+      "seit_katalysator": null
+    },
+    "PORT3": {
+      "rel_index_pp": 6.81,
+      "mittelwert_pp": 0.69,
+      "n": 2,
+      "n_rel": 2,
+      "ausdruecke": [
+        {
+          "symbol": "SBLK",
+          "index": "^GSPC",
+          "move_pct": -3.21,
+          "von": "2026-11-11",
+          "bis": "2026-12-11",
+          "index_move_pct": -7.26,
+          "rel_pp": 4.05
+        },
+        {
+          "symbol": "MAERSK-B.CO",
+          "index": "^STOXX50E",
+          "move_pct": 4.6,
+          "von": "2026-11-11",
+          "bis": "2026-12-11",
+          "index_move_pct": -4.97,
+          "rel_pp": 9.57
+        }
+      ],
+      "fehler": [],
+      "gate_pp": 6.81,
+      "seit_katalysator": null
+    },
+    "ETSOF": {
+      "rel_index_pp": 9.75,
+      "mittelwert_pp": 2.5,
+      "n": 2,
+      "n_rel": 2,
+      "ausdruecke": [
+        {
+          "symbol": "SUBC.OL",
+          "index": "^GSPC",
+          "move_pct": 15.96,
+          "von": "2026-11-11",
+          "bis": "2026-12-11",
+          "index_move_pct": -7.26,
+          "rel_pp": 23.22
+        },
+        {
+          "symbol": "TDW",
+          "index": "^GSPC",
+          "move_pct": -10.97,
+          "von": "2026-11-11",
+          "bis": "2026-12-11",
+          "index_move_pct": -7.26,
+          "rel_pp": -3.71
+        }
+      ],
+      "fehler": [
+        "DOF.OL: keine Kurse"
+      ],
+      "gate_pp": 9.75,
+      "seit_katalysator": null
+    },
+    "NDXDL": {
+      "rel_index_pp": 0.38,
+      "mittelwert_pp": -6.88,
+      "n": 5,
+      "n_rel": 5,
+      "ausdruecke": [
+        {
+          "symbol": "ALNY",
+          "index": "^GSPC",
+          "move_pct": 6.95,
+          "von": "2026-11-11",
+          "bis": "2026-12-11",
+          "index_move_pct": -7.26,
+          "rel_pp": 14.21
+        },
+        {
+          "symbol": "CRWV",
+          "index": "^GSPC",
+          "move_pct": -32.94,
+          "von": "2026-11-11",
+          "bis": "2026-12-11",
+          "index_move_pct": -7.26,
+          "rel_pp": -25.68
+        },
+        {
+          "symbol": "DXCM",
+          "index": "^GSPC",
+          "move_pct": -3.37,
+          "von": "2026-11-11",
+          "bis": "2026-12-11",
+          "index_move_pct": -7.26,
+          "rel_pp": 3.89
+        },
+        {
+          "symbol": "MCHP",
+          "index": "^GSPC",
+          "move_pct": -4.23,
+          "von": "2026-11-11",
+          "bis": "2026-12-11",
+          "index_move_pct": -7.26,
+          "rel_pp": 3.03
+        },
+        {
+          "symbol": "ODFL",
+          "index": "^GSPC",
+          "move_pct": -0.8,
+          "von": "2026-11-11",
+          "bis": "2026-12-11",
+          "index_move_pct": -7.26,
+          "rel_pp": 6.46
+        }
+      ],
+      "fehler": [],
+      "gate_pp": 0.38,
       "seit_katalysator": null
     }
   }
