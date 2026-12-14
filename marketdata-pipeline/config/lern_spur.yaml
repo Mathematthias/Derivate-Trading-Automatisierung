@@ -50,9 +50,13 @@ reviews: [5, 10, 15, 20]
 # an der Heimatboerse den Regel-Stop, ist der Ausstieg von Hand faellig. A1: Der vom User gemeldete
 # Broker-Stop steht in stop_broker_eur; weicht er um mehr als toleranz_pct vom Vorschlag ab, bleibt die
 # Quittung offen. Die Regel LS-2 selbst bleibt unveraendert.
+# 2026-12-12 (User, Diagnose LS-2, Option a): Stops direkt an NYSE gehen bei SB+ nicht. Der gettex-Stop ist nur
+# noch ein Notfall-Stop 8 % unter dem Regel-Stop (PWR loeste am 2026-12-11 vorboerslich ~2 % unter allem aus,
+# was die NYSE handelte). Regel-Ausstieg von Hand nach ausstieg_von_hand_faellig, US ab 15:30, CHF ab 09:00.
+# Toleranz 1,5 % statt 0,3 %: Ein Notfall-Stop muss nicht jeder FX-Bewegung folgen, nur ungefaehr 8 % tiefer liegen.
 broker_stop:
-  puffer_pct: 1.0
-  toleranz_pct: 0.3
+  puffer_pct: 8.0
+  toleranz_pct: 1.5
 notbremse_r: -10         # User 2026-11-07: -6 R loeste in 23-26 % der 20er-Fenster aus (LERNSPUR_NOTBREMSE.md), -10 R in 9 %
 
 # Papier-Sonderspur Hoch-ATR (User 2026-11-19, ANET/NET fielen durch die 6-%-Grenze, die nie gemessen wurde):
@@ -63,3 +67,29 @@ notbremse_r: -10         # User 2026-11-07: -6 R loeste in 23-26 % der 20er-Fens
 hoch_atr_papier:
   aktiv: true
   zusatz_symbole: [NET]
+
+# ---- Entscheide 2026-12-12 (User, Projekt-Doc trading/LS2_Diagnose_und_Chart-Regeln_2026-12-12.md) ----
+# 1 Bugfix: Vom 2026-11-09 bis 2026-12-03 meldete der Job 17 von 38 Signalen nicht (verspaetete Tagesbalken,
+#   Abgleich auf das globale Datum, 15-Monats-Fenster). Jetzt: jeder Wert auf seinem eigenen letzten Balken,
+#   Kreuzungen der letzten `tage` Balken werden nachgeholt (einmal gemeldet, Log signale_gemeldet), 3 J Historie.
+nachholen:
+  tage: 3
+# 3 Wahl-Einstieg (Backtest B4a gleichwertig mit B0, +-0,00 R, Fill 99 %): Kauf fruehestens zum Schluss der
+#   ersten gruenen 4h-Kerze nach einer roten in T+1..T+5, Stop = Fill - 1,5 ATR (Vortag). B0 (Eroeffnung T+1)
+#   bleibt erlaubt. Kandidaten mit Zug reservieren 1 R in `wartend`, bis Fill, Veto oder Fensterende.
+einstieg_wahl_4h:
+  aktiv: true
+  fenster_ht: 5
+# 4 Schattenflag A6: RSI14 auf 4h > 75 am Signalschluss (Backtest -0,38 R gegen Rest, vorlaeufig). Nur
+#   Information im Dossier; geflaggte Signale darf der User per Veto auf Papier legen. Keine Regel.
+schattenflag_rsi4h:
+  aktiv: true
+  schwelle: 75
+# 5 Hoch-ATR-Platz (User: 1 R, weil R nur 50 EUR): eine echte Position fuer ATR% ueber atr_pct_max bis 12 %,
+#   sonst LS-2-Regeln. Ausserhalb der 3 R, zaehlt nicht zu den 20 Lern-Trades und nicht zur Notbremse
+#   (Positionen tragen platz: hoch_atr). Die Papier-Sonderspur hoch_atr_papier laeuft als Messung weiter.
+hoch_atr_platz:
+  aktiv: true
+  atr_pct_max: 0.12
+  max_positionen: 1
+  r_eur: 50

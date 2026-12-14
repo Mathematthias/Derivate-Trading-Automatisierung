@@ -331,3 +331,112 @@ def test_broker_stop_puffer_und_quittung():
 def test_broker_stop_ohne_config_ohne_puffer():
     q = ls.broker_stop({"stop": 100.0}, 1.25, {})
     assert q["stop_eur"] == 80.0 and q["stop_broker_vorschlag_eur"] == 80.0
+
+
+# ---------------------------------------------------------------- Entscheide 2026-12-12
+def _kreuz_df():
+    base = list(np.linspace(50, 100, 220)) + list(np.linspace(100, 92, 25)) + list(np.linspace(92, 104, 30))
+    return _df(base)
+
+
+def test_nachholen_findet_kreuzung_der_letzten_tage_und_nur_einmal():
+    d = _kreuz_df()
+    k = [i for i in range(215, len(d)) if ls.signal_heute(d.iloc[:i + 1], CFG)][0]
+    x = d.iloc[:k + 3]                                  # Kreuzung liegt zwei Balken zurueck
+    stand = x.index[-1].date()
+    kand = ls.nachhol_kandidaten({"X": x}, {"X"}, CFG, 1.0, set(), set(), stand, 0.0, 0.06)
+    assert len(kand) == 1 and kand[0]["nachgeholt"] is True
+    assert kand[0]["signal_datum"] == x.index[k].date().isoformat()
+    assert kand[0]["schluss"] == round(float(x.Close.iloc[k]), 4)       # Stop vom Signalbalken
+    gem = {ls._gemeldet_key("X", x.index[k])}
+    assert ls.nachhol_kandidaten({"X": x}, {"X"}, CFG, 1.0, set(), gem, stand, 0.0, 0.06) == []
+    # Am Signaltag selbst: nicht nachgeholt
+    heute = ls.nachhol_kandidaten({"X": d.iloc[:k + 1]}, {"X"}, CFG, 1.0, set(), set(), d.index[k].date(), 0.0, 0.06)
+    assert heute and heute[0]["nachgeholt"] is False
+
+
+def test_nachholen_verspaeteter_balken_wird_trotzdem_geprueft():
+    d = _kreuz_df()
+    k = [i for i in range(215, len(d)) if ls.signal_heute(d.iloc[:i + 1], CFG)][0]
+    spaet = d.iloc[:k + 1]                              # dieser Wert hat den juengsten Balken noch nicht
+    stand = d.index[k + 1].date()                       # andere Werte sind einen Tag weiter
+    kand = ls.nachhol_kandidaten({"X": spaet}, {"X"}, CFG, 1.0, set(), set(), stand, 0.0, 0.06)
+    assert len(kand) == 1 and kand[0]["nachgeholt"] is True
+
+
+def test_sperre_zaehlt_hoch_atr_platz_nicht():
+    st = {"abgeschlossen": [{"r": -1.0}] * 4 + [{"r": -5.0, "platz": "hoch_atr"}] * 3, "reviews": {}}
+    assert ls.sperre(st, CFG) is None                   # 4 Lern-Trades, keine Notbremse
+
+
+def test_hoch_platz_markieren():
+    hk = [{"symbol": "A", "stueck": 2}, {"symbol": "B", "stueck": 3}]
+    ls.hoch_platz_markieren(hk, [], [], CFG)
+    assert hk[0]["zug"] is True and hk[1]["zug"] is False and hk[1]["grund"] == "Hoch-ATR-Platz belegt"
+    hk2 = [{"symbol": "C", "stueck": 2}]
+    ls.hoch_platz_markieren(hk2, [{"symbol": "A", "platz": "hoch_atr"}], [], CFG)
+    assert hk2[0]["zug"] is False
+
+
+def test_budget_ohne_hoch_platz_und_wartend_reserviert():
+    pos = [{"symbol": "A", "einstieg_kurs": 100, "stop_initial": 95, "stop": 95, "stueck": 10, "einsatz_eur": 1000},
+           {"symbol": "H", "einstieg_kurs": 50, "stop_initial": 44, "stop": 44, "stueck": 8, "einsatz_eur": 400,
+            "platz": "hoch_atr"}]
+    b = ls.budget([p for p in pos if p.get("platz") != "hoch_atr"], CFG, 1.0)
+    assert b["risiko_offen_r"] == 1.0
+
+
+def _stunden(tage, farben):
+    """Synthetische 60m-Balken: je Tag 7 Balken; farben je 4h-Kerze ('g' / 'r')."""
+    rows, idx = [], []
+    px = 100.0
+    for t, (f1, f2) in zip(tage, farben):
+        for j in range(7):
+            f = f1 if j < 4 else f2
+            o = px
+            c = o + (0.5 if f == "g" else -0.5)
+            rows.append((o, max(o, c) + 0.1, min(o, c) - 0.1, c))
+            idx.append(pd.Timestamp(t) + pd.Timedelta(hours=9, minutes=30) + pd.Timedelta(hours=j))
+            px = c
+    return pd.DataFrame(rows, columns=["Open", "High", "Low", "Close"], index=pd.DatetimeIndex(idx))
+
+
+def test_wahl_4h_erste_gruene_nach_roter():
+    tage = pd.bdate_range("2026-12-01", periods=6)
+    h = _stunden(tage, [("g", "g"), ("g", "r"), ("r", "g"), ("g", "g"), ("g", "g"), ("g", "g")])
+    k4 = ls.vier_h(h)
+    assert len(k4) == 12
+    x = ls.wahl_4h_ausgeloest(k4, tage[0].date().isoformat(), tage[5].date().isoformat())
+    assert x == {"tag": tage[2].date().isoformat(), "kerze": 2, "schluss": round(float(k4.Close.iloc[5]), 4)}
+    nie = ls.vier_h(_stunden(tage, [("g", "g")] * 6))
+    assert ls.wahl_4h_ausgeloest(nie, tage[0].date().isoformat(), tage[5].date().isoformat()) is None
+
+
+def test_rsi4h_am_braucht_balken_des_signaltags():
+    tage = pd.bdate_range("2026-10-01", periods=40)
+    k4 = ls.vier_h(_stunden(tage, [("g", "g")] * 40))
+    assert ls.rsi4h_am(k4, tage[-1]) == 100.0           # nur Anstiege
+    assert ls.rsi4h_am(k4, tage[-1] + pd.Timedelta(days=3)) is None
+
+
+def test_wartend_fortschreiben():
+    st = {"wartend": [{"symbol": "A", "wahl_4h_bis": "2026-12-10"}, {"symbol": "B", "wahl_4h_bis": "2026-12-20"},
+                      {"symbol": "C", "wahl_4h_bis": "2026-12-20"}]}
+    w = ls.wartend_fortschreiben(st, pd.Timestamp("2026-12-12").date(), {"C"})
+    assert [x["symbol"] for x in w] == ["B"]            # A abgelaufen, C gefuellt oder abgelehnt
+
+
+def test_b0_r_stop_und_offen():
+    d = _df(list(np.linspace(100, 120, 300)))
+    r, ex = ls._b0_r(d, 280, CFG)
+    assert r is None and ex is None                     # Aufwaertstrend, noch offen
+    c = list(np.linspace(100, 120, 290)) + list(np.linspace(119, 90, 10))
+    d2 = _df(c)
+    r2, ex2 = ls._b0_r(d2, 285, CFG)
+    assert r2 is not None and r2 < 0 and ex2 is not None
+
+
+def test_config_entscheide_2026_12_12():
+    assert CFG["broker_stop"]["puffer_pct"] == 8.0
+    assert CFG["hoch_atr_platz"]["aktiv"] and CFG["hoch_atr_platz"]["max_positionen"] == 1
+    assert CFG["einstieg_wahl_4h"]["fenster_ht"] == 5 and CFG["schattenflag_rsi4h"]["schwelle"] == 75

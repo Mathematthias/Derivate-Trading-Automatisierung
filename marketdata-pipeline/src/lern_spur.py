@@ -21,6 +21,9 @@ FILTER_SEITWAERTS.md und LERNSPUR_SLOTS.md):
            Fill: Einstieg Eroeffnung T+1, Stop vom Signalschluss, R auf das geplante Risiko
            (User 2026-11-09, LS2_EINSTIEG_T1.md; Gap > 1 ATR: Papier +1,63 R gegen real +0,54 R).
   Auswahl  bei mehr Signalen als Plaetzen: niedrigste ATR% zuerst (Auswahl-Test 2026-11-07).
+  Ergaenzt 2026-12-12 (User, Diagnose LS-2): Nachholen verpasster Signale (Bugfix), Wahl-Einstieg 4h,
+           Schattenflag RSI 4h > 75, Hoch-ATR-Platz (1 R, ATR 6-12 %), Regime-Infozeile, Broker-Stop
+           USD/CHF als Notfall-Stop 8 % unter dem Regel-Stop. Siehe Abschnitt "Entscheide 2026-12-12".
 
 Der Job laeuft nach US-Schluss und schreibt state/lern_spur.json:
   - kandidaten: heutige Signale, gerankt nach config.auswahl, mit Stueckzahl und Stop,
@@ -368,7 +371,7 @@ def papier_update(p: dict, d: pd.DataFrame, cfg: dict) -> dict:
 
 
 def sperre(st: dict, cfg: dict) -> Optional[str]:
-    zu = st.get("abgeschlossen", [])
+    zu = [t for t in st.get("abgeschlossen", []) if t.get("platz") != "hoch_atr"]   # Hoch-ATR-Platz zaehlt nicht
     n = len(zu)
     summe = sum(float(t.get("r", 0)) for t in zu)
     if summe <= cfg["notbremse_r"]:
@@ -416,11 +419,29 @@ def render(st: dict, cfg: dict) -> str:
               "| # | Symbol | Schluss | Stop | Stop € (gettex) | Stück | Einsatz € | R € | ATR % |", "|---|---|---|---|---|---|---|---|---|"]
         for i, c in enumerate(k[:max(n + 2, 3)], 1):
             mark = " ⚡" if c.get("zug") and not st.get("sperre") else ""
-            L.append(f"| {i}{mark} | {c['symbol']} | {c['schluss']} {c['waehrung']} | {c['stop_vorschlag']} | "
+            zusatz = (f" (nachgeholt, Signal {c.get('signal_datum')})" if c.get("nachgeholt") else "") + \
+                     (" [RSI 4h > 75]" if c.get("a6_rsi4h_ueber") else "")
+            L.append(f"| {i}{mark} | {c['symbol']}{zusatz} | {c['schluss']} {c['waehrung']} | {c['stop_vorschlag']} | "
                      f"{c.get('stop_vorschlag_eur', '–')} | {c['stueck']} | "
                      f"{c['einsatz_eur']:.0f} | {c['r_eur_effektiv']:.0f} | {c['atr_pct'] * 100:.1f} |")
     else:
         L.append("Heute keine Signale.")
+    hk = st.get("hoch_kandidaten", [])
+    if hk:
+        L += ["", "Hoch-ATR-Platz (1 Position, ausserhalb der 3 R): " + "; ".join(
+            f"{c['symbol']}{' ⚡' if c.get('zug') else ' (' + str(c.get('grund')) + ')'} ATR {c['atr_pct'] * 100:.1f} %"
+            for c in hk)]
+    for w in st.get("wartend", []):
+        x = w.get("wahl_4h_ausgeloest")
+        L.append(f"Wahl-Einstieg 4h offen: {w['symbol']} bis {w['wahl_4h_bis']}"
+                 + (f", ausgeloest am {x['tag']} (Kerze {x['kerze']}) zu {x['schluss']}" if x else ""))
+    rg = st.get("regime") or {}
+    if rg.get("puls30") is not None or rg.get("breite") is not None:
+        L.append(f"Info: Puls {rg.get('puls30')} R (letzte {rg.get('puls_n')} Universums-Signale), "
+                 f"Breite {rg.get('breite')} (keine Regel).")
+    if st.get("daten_veraltet"):
+        L.append(f"Tagesbalken verspaetet: {', '.join(st['daten_veraltet'][:12])}"
+                 + (" …" if len(st['daten_veraltet']) > 12 else "") + " (Signale werden nachgeholt).")
     zu = st.get("abgeschlossen", [])
     if zu:
         L += ["", f"Abgeschlossen: {len(zu)} Trades, Summe {sum(float(t.get('r', 0)) for t in zu):+.2f} R."]
@@ -460,14 +481,231 @@ def hoch_atr_lauf(st: dict, dd: dict, cfg: dict, syms: set, pos_syms: list, stan
     return lauf, fertig
 
 
+
+# ------------------------------------------------------------------ Entscheide 2026-12-12 (Diagnose LS-2)
+# Projekt-Doc trading/LS2_Diagnose_und_Chart-Regeln_2026-12-12.md, Branch research/ls2-diagnose-2026-12-12.
+# 1 Bugfix Job-Luecke: Vom 2026-11-09 bis 2026-12-03 fehlten 17 von 38 Signalen. Jeder Wert wird jetzt auf
+#   seinem EIGENEN letzten fertigen Balken geprueft (nicht mehr nur, wenn er auf den globalen `stand` faellt),
+#   Kreuzungen der letzten `nachhol_tage` Balken, die noch nicht gemeldet sind, werden nachgeholt
+#   (`nachgeholt` = True), und der Abruf laedt 3 Jahre, damit die EMA200 der des Backtests entspricht (GE).
+# 3 Wahl-Einstieg 4h (B4a): Kauf fruehestens zum Schluss der ersten gruenen 4h-Kerze nach einer roten,
+#   Fenster T+1..T+5, Stop = Fill - 1,5 ATR (ATR des Vortags). Backtest: gleichwertig mit B0. Kandidaten
+#   mit Zug reservieren Budget in `wartend`, bis Fill, Veto oder Fensterende.
+# 4 Schattenflag A6: RSI14 auf 4h > 75 am Signalschluss (Backtest -0,38 R, vorlaeufig). Nur Information;
+#   ein geflaggtes Signal darf der User per Veto auf Papier legen.
+# 5 Hoch-ATR-Platz: eine Position mit 1 R fuer ATR% 6-12 %, ausserhalb der 3 R und der 20 Lern-Trades.
+# 6 Regime-Infozeile: Puls (Oe R der letzten 30 geschlossenen Universums-Signale, Regel B0) und Marktbreite.
+#   Keine Handelsregel (kein Flag trug im Backtest).
+
+
+def signal_tage(d: pd.DataFrame, cfg: dict, n: int, atr_min: float, atr_max: float) -> list:
+    """Signaltage (Kreuzung wie kreuz_heute) unter den letzten n Balken mit atr_min <= ATR% <= atr_max."""
+    if len(d) < 211:
+        return []
+    s = cfg["signal"]
+    ue = d.ema20 > d.ema50
+    m = ue & ~ue.shift(fill_value=True) & (d.Close > d.ema200) & (d.atrp >= max(atr_min, s["atr_pct_min"]))
+    m = m & (d.atrp <= atr_max)
+    if s.get("ema50_ueber_ema200"):
+        m = m & (d.ema50 > d.ema200)
+    tail = m.iloc[-n:]
+    return [t for t, v in tail.items() if bool(v)]
+
+
+def _gemeldet_key(sym: str, t) -> str:
+    return f"{sym}|{pd.Timestamp(t).date().isoformat()}"
+
+
+def nachhol_kandidaten(dd: dict, syms: set, cfg: dict, fx_usd, ausschluss: set, gemeldet: set,
+                       stand, atr_min: float, atr_max: float) -> list[dict]:
+    """Kandidaten aus den letzten nachhol_tage Balken je Wert, die noch nicht gemeldet sind."""
+    n = int((cfg.get("nachholen") or {}).get("tage", 3))
+    out = []
+    for s, d in dd.items():
+        if s not in syms or s in ausschluss or d.empty:
+            continue
+        for t in signal_tage(d, cfg, n, atr_min, atr_max):
+            if _gemeldet_key(s, t) in gemeldet:
+                continue
+            k = kandidat(s, d.loc[:t], cfg, fx_usd)
+            k["signal_datum"] = pd.Timestamp(t).date().isoformat()
+            k["nachgeholt"] = pd.Timestamp(t).date() != stand
+            if k["nachgeholt"]:
+                k["schluss_aktuell"] = round(float(d.Close.iloc[-1]), 4)
+                if float(d.Close.iloc[-1]) <= k["stop_vorschlag"]:
+                    k["unter_stop"] = True
+            out.append(k)
+    return out
+
+
+def _bdays_nach(t: str, n: int) -> str:
+    return (pd.Timestamp(t) + pd.offsets.BDay(n)).date().isoformat()
+
+
+def wartend_fortschreiben(st: dict, stand, pos_syms: set) -> list[dict]:
+    """Reservierte Wahl-Einstiege behalten, bis Fill (Position), Veto (abgelehnt) oder Fensterende."""
+    bleiben = []
+    for w in st.get("wartend", []):
+        if w["symbol"] in pos_syms:
+            continue
+        if pd.Timestamp(w["wahl_4h_bis"]).date() < stand:
+            continue
+        bleiben.append(w)
+    return bleiben
+
+
+def _rsi(closes: pd.Series, period: int = 14) -> pd.Series:
+    delta = closes.diff()
+    up = delta.clip(lower=0.0).ewm(alpha=1 / period, adjust=False).mean()
+    dn = (-delta.clip(upper=0.0)).ewm(alpha=1 / period, adjust=False).mean()
+    with np.errstate(divide="ignore", invalid="ignore"):
+        rs = up / dn
+    return (100 - 100 / (1 + rs)).replace([np.inf, -np.inf], 100.0)
+
+
+def vier_h(h: pd.DataFrame) -> pd.DataFrame:
+    """60m -> 4h je Handelstag (Bloecke zu vier Stundenbalken, wie intraday_4h/TradingView), mit RSI14."""
+    if h is None or h.empty:
+        return pd.DataFrame()
+    h = h.dropna(subset=["Open", "High", "Low", "Close"]).sort_index()
+    idx = h.index.tz_localize(None) if getattr(h.index, "tz", None) is not None else h.index
+    h = h.set_axis(idx)
+    tag = pd.Series(idx.normalize(), index=idx)
+    blk = tag.groupby(tag).cumcount() // 4
+    g = h.groupby([tag.values, blk.values])
+    k = pd.DataFrame({"Open": g.Open.first(), "High": g.High.max(), "Low": g.Low.min(), "Close": g.Close.last()})
+    k.index = k.index.set_names(["tag", "block"])
+    k = k.reset_index()
+    k["rsi14"] = _rsi(k.Close).values
+    return k
+
+
+def rsi4h_am(k4: pd.DataFrame, t) -> Optional[float]:
+    if k4 is None or k4.empty:
+        return None
+    vor = k4[k4.tag <= pd.Timestamp(t).normalize()]
+    if vor.empty or vor.tag.iloc[-1] != pd.Timestamp(t).normalize() or len(vor) < 30:
+        return None
+    v = float(vor.rsi14.iloc[-1])
+    return round(v, 1) if np.isfinite(v) else None
+
+
+def wahl_4h_ausgeloest(k4: pd.DataFrame, signal_datum: str, bis: str) -> Optional[dict]:
+    """Erste gruene 4h-Kerze nach mindestens einer roten in T+1..T+5 (Backtest-Variante B4a)."""
+    if k4 is None or k4.empty:
+        return None
+    f = k4[(k4.tag > pd.Timestamp(signal_datum)) & (k4.tag <= pd.Timestamp(bis))]
+    rot = False
+    for _, z in f.iterrows():
+        if z.Close > z.Open:
+            if rot:
+                return {"tag": z.tag.date().isoformat(), "kerze": int(z.block) + 1, "schluss": round(float(z.Close), 4)}
+        else:
+            rot = True
+    return None
+
+
+def lade_1h(symbole: list[str]) -> dict[str, pd.DataFrame]:
+    if not symbole:
+        return {}
+    try:
+        import yfinance as yf
+        df = yf.download(sorted(set(symbole)), period="60d", interval="60m", auto_adjust=False,
+                         group_by="ticker", progress=False, threads=False)
+    except Exception as e:  # noqa: BLE001
+        print("1h-Abruf fehlgeschlagen:", e)
+        return {}
+    out = {}
+    for s in set(symbole):
+        try:
+            sub = df[s] if isinstance(df.columns, pd.MultiIndex) else df
+            sub = sub[["Open", "High", "Low", "Close"]].dropna(subset=["Close"])
+            if len(sub):
+                out[s] = vier_h(sub)
+        except Exception:  # noqa: BLE001
+            pass
+    return out
+
+
+def _b0_r(d: pd.DataFrame, i: int, cfg: dict) -> tuple[Optional[float], Optional[pd.Timestamp]]:
+    """Ergebnis eines Signals mit der Live-Regel B0 (Eroeffnung T+1, Stop vom Signalschluss, Chandelier,
+    Zeitausstieg). None, solange offen."""
+    O, H, L, C, A = (d.Open.to_numpy(float), d.High.to_numpy(float), d.Low.to_numpy(float),
+                     d.Close.to_numpy(float), d.atr.to_numpy(float))
+    n = len(C)
+    if i + 1 >= n:
+        return None, None
+    stop = C[i] - cfg["stop_atr"] * A[i]
+    rp = cfg["stop_atr"] * A[i]
+    e = O[i + 1]
+    if not np.isfinite(e) or e <= stop:
+        return 0.0, d.index[i + 1]
+    hoch = None
+    for j in range(i + 1, min(n, i + 1 + cfg["max_ht"] + 1)):
+        if L[j] <= stop:
+            return (min(O[j], stop) - e) / rp, d.index[j]
+        hoch = C[j] if hoch is None else max(hoch, C[j])
+        stop = max(stop, hoch - cfg["chandelier_atr"] * A[j])
+        if j - (i + 1) >= cfg["max_ht"]:
+            return (C[j] - e) / rp, d.index[j]
+    return None, None
+
+
+def regime(dd: dict, syms: set, cfg: dict, stand) -> dict:
+    """Infozeile (keine Regel): Puls = Oe R der letzten 30 bis `stand` geschlossenen Universums-Signale
+    (B0), Breite = Anteil der Werte mit aktuellem Balken und Schluss ueber EMA50."""
+    ende = []
+    s_cfg = cfg["signal"]
+    for s, d in dd.items():
+        if s not in syms or len(d) < 260:
+            continue
+        ue = d.ema20 > d.ema50
+        m = (ue & ~ue.shift(fill_value=True) & (d.Close > d.ema200) & (d.ema50 > d.ema200)
+             & (d.atrp >= s_cfg["atr_pct_min"]) & (d.atrp <= s_cfg["atr_pct_max"]))
+        for i in np.flatnonzero(m.to_numpy()):
+            if i < 210 or d.index[i] < d.index[-1] - pd.Timedelta(days=400):
+                continue
+            r, ex = _b0_r(d, int(i), cfg)
+            if r is not None:
+                ende.append((ex, r))
+    ende.sort(key=lambda x: x[0])
+    letzte = [r for ex, r in ende if pd.Timestamp(ex).date() <= stand][-30:]
+    akt = [d for s, d in dd.items() if s in syms and len(d) and d.index[-1].date() == stand]
+    breite = (sum(1 for d in akt if d.Close.iloc[-1] > d.ema50.iloc[-1]) / len(akt)) if len(akt) >= 50 else None
+    return {"puls30": round(float(np.mean(letzte)), 2) if len(letzte) >= 30 else None,
+            "puls_n": len(letzte), "breite": round(breite, 2) if breite is not None else None,
+            "breite_n": len(akt), "hinweis": "Information, keine Regel (Diagnose 2026-12-12: kein Regime-Flag trug)"}
+
+
+def hoch_platz_markieren(hk: list[dict], pos: list[dict], wartend: list[dict], cfg: dict) -> None:
+    """Hoch-ATR-Platz (User 2026-12-12): hoechstens max_positionen Positionen mit platz 'hoch_atr'."""
+    hp = cfg.get("hoch_atr_platz") or {}
+    belegt = sum(1 for p in pos if p.get("platz") == "hoch_atr") + sum(1 for w in wartend if w.get("platz") == "hoch_atr")
+    frei = int(hp.get("max_positionen", 1)) - belegt
+    for c in hk:
+        if c.get("unter_stop"):
+            c["zug"], c["grund"] = False, "unter Stop"
+        elif c["stueck"] <= 0:
+            c["zug"], c["grund"] = False, "0 Stueck"
+        elif frei <= 0:
+            c["zug"], c["grund"] = False, "Hoch-ATR-Platz belegt"
+        else:
+            c["zug"] = True
+            c.pop("grund", None)
+            frei -= 1
+
+
 # ------------------------------------------------------------------ main
+PERIODE = "3y"   # Bugfix 2026-12-12: 15 Monate verschoben die EMA200 gegen den Backtest (GE 2026-11-13)
+
+
 def _lade(symbole: list[str]) -> dict[str, pd.DataFrame]:
     import time
     import yfinance as yf
     out = {}
     for i in range(0, len(symbole), 50):
         chunk = symbole[i:i + 50]
-        df = yf.download(chunk, period="15mo", auto_adjust=True, group_by="ticker", progress=False, threads=True)
+        df = yf.download(chunk, period=PERIODE, auto_adjust=True, group_by="ticker", progress=False, threads=True)
         for s in chunk:
             try:
                 d = (df[s] if len(chunk) > 1 else df)[["Open", "High", "Low", "Close", "Volume"]].dropna(subset=["Close"])
@@ -505,9 +743,31 @@ def main(argv: Optional[list[str]] = None) -> int:
         fx_usd[w] = float(np.asarray(f).ravel()[-1]) if len(f) else ersatz
     dd = {s: ind(d) for s, d in daten.items()}
     stand = max(d.index[-1] for d in dd.values()).date()
-    kand = [kandidat(s, d, cfg, fx_usd) for s, d in dd.items()
-            if s in syms and s not in pos_syms and d.index[-1].date() == stand and signal_heute(d, cfg)]
-    kand.sort(key=lambda c: (math.isnan(c["rang"]), -c["rang"] if cfg["auswahl"]["absteigend"] else c["rang"]))
+    # Bugfix 2026-12-12: Werte mit verspaetetem Tagesbalken melden statt still zu verwerfen
+    st["daten_veraltet"] = sorted(s for s, d in dd.items() if s in syms and d.index[-1].date() < stand)[:60]
+    erstlauf = "signale_gemeldet" not in st
+    gemeldet = set(st.get("signale_gemeldet") or [])
+    wartend = wartend_fortschreiben(st, stand, set(pos_syms))
+    ausschluss = set(pos_syms) | {w["symbol"] for w in wartend}
+    amax = float(cfg["signal"]["atr_pct_max"])
+    kand = nachhol_kandidaten(dd, set(syms), cfg, fx_usd, ausschluss, gemeldet, stand, 0.0, amax)
+    hp = cfg.get("hoch_atr_platz") or {}
+    hk: list[dict] = []
+    if hp.get("aktiv"):
+        cfg_h = dict(cfg, r_eur=float(hp.get("r_eur", cfg["r_eur"])))
+        hk = nachhol_kandidaten(dd, set(syms) | set(zusatz), cfg_h, fx_usd, ausschluss, gemeldet, stand,
+                                amax + 1e-9, float(hp.get("atr_pct_max", 0.12)))
+        for c in hk:
+            c["platz"] = "hoch_atr"
+    if erstlauf:    # Erster Lauf mit Log: Vergangenes nicht nachholen, nur merken
+        for c in kand + hk:
+            if c.get("nachgeholt"):
+                gemeldet.add(_gemeldet_key(c["symbol"], c["signal_datum"]))
+        kand = [c for c in kand if not c.get("nachgeholt")]
+        hk = [c for c in hk if not c.get("nachgeholt")]
+    rk = lambda c: (math.isnan(c["rang"]), -c["rang"] if cfg["auswahl"]["absteigend"] else c["rang"])  # noqa: E731
+    kand.sort(key=rk)
+    hk.sort(key=rk)
     st["positionen"] = [stop_nachziehen(p, dd[p["symbol"]], cfg) if p["symbol"] in dd else p
                         for p in st.get("positionen", [])]
     for p in st["positionen"]:
@@ -520,11 +780,55 @@ def main(argv: Optional[list[str]] = None) -> int:
         (fertig if q.get("ausstieg_datum") else lauf).append(q)
     st["abgelehnt"], st["abgelehnt_abgeschlossen"] = lauf, fertig
     st["hoch_atr"], st["hoch_atr_abgeschlossen"] = hoch_atr_lauf(st, dd, cfg, set(syms), pos_syms, stand, fx_usd)
-    st["budget"] = budget(st["positionen"], cfg, fx_usd)
+    pos_ls2 = [p for p in st["positionen"] if p.get("platz") != "hoch_atr"]
+    w_ls2 = [w for w in wartend if w.get("platz") != "hoch_atr"]
+    st["budget"] = budget(pos_ls2, cfg, fx_usd)
+    st["budget"]["wartend_r"] = float(len(w_ls2))
+    bud_eff = dict(st["budget"])
+    bud_eff["risiko_frei_r"] = max(0.0, bud_eff["risiko_frei_r"] - len(w_ls2))
+    bud_eff["kapital_frei_eur"] = max(0.0, bud_eff["kapital_frei_eur"] - sum(float(w.get("einsatz_eur", 0)) for w in w_ls2))
+    # 4h: Schattenflag A6 und Wahl-Einstieg B4a
+    we = cfg.get("einstieg_wahl_4h") or {}
+    a6 = cfg.get("schattenflag_rsi4h") or {}
+    k4 = lade_1h([c["symbol"] for c in kand + hk] + [w["symbol"] for w in wartend]) if (we.get("aktiv") or a6.get("aktiv")) else {}
+    for c in kand + hk:
+        r4 = rsi4h_am(k4.get(c["symbol"]), c["signal_datum"]) if k4 else None
+        c["rsi4h"] = r4
+        c["a6_rsi4h_ueber"] = (r4 is not None and r4 > float(a6.get("schwelle", 75))) if a6.get("aktiv") else None
+    for w in wartend:
+        if k4 and w["symbol"] in k4:
+            w["wahl_4h_ausgeloest"] = wahl_4h_ausgeloest(k4[w["symbol"]], w["signal_datum"], w["wahl_4h_bis"])
     st["kandidaten"] = kand
+    st["hoch_kandidaten"] = hk
     st["sperre"] = sperre(st, cfg)
-    st["anzahl_zuege"] = (zuege_markieren(kand, st["budget"], st["positionen"], cfg.get("max_je_waehrung"))
-                          if not st.get("sperre") else 0)
+    if not st.get("sperre"):
+        gueltig = [c for c in kand if not c.get("unter_stop")]
+        for c in kand:
+            if c.get("unter_stop"):
+                c["zug"], c["grund"] = False, "unter Stop"
+        st["anzahl_zuege"] = zuege_markieren(gueltig, bud_eff, pos_ls2 + w_ls2, cfg.get("max_je_waehrung"))
+        hoch_platz_markieren(hk, st["positionen"], wartend, cfg)
+    else:
+        st["anzahl_zuege"] = 0
+        for c in kand + hk:
+            c["zug"], c["grund"] = False, "Sperre"
+    if we.get("aktiv"):
+        for c in kand + hk:
+            if c.get("zug"):
+                c["wahl_4h_bis"] = _bdays_nach(c["signal_datum"], int(we.get("fenster_ht", 5)))
+                c["stop_wahl_regel"] = "Fill - 1,5 x ATR des Vortags"
+                wartend.append({k: c.get(k) for k in ("symbol", "waehrung", "signal_datum", "wahl_4h_bis", "schluss",
+                                                      "atr", "stop_vorschlag", "einsatz_eur", "stueck", "platz",
+                                                      "nachgeholt")})
+    st["wartend"] = wartend
+    for c in kand + hk:
+        gemeldet.add(_gemeldet_key(c["symbol"], c["signal_datum"]))
+    grenze = (pd.Timestamp(stand) - pd.Timedelta(days=30)).date().isoformat()
+    st["signale_gemeldet"] = sorted(k for k in gemeldet if k.split("|")[1] >= grenze)
+    try:
+        st["regime"] = regime(dd, set(syms), cfg, stand)
+    except Exception as e:  # noqa: BLE001  Infozeile darf den Lauf nie brechen
+        st["regime"] = {"fehler": str(e)[:200]}
     st["version"] = cfg["version"]          # Regelwerk immer aus der Config, nicht aus dem alten Zustand
     st["stand"] = stand.isoformat()
     st["eurusd"] = round(fx_usd["USD"], 4)
