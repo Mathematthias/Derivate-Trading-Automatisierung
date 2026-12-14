@@ -312,6 +312,20 @@
       "geprueft_bis": "2026-12-11",
       "hoechster_schluss": 257.5,
       "handelstage": 0
+    },
+    {
+      "symbol": "PLTR",
+      "waehrung": "USD",
+      "einstieg_datum": "2026-12-11",
+      "einstieg_kurs": 179.83,
+      "stop_initial": 166.5423,
+      "stop": 166.5423,
+      "grund": "Ethik-Regel (User 2026-12-14): Maven Smart System (militaerische Lagebild- und Zielerfassungs-Software), US-Regierung rund 41 % des Q3-Umsatzes",
+      "checkliste": {
+        "score": "5/7",
+        "doc": "trading/Lern-Kandidaten_2026-12-14.md"
+      },
+      "notiz": "Veto 2026-12-14 (User, Chat nach Morning Check: \"PLTR Ethik-Veto\"). Signal 2026-12-11 aus dem Lauf 2026-12-13T22:16Z auf Schlusskursen (Schluss 179.83 USD, ATR 8.8585, ext20_atr 0.44, Job-Vorschlag 4 Stk, r_eur_effektiv 49.25 EUR, Stop 166.5423 USD = 154.32 EUR). Signal hatte zug=true. Papier-Start wie realer Fill: Eroeffnung 2026-12-14 traegt der Job ein, Stop vom Signalschluss, R auf das geplante Risiko. Blockiert kein Budget. Ethik-Ausschluss in der Universums-Datei nicht beauftragt."
     }
   ],
   "abgelehnt_abgeschlossen": [
