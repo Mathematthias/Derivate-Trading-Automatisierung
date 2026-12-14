@@ -55,6 +55,18 @@ def test_sperre_review_und_notbremse():
     assert ls.sperre(st, CFG).startswith("Notbremse")
 
 
+def test_notbremse_ohne_fehler_abschluesse():
+    n = int(-CFG["notbremse_r"])
+    rev = {"5": "x", "10": "x", "15": "x", "20": "x"}
+    fehler = [{"r": -1.0, "grund_ausstieg": "fehler"}] * n
+    st = {"abgeschlossen": fehler + [{"r": -1.0, "grund_ausstieg": "stop"}] * (n - 1), "reviews": rev}
+    s = ls.sperre(st, {**CFG, "notbremse_ohne_fehler": True})
+    assert s is None or not s.startswith("Notbremse")
+    st["abgeschlossen"].append({"r": -1.0, "grund_ausstieg": "stop"})
+    assert ls.sperre(st, {**CFG, "notbremse_ohne_fehler": True}).startswith("Notbremse")
+    assert ls.sperre({"abgeschlossen": fehler, "reviews": rev}, {**CFG, "notbremse_ohne_fehler": False}).startswith("Notbremse")
+
+
 def test_kandidat_stueck_in_eur():
     d = _df(list(np.linspace(50, 100, 260)))
     c = ls.kandidat("AAPL", d, CFG, fx_usd=1.10)

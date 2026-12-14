@@ -58,6 +58,7 @@ broker_stop:
   puffer_pct: 8.0
   toleranz_pct: 1.5
 notbremse_r: -10         # User 2026-11-07: -6 R loeste in 23-26 % der 20er-Fenster aus (LERNSPUR_NOTBREMSE.md), -10 R in 9 %
+notbremse_ohne_fehler: true   # User 2026-12-14: Abschluesse mit grund_ausstieg "fehler" (Ausfuehrung, z. B. NDX1 #22, CFR, PWR) zaehlen nicht auf die Notbremse; Reviews zaehlen sie weiter als Trade
 
 # Papier-Sonderspur Hoch-ATR (User 2026-11-19, ANET/NET fielen durch die 6-%-Grenze, die nie gemessen wurde):
 # Der Job legt Signale, die LS-2 nur wegen atr_pct_max verlieren, als Papier-Trade unter `hoch_atr` an
