@@ -373,9 +373,12 @@ def papier_update(p: dict, d: pd.DataFrame, cfg: dict) -> dict:
 def sperre(st: dict, cfg: dict) -> Optional[str]:
     zu = [t for t in st.get("abgeschlossen", []) if t.get("platz") != "hoch_atr"]   # Hoch-ATR-Platz zaehlt nicht
     n = len(zu)
-    summe = sum(float(t.get("r", 0)) for t in zu)
+    # User 2026-12-14: Fehler-Abschluesse (Ausfuehrung) zaehlen nicht auf die Notbremse, wohl aber fuer die Reviews
+    nb = [t for t in zu if not (cfg.get("notbremse_ohne_fehler") and t.get("grund_ausstieg") == "fehler")]
+    summe = sum(float(t.get("r", 0)) for t in nb)
     if summe <= cfg["notbremse_r"]:
-        return f"Notbremse: kumuliert {summe:+.2f} R nach {n} Trades"
+        return f"Notbremse: kumuliert {summe:+.2f} R nach {n} Trades (ohne Fehler-Abschluesse)" \
+            if len(nb) < n else f"Notbremse: kumuliert {summe:+.2f} R nach {n} Trades"
     erledigt = {int(k) for k, v in (st.get("reviews") or {}).items() if v}
     for schwelle in cfg["reviews"]:
         if n >= schwelle and schwelle not in erledigt:
