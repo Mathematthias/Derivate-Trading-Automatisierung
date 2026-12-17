@@ -24,6 +24,23 @@
       "r_offen": -0.73,
       "geprueft_bis": "2026-12-16",
       "abgesichert": false
+    },
+    {
+      "symbol": "META",
+      "waehrung": "USD",
+      "einstieg_datum": "2026-12-17",
+      "einstieg_kurs": 689.296,
+      "einstieg_eur": 643.0,
+      "stueck": 1,
+      "einsatz_eur": 643.0,
+      "stop_initial": 638.9573,
+      "stop": 638.9573,
+      "checkliste": {
+        "score": "5/7",
+        "doc": "trading/Lern-Kandidaten_2026-12-17.md"
+      },
+      "stop_platz": "gettex",
+      "notiz": "Fill 1 x 643,00 EUR (User 2026-12-17, gemeldet ~14:23 Berlin, Kauf VOR 15:30: bewusste Abweichung vom Einstiegsweg 1 'US-Werte erst nach 15:30', User: 'die Spreads sind schon okay'), ISIN US30303M1027, Journal #31 AV. Handelsplatz und Gebuehr nicht genannt: Annahme gettex, Gebuehr 0,00 (Volumen 643 EUR >= 500). einstieg_kurs = 643,00 x EURUSD 1,0720 (Digest 2026-12-17 14:03, Annahme) = 689,2960 USD, 1,68 % ueber Signalschluss. Signal 2026-12-16 aus dem Lauf 2026-12-16T22:16Z (Schluss 677,91 USD, ATR 25,9684, ext20_atr 1,22, RSI 4h 60,2). Stop = Job-Vorschlag 638,9573 USD = 596,04 EUR bei EURUSD 1,0720; Notfall-Stop 8 % darunter ~548,36 EUR auf gettex, Quittung offen bis 'Stop gesetzt'. Anfangsrisiko (689,2960 - 638,9573) x 1 / 1,0720 = 46,96 EUR (Plan 36,49 EUR). Class-C-Zuteilung (Wirkung wie 2:1-Split, Stichtag 2027-01-19) in der Haltedauer: Stops vorher pruefen. Lern-Trade 8 von 20."
     }
   ],
   "abgeschlossen": [
