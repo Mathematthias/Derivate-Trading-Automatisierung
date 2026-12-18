@@ -106,32 +106,32 @@
     "notiz": "User 2026-12-03 (Chat nach Morning Check): \"Kern-Rotation umgesetzt\". Signal 2026-11-30 = viermal halten, keine Order, keine Fills, Bestand XLE/XLV/XLP/XLB unveraendert."
   },
   "vorschau": {
-    "datum": "2026-12-17",
+    "datum": "2026-12-18",
     "auswahl": [
-      "XLV",
       "XLE",
       "SKYY",
+      "XLV",
       "XLP"
     ],
     "scores": {
-      "XLK": -0.031,
-      "XLF": 0.001,
-      "XLV": 0.1444,
-      "XLE": 0.1339,
-      "XLY": -0.0054,
-      "XLP": 0.0939,
-      "XLU": 0.0118,
-      "XLB": 0.0047,
-      "SMH": -0.0461,
-      "SKYY": 0.1091,
-      "QQQ": -0.0249,
-      "IWM": -0.03,
-      "EFA": -0.0269,
-      "EEM": -0.0662,
-      "TLT": -0.0281,
-      "IEF": -0.0056
+      "XLK": -0.0154,
+      "XLF": 0.0098,
+      "XLV": 0.1405,
+      "XLE": 0.1527,
+      "XLY": 0.0196,
+      "XLP": 0.1099,
+      "XLB": 0.0136,
+      "SMH": -0.0384,
+      "SKYY": 0.1457,
+      "QQQ": -0.0106,
+      "IWM": -0.0234,
+      "EFA": -0.0248,
+      "EEM": -0.0805,
+      "TLT": -0.0306,
+      "IEF": -0.0079,
+      "XLU": 0.0194
     },
     "daten_fehlen": []
   },
-  "aktualisiert": "2026-12-17T22:05+00:00"
+  "aktualisiert": "2026-12-18T22:05+00:00"
 }
