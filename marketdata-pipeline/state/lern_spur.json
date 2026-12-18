@@ -19,10 +19,10 @@
       "notiz": "Fill 15 x 79,01 EUR (User 2026-12-02, Mittag), ISIN IT0005239360, Journal #27 AV. Handelsplatz und Gebuehr nicht genannt: Annahme gettex, Gebuehr 0,00 (Volumen >= 500 EUR). Signal 2026-12-01 aus dem verspaeteten Lauf 2026-12-01T11:15Z auf einem Intraday-Balken (Job-Schluss 76,94; echter Schluss Borsa 78,02). Stop = Job-Vorschlag 73,7845 EUR (1,5 ATR unter 76,94); vom echten Schluss waere er 74,86 EUR - Entscheidung User offen, bis dahin gilt der Job-Wert. Kreuz EMA20/EMA50 nur auf dividendenbereinigten Kursen (Zwischendividende 3,0034 EUR ex 2026-11-23), auf Rohkursen (TradingView) noch kein Kreuz - fuer das Review nach Trade 5 vorgemerkt. Anfangsrisiko (79,01 - 73,7845) x 15 = 78,38 EUR = 1,57 x r_eur 50 (Plan 47,33 EUR). Stop auf Xetra (EUR-Regel 2026-11-11), nach dem ersten Nachzug auf gettex. Lern-Trade 4 von 20. || STOP AUF SCHLUSSKURS-BASIS 2026-12-02 (User): 74,86 EUR hart im Broker (Xetra) gesetzt = echter Schluss 01.12. 78,02 - 1,5 x ATR 2,1037 (Job-ATR). Ersetzt den Job-Vorschlag 73,7845 (Intraday-Balken, verspaeteter Lauf). Bugfix-Logik, keine Regelaenderung. Anfangsrisiko neu (79,01 - 74,8645) x 15 = 62,18 EUR.",
       "stop_beruehrt": false,
       "hoechster_schluss": 80.8,
-      "handelstage": 11,
+      "handelstage": 12,
       "zeitausstieg_faellig": false,
-      "r_offen": -0.18,
-      "geprueft_bis": "2026-12-17",
+      "r_offen": 0.05,
+      "geprueft_bis": "2026-12-18",
       "abgesichert": false
     },
     {
@@ -42,14 +42,14 @@
       "stop_platz": "gettex",
       "notiz": "Fill 1 x 643,00 EUR (User 2026-12-17, gemeldet ~14:23 Berlin, Kauf VOR 15:30: bewusste Abweichung vom Einstiegsweg 1 'US-Werte erst nach 15:30', User: 'die Spreads sind schon okay'), ISIN US30303M1027, Journal #31 AV. Handelsplatz und Gebuehr nicht genannt: Annahme gettex, Gebuehr 0,00 (Volumen 643 EUR >= 500). einstieg_kurs = 643,00 x EURUSD 1,0720 (Digest 2026-12-17 14:03, Annahme) = 689,2960 USD, 1,68 % ueber Signalschluss. Signal 2026-12-16 aus dem Lauf 2026-12-16T22:16Z (Schluss 677,91 USD, ATR 25,9684, ext20_atr 1,22, RSI 4h 60,2). Stop = Job-Vorschlag 638,9573 USD = 596,04 EUR bei EURUSD 1,0720; Notfall-Stop 8 % darunter ~548,36 EUR auf gettex, Quittung offen bis 'Stop gesetzt'. Anfangsrisiko (689,2960 - 638,9573) x 1 / 1,0720 = 46,96 EUR (Plan 36,49 EUR). Class-C-Zuteilung (Wirkung wie 2:1-Split, Stichtag 2027-01-19) in der Haltedauer: Stops vorher pruefen. Lern-Trade 8 von 20.",
       "stop_beruehrt": false,
-      "hoechster_schluss": 703.8,
-      "handelstage": 0,
+      "hoechster_schluss": 712.46,
+      "handelstage": 1,
       "zeitausstieg_faellig": false,
-      "r_offen": 0.29,
-      "geprueft_bis": "2026-12-17",
+      "r_offen": 0.46,
+      "geprueft_bis": "2026-12-18",
       "abgesichert": false,
-      "stop_eur": 595.32,
-      "stop_broker_vorschlag_eur": 547.69,
+      "stop_eur": 598.77,
+      "stop_broker_vorschlag_eur": 550.87,
       "stop_broker_abweichung_pct": null,
       "stop_broker_quittung_offen": true,
       "ausstieg_von_hand_faellig": false
@@ -242,11 +242,79 @@
   "reviews": {
     "5": "2026-12-09"
   },
-  "kandidaten": [],
+  "kandidaten": [
+    {
+      "symbol": "DSY.PA",
+      "waehrung": "EUR",
+      "schluss": 23.43,
+      "r_eur_effektiv": 49.75,
+      "atr": 0.603,
+      "atr_pct": 0.0257,
+      "stop_vorschlag": 22.5255,
+      "stop_vorschlag_eur": 22.53,
+      "stop_broker_vorschlag_eur": null,
+      "schluss_eur": 23.43,
+      "stueck": 55,
+      "einsatz_eur": 1288.65,
+      "ext20_atr": 0.46,
+      "rang": 0.02573646576754174,
+      "signal_datum": "2026-12-18",
+      "nachgeholt": false,
+      "rsi4h": 61.4,
+      "a6_rsi4h_ueber": false,
+      "zug": true,
+      "wahl_4h_bis": "2026-12-25",
+      "stop_wahl_regel": "Fill - 1,5 x ATR des Vortags"
+    },
+    {
+      "symbol": "AMZN",
+      "waehrung": "USD",
+      "schluss": 264.38,
+      "r_eur_effektiv": 47.26,
+      "atr": 8.4057,
+      "atr_pct": 0.0318,
+      "stop_vorschlag": 251.7714,
+      "stop_vorschlag_eur": 235.94,
+      "stop_broker_vorschlag_eur": 217.06,
+      "schluss_eur": 247.75,
+      "stueck": 4,
+      "einsatz_eur": 991.0,
+      "ext20_atr": 0.97,
+      "rang": 0.03179407948160619,
+      "signal_datum": "2026-12-18",
+      "nachgeholt": false,
+      "rsi4h": 62.0,
+      "a6_rsi4h_ueber": false,
+      "zug": false,
+      "grund": "Budget"
+    },
+    {
+      "symbol": "PWR",
+      "waehrung": "USD",
+      "schluss": 658.01,
+      "r_eur_effektiv": 44.84,
+      "atr": 31.9013,
+      "atr_pct": 0.0485,
+      "stop_vorschlag": 610.158,
+      "stop_vorschlag_eur": 571.78,
+      "stop_broker_vorschlag_eur": 526.04,
+      "schluss_eur": 616.62,
+      "stueck": 1,
+      "einsatz_eur": 616.62,
+      "ext20_atr": 1.25,
+      "rang": 0.04848155337040371,
+      "signal_datum": "2026-12-18",
+      "nachgeholt": false,
+      "rsi4h": 62.2,
+      "a6_rsi4h_ueber": false,
+      "zug": false,
+      "grund": "Budget"
+    }
+  ],
   "sperre": null,
-  "stand": "2026-12-17",
-  "eurusd": 1.0733,
-  "aktualisiert": "2026-12-17T22:16+00:00",
+  "stand": "2026-12-18",
+  "eurusd": 1.0671,
+  "aktualisiert": "2026-12-18T22:16+00:00",
   "abgelehnt": [
     {
       "symbol": "HAG.DE",
@@ -254,7 +322,7 @@
       "einstieg_datum": "2026-12-03",
       "einstieg_kurs": 89.78,
       "stop_initial": 83.5995,
-      "stop": 84.8777,
+      "stop": 85.1331,
       "grund": "Ethik-Regel: Ruestungselektronik, Ruestungsumsatz ueber 30 % (User 2026-12-02)",
       "checkliste": {
         "score": "ohne Dossier",
@@ -263,9 +331,9 @@
       "notiz": "Veto 2026-12-02 (User), als Papier-Trade weiterfuehren. Signal 2026-12-02 aus dem Lauf 2026-12-02T22:16Z auf Schlusskursen (Schluss 88.88, Stop 83.5995, ATR 3.5204, 9 Stk geplant). Signal hatte kein zug (grund Budget). Erstmals im Testlauf 13:49Z auf Mittagskursen gesehen (88,80). Blockiert kein Budget. Ethik-Ausschluss in tickers_tier_a.yaml nicht beauftragt, beim User nachgefragt.",
       "signal_datum": "2026-12-02",
       "signal_kurs": 88.88,
-      "geprueft_bis": "2026-12-17",
+      "geprueft_bis": "2026-12-18",
       "hoechster_schluss": 94.52,
-      "handelstage": 10
+      "handelstage": 11
     },
     {
       "symbol": "ANET",
@@ -273,7 +341,7 @@
       "einstieg_datum": "2026-12-09",
       "einstieg_kurs": 192.38,
       "stop_initial": 175.7049,
-      "stop": 183.5895,
+      "stop": 190.0594,
       "grund": "ATR ueber 6-%-Grenze (6,17 %), Papier-Trade auf User-Wunsch 2026-12-08 - kein Veto",
       "checkliste": {
         "score": "ohne Dossier",
@@ -282,9 +350,9 @@
       "notiz": "User 2026-12-08: \"Als Papertrade auf jeden Fall\". Kreuz EMA20/EMA50 am Schluss 2026-12-08 laut Digest 2026-12-09 08:33 (EMA20 187,53 > EMA50 187,33; Vortag 186,89 < 187,07), Schluss 193,62 USD ueber EMA200 173,39, EMA50 > EMA200. ATR 11,9434 = 6,17 % > atr_pct_max 6 %, deshalb kein LS-2-Signal. Stop 193,62 - 1,5 x 11,9434 = 175,7049 USD (= 161,69 EUR bei EURUSD 1,0867). Werte aus dem Digest, nicht aus dem Lern-Job (ATR kann minimal abweichen). Papier-Start wie Vetos: Eroeffnung 2026-12-09 traegt der Job ein. Gehoert inhaltlich in die Hoch-ATR-Sonderspur (PR #94, noch nicht gemergt) - beim Review nach Trade 20 getrennt von echten Vetos auswerten.",
       "signal_datum": "2026-12-08",
       "signal_kurs": 193.62,
-      "geprueft_bis": "2026-12-17",
-      "hoechster_schluss": 219.67,
-      "handelstage": 6
+      "geprueft_bis": "2026-12-18",
+      "hoechster_schluss": 226.2,
+      "handelstage": 7
     },
     {
       "symbol": "CSCO",
@@ -292,7 +360,7 @@
       "einstieg_datum": "2026-12-10",
       "einstieg_kurs": 119.5,
       "stop_initial": 113.9256,
-      "stop": 113.9256,
+      "stop": 115.9733,
       "grund": "Schattenwertung 3/7 und +20 % in den letzten Tagen (User 2026-12-10)",
       "checkliste": {
         "score": "3/7",
@@ -301,9 +369,9 @@
       "notiz": "Veto 2026-12-10 (User, Chat nach Morning Check). Signal 2026-12-09 aus dem Lauf 2026-12-09T22:16Z auf Schlusskursen (Schluss 120.57 USD, ATR 4.4296, ext20_atr 3.57, Job-Vorschlag 8 Stk, r_eur_effektiv 48.83 EUR, Stop 113.9256 USD = 104.65 EUR). Signal hatte zug=true. Papier-Start wie realer Fill: Eroeffnung 2026-12-10 traegt der Job ein, Stop vom Signalschluss, R auf das geplante Risiko. Blockiert kein Budget.",
       "signal_datum": "2026-12-09",
       "signal_kurs": 120.57,
-      "geprueft_bis": "2026-12-17",
-      "hoechster_schluss": 125.22,
-      "handelstage": 5
+      "geprueft_bis": "2026-12-18",
+      "hoechster_schluss": 130.97,
+      "handelstage": 6
     },
     {
       "symbol": "YSN.DE",
@@ -320,9 +388,9 @@
       "notiz": "Veto 2026-12-11 (User, Chat nach Abend-Check, Auswahl 'Ja, als Veto'; Chart 4h+1D TradingView). Signal 2026-12-10 aus dem Lauf 2026-12-10T22:16Z auf Schlusskursen (Schluss 253,50 EUR, ATR 11,9489, ext20_atr 2,79, Job-Vorschlag 2 Stk, r_eur_effektiv 35,85 EUR, Stop 235,5767 EUR). Signal hatte zug=true. Papier-Start wie realer Fill: Eroeffnung 2026-12-11 (Xetra 252,00 laut Digest) traegt der Job ein, Stop vom Signalschluss, R auf das geplante Risiko. Hinweis fuers Review: zweites Veto mit Laufmuster-Grund nach CSCO (2026-12-10); Backtest-Bucket ext20 2-3 ATR lag bei +0,36 R, also nicht schlechter als der Schnitt. Ethik-Frage (Bundeswehr-Kunde) nicht entschieden, nicht Vetogrund. Blockiert kein Budget.",
       "signal_datum": "2026-12-10",
       "signal_kurs": 253.5,
-      "geprueft_bis": "2026-12-17",
+      "geprueft_bis": "2026-12-18",
       "hoechster_schluss": 295.5,
-      "handelstage": 4
+      "handelstage": 5
     },
     {
       "symbol": "PLTR",
@@ -330,7 +398,7 @@
       "einstieg_datum": "2026-12-14",
       "einstieg_kurs": 179.0,
       "stop_initial": 166.5423,
-      "stop": 168.4357,
+      "stop": 177.1691,
       "grund": "Ethik-Regel (User 2026-12-14): Maven Smart System (militaerische Lagebild- und Zielerfassungs-Software), US-Regierung rund 41 % des Q3-Umsatzes",
       "checkliste": {
         "score": "5/7",
@@ -339,9 +407,9 @@
       "notiz": "Veto 2026-12-14 (User, Chat nach Morning Check: \"PLTR Ethik-Veto\"). Signal 2026-12-11 aus dem Lauf 2026-12-13T22:16Z auf Schlusskursen (Schluss 179.83 USD, ATR 8.8585, ext20_atr 0.44, Job-Vorschlag 4 Stk, r_eur_effektiv 49.25 EUR, Stop 166.5423 USD = 154.32 EUR). Signal hatte zug=true. Papier-Start wie realer Fill: Eroeffnung 2026-12-14 traegt der Job ein, Stop vom Signalschluss, R auf das geplante Risiko. Blockiert kein Budget. Ethik-Ausschluss in der Universums-Datei nicht beauftragt.",
       "signal_datum": "2026-12-11",
       "signal_kurs": 179.83,
-      "geprueft_bis": "2026-12-17",
-      "hoechster_schluss": 194.8,
-      "handelstage": 3
+      "geprueft_bis": "2026-12-18",
+      "hoechster_schluss": 204.26,
+      "handelstage": 4
     }
   ],
   "abgelehnt_abgeschlossen": [
@@ -443,15 +511,15 @@
     "risiko_offen_r": 2.0,
     "risiko_frei_r": 1.0,
     "budget_eur": 150.0,
-    "risiko_offen_eur": 109.08,
+    "risiko_offen_eur": 109.35,
     "risiko_frei_eur": 50.0,
     "kapital_eur": 12000,
     "kapital_gebunden_eur": 1828.15,
     "kapital_frei_eur": 10171.85,
     "wartend_r": 0.0
   },
-  "anzahl_zuege": 0,
-  "eurchf": 0.9302,
+  "anzahl_zuege": 1,
+  "eurchf": 0.9267,
   "hoch_atr": [],
   "hoch_atr_abgeschlossen": [],
   "daten_veraltet": [
@@ -466,14 +534,31 @@
     "WRT1V.HE"
   ],
   "hoch_kandidaten": [],
-  "wartend": [],
+  "wartend": [
+    {
+      "symbol": "DSY.PA",
+      "waehrung": "EUR",
+      "signal_datum": "2026-12-18",
+      "wahl_4h_bis": "2026-12-25",
+      "schluss": 23.43,
+      "atr": 0.603,
+      "stop_vorschlag": 22.5255,
+      "einsatz_eur": 1288.65,
+      "stueck": 55,
+      "platz": null,
+      "nachgeholt": false
+    }
+  ],
   "signale_gemeldet": [
-    "META|2026-12-16"
+    "AMZN|2026-12-18",
+    "DSY.PA|2026-12-18",
+    "META|2026-12-16",
+    "PWR|2026-12-18"
   ],
   "regime": {
     "puls30": 0.66,
     "puls_n": 30,
-    "breite": 0.36,
+    "breite": 0.44,
     "breite_n": 411,
     "hinweis": "Information, keine Regel (Diagnose 2026-12-12: kein Regime-Flag trug)"
   }
