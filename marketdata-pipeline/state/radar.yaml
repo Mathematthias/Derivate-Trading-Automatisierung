@@ -1135,4 +1135,40 @@ rows:
   id: Z148
   status: offen
   added: '2026-12-12'
-updated: '2026-12-12T23:25:37+00:00'
+- date: '2027-01-04'
+  kat: 1
+  ereignis: 'CBAM: Kommission veroeffentlicht den Zertifikatspreis fuer Importe des vierten Quartals 2026 - erste Preisfeststellung im endgueltigen Regime'
+  werte: MT.AS, HEI.DE, YAR.OL, CRH, NHY.OL
+  wirkung: Erste bezifferte Kostenbasis fuer CBAM-pflichtige Importe; der Kostenabstand zwischen Import und EU-Produktion wird messbar. These CBAMZ.
+  quelle: cbamfix.eu/en/cbam/deadlines, Abruf 2026-12-19, gestuetzt auf VO (EU) 2023/956
+  id: Z149
+  status: offen
+  added: '2026-12-19'
+- date: '2027-02-01'
+  kat: 1
+  ereignis: CBAM-Zertifikatsverkauf startet; ab Ende jedes Quartals Haltepflicht ueber mindestens 50 % der seit Jahresbeginn eingebetteten Emissionen
+  werte: MT.AS, HEI.DE, YAR.OL, CRH, NHY.OL
+  wirkung: Aus der Meldepflicht wird eine Zahlungspflicht; Liquiditaetsabfluss bei Importeuren CBAM-pflichtiger Waren. These CBAMZ.
+  quelle: cbamfix.eu/en/cbam/deadlines, Abruf 2026-12-19, gestuetzt auf VO (EU) 2023/956
+  id: Z150
+  status: offen
+  added: '2026-12-19'
+- date: '2027-01-30'
+  kat: 1
+  ereignis: 'RL (EU) 2025/2 (Solvency-II-Review) ist ab diesem Tag anzuwenden, Umsetzungsfrist 2027-01-29: Kapitalkostensatz der Risikomarge 6 % -> 4,75 %, Aktien-Untermodul fuer langfristige Beteiligungen 39-49 % -> 22 %'
+  werte: ALV.DE, G.MI, CS.PA, MUV2.DE
+  wirkung: Freisetzung von Eigenmitteln bei EU-Versicherern, Spielraum fuer Rueckkaeufe und Dividenden; zugleich neue makroprudenzielle Eingriffsrechte. These SOLV.
+  quelle: horizon-scanner.com, Abruf 2026-12-19, gestuetzt auf CELEX 32025L0002
+  id: Z151
+  status: offen
+  added: '2026-12-19'
+- date: '2027-01-14'
+  kat: 2
+  ereignis: Ofcom oeffnet das Bewerbungsfenster fuer die Auktion des oberen 1,4-GHz-Bandes (Supplemental Downlink) fuer UK-Mobilfunk
+  werte: VOD.L, BT-A.L
+  wirkung: Zusaetzliche Downlink-Kapazitaet ohne Standortausbau; Richtung haengt am Zuschlagspreis gegen den Reservepreis. These SDLUK.
+  quelle: telecompaper.com und ispreview.co.uk, Dezember 2026, Abruf 2026-12-19
+  id: Z152
+  status: offen
+  added: '2026-12-19'
+updated: '2026-12-19T13:39:04+00:00'
