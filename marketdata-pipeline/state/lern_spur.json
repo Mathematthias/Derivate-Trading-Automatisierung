@@ -48,8 +48,8 @@
       "r_offen": 0.46,
       "geprueft_bis": "2026-12-18",
       "abgesichert": false,
-      "stop_eur": 598.77,
-      "stop_broker_vorschlag_eur": 550.87,
+      "stop_eur": 598.89,
+      "stop_broker_vorschlag_eur": 550.98,
       "stop_broker_abweichung_pct": null,
       "stop_broker_quittung_offen": true,
       "ausstieg_von_hand_faellig": false
@@ -242,79 +242,11 @@
   "reviews": {
     "5": "2026-12-09"
   },
-  "kandidaten": [
-    {
-      "symbol": "DSY.PA",
-      "waehrung": "EUR",
-      "schluss": 23.43,
-      "r_eur_effektiv": 49.75,
-      "atr": 0.603,
-      "atr_pct": 0.0257,
-      "stop_vorschlag": 22.5255,
-      "stop_vorschlag_eur": 22.53,
-      "stop_broker_vorschlag_eur": null,
-      "schluss_eur": 23.43,
-      "stueck": 55,
-      "einsatz_eur": 1288.65,
-      "ext20_atr": 0.46,
-      "rang": 0.02573646576754174,
-      "signal_datum": "2026-12-18",
-      "nachgeholt": false,
-      "rsi4h": 61.4,
-      "a6_rsi4h_ueber": false,
-      "zug": true,
-      "wahl_4h_bis": "2026-12-25",
-      "stop_wahl_regel": "Fill - 1,5 x ATR des Vortags"
-    },
-    {
-      "symbol": "AMZN",
-      "waehrung": "USD",
-      "schluss": 264.38,
-      "r_eur_effektiv": 47.26,
-      "atr": 8.4057,
-      "atr_pct": 0.0318,
-      "stop_vorschlag": 251.7714,
-      "stop_vorschlag_eur": 235.94,
-      "stop_broker_vorschlag_eur": 217.06,
-      "schluss_eur": 247.75,
-      "stueck": 4,
-      "einsatz_eur": 991.0,
-      "ext20_atr": 0.97,
-      "rang": 0.03179407948160619,
-      "signal_datum": "2026-12-18",
-      "nachgeholt": false,
-      "rsi4h": 62.0,
-      "a6_rsi4h_ueber": false,
-      "zug": false,
-      "grund": "Budget"
-    },
-    {
-      "symbol": "PWR",
-      "waehrung": "USD",
-      "schluss": 658.01,
-      "r_eur_effektiv": 44.84,
-      "atr": 31.9013,
-      "atr_pct": 0.0485,
-      "stop_vorschlag": 610.158,
-      "stop_vorschlag_eur": 571.78,
-      "stop_broker_vorschlag_eur": 526.04,
-      "schluss_eur": 616.62,
-      "stueck": 1,
-      "einsatz_eur": 616.62,
-      "ext20_atr": 1.25,
-      "rang": 0.04848155337040371,
-      "signal_datum": "2026-12-18",
-      "nachgeholt": false,
-      "rsi4h": 62.2,
-      "a6_rsi4h_ueber": false,
-      "zug": false,
-      "grund": "Budget"
-    }
-  ],
+  "kandidaten": [],
   "sperre": null,
   "stand": "2026-12-18",
-  "eurusd": 1.0671,
-  "aktualisiert": "2026-12-18T22:16+00:00",
+  "eurusd": 1.0669,
+  "aktualisiert": "2026-12-19T22:16+00:00",
   "abgelehnt": [
     {
       "symbol": "HAG.DE",
@@ -511,28 +443,18 @@
     "risiko_offen_r": 2.0,
     "risiko_frei_r": 1.0,
     "budget_eur": 150.0,
-    "risiko_offen_eur": 109.35,
+    "risiko_offen_eur": 109.36,
     "risiko_frei_eur": 50.0,
     "kapital_eur": 12000,
     "kapital_gebunden_eur": 1828.15,
     "kapital_frei_eur": 10171.85,
-    "wartend_r": 0.0
+    "wartend_r": 1.0
   },
-  "anzahl_zuege": 1,
-  "eurchf": 0.9267,
+  "anzahl_zuege": 0,
+  "eurchf": 0.9301,
   "hoch_atr": [],
   "hoch_atr_abgeschlossen": [],
-  "daten_veraltet": [
-    "FORTUM.HE",
-    "KNEBV.HE",
-    "NDA-FI.HE",
-    "NESTE.HE",
-    "NOKIA.HE",
-    "SAMPO.HE",
-    "STERV.HE",
-    "UPM.HE",
-    "WRT1V.HE"
-  ],
+  "daten_veraltet": [],
   "hoch_kandidaten": [],
   "wartend": [
     {
@@ -546,7 +468,8 @@
       "einsatz_eur": 1288.65,
       "stueck": 55,
       "platz": null,
-      "nachgeholt": false
+      "nachgeholt": false,
+      "wahl_4h_ausgeloest": null
     }
   ],
   "signale_gemeldet": [
@@ -559,7 +482,7 @@
     "puls30": 0.66,
     "puls_n": 30,
     "breite": 0.44,
-    "breite_n": 411,
+    "breite_n": 420,
     "hinweis": "Information, keine Regel (Diagnose 2026-12-12: kein Regime-Flag trug)"
   }
 }
