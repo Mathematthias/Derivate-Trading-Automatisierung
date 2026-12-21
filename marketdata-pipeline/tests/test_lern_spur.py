@@ -438,6 +438,19 @@ def test_wartend_fortschreiben():
     assert [x["symbol"] for x in w] == ["B"]            # A abgelaufen, C gefuellt oder abgelehnt
 
 
+def test_wartend_fortschreiben_entfernt_vetos():
+    st = {"wartend": [{"symbol": "D", "signal_datum": "2026-12-18", "wahl_4h_bis": "2026-12-25"},
+                      {"symbol": "E", "signal_datum": "2026-12-18", "wahl_4h_bis": "2026-12-25"},
+                      {"symbol": "F", "signal_datum": "2026-12-18", "wahl_4h_bis": "2026-12-25"},
+                      {"symbol": "G", "signal_datum": "2026-12-18", "wahl_4h_bis": "2026-12-25"}],
+          "abgelehnt": [{"symbol": "D", "einstieg_datum": "2026-12-18"},             # frisches Veto
+                        {"symbol": "E", "signal_datum": "2026-12-18", "einstieg_datum": "2026-12-21"},
+                        {"symbol": "G", "signal_datum": "2026-11-02", "einstieg_datum": "2026-11-03"}],
+          "abgelehnt_abgeschlossen": []}
+    w = ls.wartend_fortschreiben(st, pd.Timestamp("2026-12-21").date(), set())
+    assert [x["symbol"] for x in w] == ["F", "G"]       # G: altes Veto, anderes Signal
+
+
 def test_b0_r_stop_und_offen():
     d = _df(list(np.linspace(100, 120, 300)))
     r, ex = ls._b0_r(d, 280, CFG)

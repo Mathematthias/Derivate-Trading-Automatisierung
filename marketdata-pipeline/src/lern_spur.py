@@ -546,10 +546,18 @@ def _bdays_nach(t: str, n: int) -> str:
 
 
 def wartend_fortschreiben(st: dict, stand, pos_syms: set) -> list[dict]:
-    """Reservierte Wahl-Einstiege behalten, bis Fill (Position), Veto (abgelehnt) oder Fensterende."""
+    """Reservierte Wahl-Einstiege behalten, bis Fill (Position), Veto (abgelehnt) oder Fensterende.
+
+    Bugfix 2026-12-21: Vetos wurden bisher nicht geprueft, ein abgelehnter Wert hielt sein 1 R bis
+    zum Fensterende reserviert (Anlass DSY.PA). Ein Veto passt, wenn Symbol und Signaltag gleich sind;
+    der Signaltag steht in signal_datum oder, bei frisch eingetragenen Vetos, in einstieg_datum."""
+    vetos = {(p.get("symbol"), str(p.get("signal_datum") or p.get("einstieg_datum")))
+             for p in st.get("abgelehnt", []) + st.get("abgelehnt_abgeschlossen", [])}
     bleiben = []
     for w in st.get("wartend", []):
         if w["symbol"] in pos_syms:
+            continue
+        if (w["symbol"], str(w.get("signal_datum"))) in vetos:
             continue
         if pd.Timestamp(w["wahl_4h_bis"]).date() < stand:
             continue
