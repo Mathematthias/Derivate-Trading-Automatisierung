@@ -342,6 +342,20 @@
       "geprueft_bis": "2026-12-18",
       "hoechster_schluss": 204.26,
       "handelstage": 4
+    },
+    {
+      "symbol": "DSY.PA",
+      "waehrung": "EUR",
+      "einstieg_datum": "2026-12-18",
+      "einstieg_kurs": 23.43,
+      "stop_initial": 22.5255,
+      "stop": 22.5255,
+      "grund": "Schattenwertung 4/7 und moegliche franzoesische Steuer auf Direktaktie (User 2026-12-21)",
+      "checkliste": {
+        "score": "4/7",
+        "doc": "trading/Lern-Kandidaten_2026-12-21.md"
+      },
+      "notiz": "Veto 2026-12-21 (User, Chat nach Morning Check). Signal 2026-12-18 aus dem Lauf 2026-12-18T22:16Z auf Schlusskursen (Schluss 23.43 EUR, ATR 0.603, Job-Vorschlag 55 Stk, Einsatz 1288.65 EUR, Stop 22.5255 EUR). Signal hatte zug=true und stand als Wahl-Einstieg 4h in wartend (Fenster bis 2026-12-25); Eintrag aus wartend entfernt, gibt 1 R frei. Papier-Start wie realer Fill: Eroeffnung 2026-12-21 traegt der Job ein, Stop vom Signalschluss, R auf das geplante Risiko. Blockiert kein Budget. Steuer-Anlass: franzoesische Finanztransaktionssteuer (TTF) auf Kaeufe franzoesischer Aktien, Hoehe laut Claude 0,4 % (nicht nachgeprueft) = rund 5,15 EUR auf 1288,65 EUR, rund 0,10 R."
     }
   ],
   "abgelehnt_abgeschlossen": [
@@ -448,7 +462,7 @@
     "kapital_eur": 12000,
     "kapital_gebunden_eur": 1828.15,
     "kapital_frei_eur": 10171.85,
-    "wartend_r": 1.0
+    "wartend_r": 0.0
   },
   "anzahl_zuege": 0,
   "eurchf": 0.927,
@@ -456,22 +470,7 @@
   "hoch_atr_abgeschlossen": [],
   "daten_veraltet": [],
   "hoch_kandidaten": [],
-  "wartend": [
-    {
-      "symbol": "DSY.PA",
-      "waehrung": "EUR",
-      "signal_datum": "2026-12-18",
-      "wahl_4h_bis": "2026-12-25",
-      "schluss": 23.43,
-      "atr": 0.603,
-      "stop_vorschlag": 22.5255,
-      "einsatz_eur": 1288.65,
-      "stueck": 55,
-      "platz": null,
-      "nachgeholt": false,
-      "wahl_4h_ausgeloest": null
-    }
-  ],
+  "wartend": [],
   "signale_gemeldet": [
     "AMZN|2026-12-18",
     "DSY.PA|2026-12-18",
