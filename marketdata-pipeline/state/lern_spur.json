@@ -16,7 +16,7 @@
         "doc": "trading/Lern-Kandidaten_2026-12-02.md"
       },
       "stop_platz": "Xetra",
-      "notiz": "Fill 15 x 79,01 EUR (User 2026-12-02, Mittag), ISIN IT0005239360, Journal #27 AV. Handelsplatz und Gebuehr nicht genannt: Annahme gettex, Gebuehr 0,00 (Volumen >= 500 EUR). Signal 2026-12-01 aus dem verspaeteten Lauf 2026-12-01T11:15Z auf einem Intraday-Balken (Job-Schluss 76,94; echter Schluss Borsa 78,02). Stop = Job-Vorschlag 73,7845 EUR (1,5 ATR unter 76,94); vom echten Schluss waere er 74,86 EUR - Entscheidung User offen, bis dahin gilt der Job-Wert. Kreuz EMA20/EMA50 nur auf dividendenbereinigten Kursen (Zwischendividende 3,0034 EUR ex 2026-11-23), auf Rohkursen (TradingView) noch kein Kreuz - fuer das Review nach Trade 5 vorgemerkt. Anfangsrisiko (79,01 - 73,7845) x 15 = 78,38 EUR = 1,57 x r_eur 50 (Plan 47,33 EUR). Stop auf Xetra (EUR-Regel 2026-11-11), nach dem ersten Nachzug auf gettex. Lern-Trade 4 von 20. || STOP AUF SCHLUSSKURS-BASIS 2026-12-02 (User): 74,86 EUR hart im Broker (Xetra) gesetzt = echter Schluss 01.12. 78,02 - 1,5 x ATR 2,1037 (Job-ATR). Ersetzt den Job-Vorschlag 73,7845 (Intraday-Balken, verspaeteter Lauf). Bugfix-Logik, keine Regelaenderung. Anfangsrisiko neu (79,01 - 74,8645) x 15 = 62,18 EUR.",
+      "notiz": "Fill 15 x 79,01 EUR (User 2026-12-02, Mittag), ISIN IT0005239360, Journal #27 AV. Handelsplatz und Gebuehr nicht genannt: Annahme gettex, Gebuehr 0,00 (Volumen >= 500 EUR). Signal 2026-12-01 aus dem verspaeteten Lauf 2026-12-01T11:15Z auf einem Intraday-Balken (Job-Schluss 76,94; echter Schluss Borsa 78,02). Stop = Job-Vorschlag 73,7845 EUR (1,5 ATR unter 76,94); vom echten Schluss waere er 74,86 EUR - Entscheidung User offen, bis dahin gilt der Job-Wert. Kreuz EMA20/EMA50 nur auf dividendenbereinigten Kursen (Zwischendividende 3,0034 EUR ex 2026-11-23), auf Rohkursen (TradingView) noch kein Kreuz - fuer das Review nach Trade 5 vorgemerkt. Anfangsrisiko (79,01 - 73,7845) x 15 = 78,38 EUR = 1,57 x r_eur 50 (Plan 47,33 EUR). Stop auf Xetra (EUR-Regel 2026-11-11), nach dem ersten Nachzug auf gettex. Lern-Trade 4 von 20. || STOP AUF SCHLUSSKURS-BASIS 2026-12-02 (User): 74,86 EUR hart im Broker (Xetra) gesetzt = echter Schluss 01.12. 78,02 - 1,5 x ATR 2,1037 (Job-ATR). Ersetzt den Job-Vorschlag 73,7845 (Intraday-Balken, verspaeteter Lauf). Bugfix-Logik, keine Regelaenderung. Anfangsrisiko neu (79,01 - 74,8645) x 15 = 62,18 EUR. || 2026-12-22 (User): Stop 74,86 EUR auf Xetra unveraendert bestaetigt.",
       "stop_beruehrt": false,
       "hoechster_schluss": 80.8,
       "handelstage": 13,
@@ -40,7 +40,7 @@
         "doc": "trading/Lern-Kandidaten_2026-12-17.md"
       },
       "stop_platz": "gettex",
-      "notiz": "Fill 1 x 643,00 EUR (User 2026-12-17, gemeldet ~14:23 Berlin, Kauf VOR 15:30: bewusste Abweichung vom Einstiegsweg 1 'US-Werte erst nach 15:30', User: 'die Spreads sind schon okay'), ISIN US30303M1027, Journal #31 AV. Handelsplatz und Gebuehr nicht genannt: Annahme gettex, Gebuehr 0,00 (Volumen 643 EUR >= 500). einstieg_kurs = 643,00 x EURUSD 1,0720 (Digest 2026-12-17 14:03, Annahme) = 689,2960 USD, 1,68 % ueber Signalschluss. Signal 2026-12-16 aus dem Lauf 2026-12-16T22:16Z (Schluss 677,91 USD, ATR 25,9684, ext20_atr 1,22, RSI 4h 60,2). Stop = Job-Vorschlag 638,9573 USD = 596,04 EUR bei EURUSD 1,0720; Notfall-Stop 8 % darunter ~548,36 EUR auf gettex, Quittung offen bis 'Stop gesetzt'. Anfangsrisiko (689,2960 - 638,9573) x 1 / 1,0720 = 46,96 EUR (Plan 36,49 EUR). Class-C-Zuteilung (Wirkung wie 2:1-Split, Stichtag 2027-01-19) in der Haltedauer: Stops vorher pruefen. Lern-Trade 8 von 20.",
+      "notiz": "Fill 1 x 643,00 EUR (User 2026-12-17, gemeldet ~14:23 Berlin, Kauf VOR 15:30: bewusste Abweichung vom Einstiegsweg 1 'US-Werte erst nach 15:30', User: 'die Spreads sind schon okay'), ISIN US30303M1027, Journal #31 AV. Handelsplatz und Gebuehr nicht genannt: Annahme gettex, Gebuehr 0,00 (Volumen 643 EUR >= 500). einstieg_kurs = 643,00 x EURUSD 1,0720 (Digest 2026-12-17 14:03, Annahme) = 689,2960 USD, 1,68 % ueber Signalschluss. Signal 2026-12-16 aus dem Lauf 2026-12-16T22:16Z (Schluss 677,91 USD, ATR 25,9684, ext20_atr 1,22, RSI 4h 60,2). Stop = Job-Vorschlag 638,9573 USD = 596,04 EUR bei EURUSD 1,0720; Notfall-Stop 8 % darunter ~548,36 EUR auf gettex, Quittung offen bis 'Stop gesetzt'. Anfangsrisiko (689,2960 - 638,9573) x 1 / 1,0720 = 46,96 EUR (Plan 36,49 EUR). Class-C-Zuteilung (Wirkung wie 2:1-Split, Stichtag 2027-01-19) in der Haltedauer: Stops vorher pruefen. Lern-Trade 8 von 20. || NOTFALL-STOP GESETZT 2026-12-22 (User): 555,00 EUR auf gettex nach Nachzug des Regel-Stops auf 646,2111 USD (stop_eur 603,76, Vorschlag 555,46; Abweichung -0,08 %, innerhalb Toleranz 1,5 %). Quittung erledigt.",
       "stop_beruehrt": false,
       "hoechster_schluss": 722.49,
       "handelstage": 2,
@@ -52,7 +52,26 @@
       "stop_broker_vorschlag_eur": 555.46,
       "stop_broker_abweichung_pct": null,
       "stop_broker_quittung_offen": true,
-      "ausstieg_von_hand_faellig": false
+      "ausstieg_von_hand_faellig": false,
+      "stop_broker_eur": 555.0
+    },
+    {
+      "symbol": "8TRA.DE",
+      "waehrung": "EUR",
+      "einstieg_datum": "2026-12-22",
+      "einstieg_kurs": 36.1,
+      "einstieg_eur": 36.1,
+      "stueck": 32,
+      "einsatz_eur": 1155.2,
+      "stop_initial": 34.1485,
+      "stop": 34.1485,
+      "checkliste": {
+        "score": "5/7",
+        "doc": "trading/Lern-Kandidaten_2026-12-22.md"
+      },
+      "stop_platz": "Xetra",
+      "stop_broker_eur": 34.0,
+      "notiz": "Fill 32 x 36,10 EUR (User 2026-12-22 nachmittags, nach 13:50 Berlin), ISIN DE000TRAT0N7, Journal #32 AV. Handelsplatz und Gebuehr nicht genannt: Annahme gettex, Gebuehr 0,00 (Volumen 1.155,20 EUR >= 500). Signal 2026-12-21 aus dem Lauf 2026-12-21T22:16Z (Schluss 35,70, ATR 1,0344, ext20_atr 1,54, RSI 4h 67,8). ABWEICHUNG EINSTIEGSWEG (User): weder Weg 1 (Eroeffnung 09:00 verpasst) noch Weg 2 (4h-Kerzenfolge nicht geprueft); User: 'vor 9 keine Zeit, jetzt sogar guenstiger'. Fuers Review wie META 2026-12-17 als Abweichung vom Einstiegsweg fuehren. STOPS (User 2026-12-22): Regel-Stop 34,1485 EUR = Job-Vorschlag (1,5 ATR unter Signalschluss) -> Ausstieg von Hand, wenn Xetra 34,15 beruehrt; NOTFALL-STOP 34,00 EUR hart auf Xetra im Broker (stop_broker_eur, bei EUR-Werten vom Job nicht ausgewertet). Weg-2-Stop waere Fill - 1,5 x ATR = 34,55 gewesen. Anfangsrisiko (36,10 - 34,1485) x 32 = 62,45 EUR = 1,25 R (Plan 49,65 EUR); bis Notfall-Stop 67,20 EUR = 1,34 R. Chandelier 3 ATR, Breakeven ab +2 R = 36,10 + 2 x 1,9515 = 40,00 EUR; Zeitausstieg 60 Handelstage. Absatz 2026 ~2027-01-20 und Jahreszahlen ~Anfang Maerz 2027 (Schaetzung) in der Haltedauer. Lern-Trade 9 von 20."
     }
   ],
   "abgeschlossen": [
@@ -553,21 +572,7 @@
     "WRT1V.HE"
   ],
   "hoch_kandidaten": [],
-  "wartend": [
-    {
-      "symbol": "8TRA.DE",
-      "waehrung": "EUR",
-      "signal_datum": "2026-12-21",
-      "wahl_4h_bis": "2026-12-28",
-      "schluss": 35.7,
-      "atr": 1.0344,
-      "stop_vorschlag": 34.1485,
-      "einsatz_eur": 1142.4,
-      "stueck": 32,
-      "platz": null,
-      "nachgeholt": false
-    }
-  ],
+  "wartend": [],
   "signale_gemeldet": [
     "8TRA.DE|2026-12-21",
     "AMZN|2026-12-18",
