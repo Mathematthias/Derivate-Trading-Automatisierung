@@ -448,6 +448,34 @@
       "geprueft_bis": "2026-12-21",
       "hoechster_schluss": 23.64,
       "handelstage": 0
+    },
+    {
+      "symbol": "NDX1.DE",
+      "waehrung": "EUR",
+      "einstieg_datum": "2026-12-21",
+      "einstieg_kurs": 39.16,
+      "stop_initial": 37.0795,
+      "stop": 37.0795,
+      "grund": "kein Platz (Budget), Papier-Trade auf User-Wunsch 2026-12-22 - kein Veto",
+      "checkliste": {
+        "score": "ohne Dossier",
+        "doc": null
+      },
+      "notiz": "User 2026-12-22 (Chat nach Morning Check): \"Die anderen beiden Vorschlaege bitte als Papertrade\". Signal 2026-12-21 aus dem Lauf 2026-12-21T22:16Z auf Schlusskursen (Schluss 39,16 EUR, ATR 1,387, ext20_atr 0,51, RSI 4h 54,5, Job-Vorschlag 24 Stk, r_eur_effektiv 49,93 EUR, Stop 37,0795 EUR). zug=false, grund Budget. Papier-Start wie realer Fill: Eroeffnung 2026-12-22 traegt der Job ein, Stop vom Signalschluss, R auf das geplante Risiko. Fuers Review: KEIN Veto, Signal ohne Platz (wie DE 2026-12-08). Blockiert kein Budget."
+    },
+    {
+      "symbol": "URI",
+      "waehrung": "USD",
+      "einstieg_datum": "2026-12-21",
+      "einstieg_kurs": 1107.24,
+      "stop_initial": 1039.6428,
+      "stop": 1039.6428,
+      "grund": "kein Platz (0 Stueck: 1,5 ATR = 67,60 USD je Aktie ueber 1 R), Papier-Trade auf User-Wunsch 2026-12-22 - kein Veto",
+      "checkliste": {
+        "score": "ohne Dossier",
+        "doc": null
+      },
+      "notiz": "User 2026-12-22 (Chat nach Morning Check): \"Die anderen beiden Vorschlaege bitte als Papertrade\". Signal 2026-12-21 aus dem Lauf 2026-12-21T22:16Z auf Schlusskursen (Schluss 1.107,24 USD, ATR 45,0648, ext20_atr 0,52, RSI 4h 56,3, Stop 1.039,6428 USD = 971,34 EUR bei EURUSD 1,0703). zug=false, grund 0 Stueck: Stopabstand 67,60 USD = 63,16 EUR je Aktie > r_eur 50. Papier-Start wie realer Fill: Eroeffnung 2026-12-22 traegt der Job ein, Stop vom Signalschluss, R auf das geplante Risiko je Aktie. Fuers Review: KEIN Veto, Signal ohne Platz. Blockiert kein Budget."
     }
   ],
   "abgelehnt_abgeschlossen": [
