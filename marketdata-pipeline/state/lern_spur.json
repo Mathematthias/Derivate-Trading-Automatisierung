@@ -48,9 +48,9 @@
       "r_offen": 0.95,
       "geprueft_bis": "2026-12-24",
       "abgesichert": false,
-      "stop_eur": 623.36,
-      "stop_broker_vorschlag_eur": 573.49,
-      "stop_broker_abweichung_pct": -3.22,
+      "stop_eur": 625.1,
+      "stop_broker_vorschlag_eur": 575.09,
+      "stop_broker_abweichung_pct": -3.49,
       "stop_broker_quittung_offen": true,
       "ausstieg_von_hand_faellig": false,
       "stop_broker_eur": 555.0
@@ -271,8 +271,8 @@
   "kandidaten": [],
   "sperre": null,
   "stand": "2026-12-24",
-  "eurusd": 1.0704,
-  "aktualisiert": "2026-12-25T22:16+00:00",
+  "eurusd": 1.0675,
+  "aktualisiert": "2026-12-26T22:16+00:00",
   "abgelehnt": [
     {
       "symbol": "HAG.DE",
@@ -526,7 +526,7 @@
     "risiko_offen_r": 2.22,
     "risiko_frei_r": 0.78,
     "budget_eur": 150.0,
-    "risiko_offen_eur": 131.52,
+    "risiko_offen_eur": 131.58,
     "risiko_frei_eur": 39.13,
     "kapital_eur": 12000,
     "kapital_gebunden_eur": 2983.35,
@@ -534,7 +534,7 @@
     "wartend_r": 0.0
   },
   "anzahl_zuege": 0,
-  "eurchf": 0.9223,
+  "eurchf": 0.9236,
   "hoch_atr": [],
   "hoch_atr_abgeschlossen": [],
   "daten_veraltet": [
