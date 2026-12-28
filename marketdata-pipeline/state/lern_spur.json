@@ -15,15 +15,16 @@
         "score": "6/7",
         "doc": "trading/Lern-Kandidaten_2026-12-02.md"
       },
-      "stop_platz": "Xetra",
-      "notiz": "Fill 15 x 79,01 EUR (User 2026-12-02, Mittag), ISIN IT0005239360, Journal #27 AV. Handelsplatz und Gebuehr nicht genannt: Annahme gettex, Gebuehr 0,00 (Volumen >= 500 EUR). Signal 2026-12-01 aus dem verspaeteten Lauf 2026-12-01T11:15Z auf einem Intraday-Balken (Job-Schluss 76,94; echter Schluss Borsa 78,02). Stop = Job-Vorschlag 73,7845 EUR (1,5 ATR unter 76,94); vom echten Schluss waere er 74,86 EUR - Entscheidung User offen, bis dahin gilt der Job-Wert. Kreuz EMA20/EMA50 nur auf dividendenbereinigten Kursen (Zwischendividende 3,0034 EUR ex 2026-11-23), auf Rohkursen (TradingView) noch kein Kreuz - fuer das Review nach Trade 5 vorgemerkt. Anfangsrisiko (79,01 - 73,7845) x 15 = 78,38 EUR = 1,57 x r_eur 50 (Plan 47,33 EUR). Stop auf Xetra (EUR-Regel 2026-11-11), nach dem ersten Nachzug auf gettex. Lern-Trade 4 von 20. || STOP AUF SCHLUSSKURS-BASIS 2026-12-02 (User): 74,86 EUR hart im Broker (Xetra) gesetzt = echter Schluss 01.12. 78,02 - 1,5 x ATR 2,1037 (Job-ATR). Ersetzt den Job-Vorschlag 73,7845 (Intraday-Balken, verspaeteter Lauf). Bugfix-Logik, keine Regelaenderung. Anfangsrisiko neu (79,01 - 74,8645) x 15 = 62,18 EUR. || 2026-12-22 (User): Stop 74,86 EUR auf Xetra unveraendert bestaetigt.",
+      "stop_platz": "gettex",
+      "notiz": "Fill 15 x 79,01 EUR (User 2026-12-02, Mittag), ISIN IT0005239360, Journal #27 AV. Handelsplatz und Gebuehr nicht genannt: Annahme gettex, Gebuehr 0,00 (Volumen >= 500 EUR). Signal 2026-12-01 aus dem verspaeteten Lauf 2026-12-01T11:15Z auf einem Intraday-Balken (Job-Schluss 76,94; echter Schluss Borsa 78,02). Stop = Job-Vorschlag 73,7845 EUR (1,5 ATR unter 76,94); vom echten Schluss waere er 74,86 EUR - Entscheidung User offen, bis dahin gilt der Job-Wert. Kreuz EMA20/EMA50 nur auf dividendenbereinigten Kursen (Zwischendividende 3,0034 EUR ex 2026-11-23), auf Rohkursen (TradingView) noch kein Kreuz - fuer das Review nach Trade 5 vorgemerkt. Anfangsrisiko (79,01 - 73,7845) x 15 = 78,38 EUR = 1,57 x r_eur 50 (Plan 47,33 EUR). Stop auf Xetra (EUR-Regel 2026-11-11), nach dem ersten Nachzug auf gettex. Lern-Trade 4 von 20. || STOP AUF SCHLUSSKURS-BASIS 2026-12-02 (User): 74,86 EUR hart im Broker (Xetra) gesetzt = echter Schluss 01.12. 78,02 - 1,5 x ATR 2,1037 (Job-ATR). Ersetzt den Job-Vorschlag 73,7845 (Intraday-Balken, verspaeteter Lauf). Bugfix-Logik, keine Regelaenderung. Anfangsrisiko neu (79,01 - 74,8645) x 15 = 62,18 EUR. || 2026-12-22 (User): Stop 74,86 EUR auf Xetra unveraendert bestaetigt. || STOP NACHGEZOGEN 2026-12-28 (User, Chat nach Morning Check): alter Xetra-Stop 74,86 EUR geloescht, neuer Stop 75,78 EUR hart auf gettex (Job-Stop 75,777 EUR, Chandelier). Restrisiko (79,01 - 75,78) x 15 = 48,45 EUR = 0,78 R vom Anfangsrisiko 62,18 EUR.",
       "stop_beruehrt": false,
       "hoechster_schluss": 81.77,
       "handelstage": 15,
       "zeitausstieg_faellig": false,
       "r_offen": 0.67,
       "geprueft_bis": "2026-12-23",
-      "abgesichert": false
+      "abgesichert": false,
+      "stop_broker_eur": 75.78
     },
     {
       "symbol": "META",
@@ -40,7 +41,7 @@
         "doc": "trading/Lern-Kandidaten_2026-12-17.md"
       },
       "stop_platz": "gettex",
-      "notiz": "Fill 1 x 643,00 EUR (User 2026-12-17, gemeldet ~14:23 Berlin, Kauf VOR 15:30: bewusste Abweichung vom Einstiegsweg 1 'US-Werte erst nach 15:30', User: 'die Spreads sind schon okay'), ISIN US30303M1027, Journal #31 AV. Handelsplatz und Gebuehr nicht genannt: Annahme gettex, Gebuehr 0,00 (Volumen 643 EUR >= 500). einstieg_kurs = 643,00 x EURUSD 1,0720 (Digest 2026-12-17 14:03, Annahme) = 689,2960 USD, 1,68 % ueber Signalschluss. Signal 2026-12-16 aus dem Lauf 2026-12-16T22:16Z (Schluss 677,91 USD, ATR 25,9684, ext20_atr 1,22, RSI 4h 60,2). Stop = Job-Vorschlag 638,9573 USD = 596,04 EUR bei EURUSD 1,0720; Notfall-Stop 8 % darunter ~548,36 EUR auf gettex, Quittung offen bis 'Stop gesetzt'. Anfangsrisiko (689,2960 - 638,9573) x 1 / 1,0720 = 46,96 EUR (Plan 36,49 EUR). Class-C-Zuteilung (Wirkung wie 2:1-Split, Stichtag 2027-01-19) in der Haltedauer: Stops vorher pruefen. Lern-Trade 8 von 20. || NOTFALL-STOP GESETZT 2026-12-22 (User): 555,00 EUR auf gettex nach Nachzug des Regel-Stops auf 646,2111 USD (stop_eur 603,76, Vorschlag 555,46; Abweichung -0,08 %, innerhalb Toleranz 1,5 %). Quittung erledigt.",
+      "notiz": "Fill 1 x 643,00 EUR (User 2026-12-17, gemeldet ~14:23 Berlin, Kauf VOR 15:30: bewusste Abweichung vom Einstiegsweg 1 'US-Werte erst nach 15:30', User: 'die Spreads sind schon okay'), ISIN US30303M1027, Journal #31 AV. Handelsplatz und Gebuehr nicht genannt: Annahme gettex, Gebuehr 0,00 (Volumen 643 EUR >= 500). einstieg_kurs = 643,00 x EURUSD 1,0720 (Digest 2026-12-17 14:03, Annahme) = 689,2960 USD, 1,68 % ueber Signalschluss. Signal 2026-12-16 aus dem Lauf 2026-12-16T22:16Z (Schluss 677,91 USD, ATR 25,9684, ext20_atr 1,22, RSI 4h 60,2). Stop = Job-Vorschlag 638,9573 USD = 596,04 EUR bei EURUSD 1,0720; Notfall-Stop 8 % darunter ~548,36 EUR auf gettex, Quittung offen bis 'Stop gesetzt'. Anfangsrisiko (689,2960 - 638,9573) x 1 / 1,0720 = 46,96 EUR (Plan 36,49 EUR). Class-C-Zuteilung (Wirkung wie 2:1-Split, Stichtag 2027-01-19) in der Haltedauer: Stops vorher pruefen. Lern-Trade 8 von 20. || NOTFALL-STOP GESETZT 2026-12-22 (User): 555,00 EUR auf gettex nach Nachzug des Regel-Stops auf 646,2111 USD (stop_eur 603,76, Vorschlag 555,46; Abweichung -0,08 %, innerhalb Toleranz 1,5 %). Quittung erledigt. || NOTFALL-STOP NACHGEZOGEN 2026-12-28 (User, Chat nach Morning Check): 573,80 EUR auf gettex = Job-Vorschlag stop_broker_vorschlag_eur 573,80 (8 % unter Regel-Stop 667,2709 USD = 623,70 EUR). Quittung damit erledigt.",
       "stop_beruehrt": false,
       "hoechster_schluss": 736.89,
       "handelstage": 5,
@@ -53,7 +54,7 @@
       "stop_broker_abweichung_pct": -3.28,
       "stop_broker_quittung_offen": true,
       "ausstieg_von_hand_faellig": false,
-      "stop_broker_eur": 555.0
+      "stop_broker_eur": 573.8
     },
     {
       "symbol": "8TRA.DE",
