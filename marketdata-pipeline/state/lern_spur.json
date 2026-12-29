@@ -537,6 +537,76 @@
       "geprueft_bis": "2026-12-28",
       "hoechster_schluss": 1139.3101,
       "handelstage": 3
+    },
+    {
+      "symbol": "DHL.DE",
+      "waehrung": "EUR",
+      "einstieg_datum": "2026-12-28",
+      "einstieg_kurs": 59.14,
+      "stop_initial": 57.5303,
+      "stop": 57.5303,
+      "grund": "kein Platz (Budget), Papier-Trade auf User-Wunsch 2026-12-29 - kein Veto",
+      "checkliste": {
+        "score": "ohne Dossier",
+        "doc": null
+      },
+      "notiz": "User 2026-12-29 (Chat nach Morning Check): \"Alle anderen Signale und auch GFT als Papiertrades laufen lassen bitte\". Signal 2026-12-28 aus dem Lauf 2026-12-28T22:16Z auf Schlusskursen (Schluss 59.14 EUR, ATR 1.0731, ext20_atr 1.0, RSI 4h 62.9, Job-Vorschlag 31 Stk, r_eur_effektiv 49.9 EUR, Stop 57.5303 EUR). zug=false, grund Budget. Papier-Start wie realer Fill: Eroeffnung 2026-12-29 traegt der Job ein, Stop vom Signalschluss, R auf das geplante Risiko. Fuers Review: KEIN Veto, Signal ohne Platz (wie NDX1/URI 2026-12-22). Blockiert kein Budget."
+    },
+    {
+      "symbol": "AAPL",
+      "waehrung": "USD",
+      "einstieg_datum": "2026-12-28",
+      "einstieg_kurs": 343.76,
+      "stop_initial": 333.9613,
+      "stop": 333.9613,
+      "grund": "kein Platz (Budget), Papier-Trade auf User-Wunsch 2026-12-29 - kein Veto",
+      "checkliste": {
+        "score": "ohne Dossier",
+        "doc": null
+      },
+      "notiz": "User 2026-12-29 (Chat nach Morning Check): \"Alle anderen Signale und auch GFT als Papiertrades laufen lassen bitte\". Signal 2026-12-28 aus dem Lauf 2026-12-28T22:16Z auf Schlusskursen (Schluss 343.76 USD, ATR 6.5325, ext20_atr 0.24, RSI 4h 56.2, Job-Vorschlag 5 Stk, r_eur_effektiv 45.89 EUR, Stop 333.9613 USD, = 312.82 EUR, Notfall-Stop-Vorschlag 287.8 EUR). zug=false, grund Budget. Papier-Start wie realer Fill: Eroeffnung 2026-12-29 traegt der Job ein, Stop vom Signalschluss, R auf das geplante Risiko. Fuers Review: KEIN Veto, Signal ohne Platz (wie NDX1/URI 2026-12-22). Blockiert kein Budget."
+    },
+    {
+      "symbol": "PH",
+      "waehrung": "USD",
+      "einstieg_datum": "2026-12-28",
+      "einstieg_kurs": 958.17,
+      "stop_initial": 926.2652,
+      "stop": 926.2652,
+      "grund": "kein Platz (Budget), Papier-Trade auf User-Wunsch 2026-12-29 - kein Veto",
+      "checkliste": {
+        "score": "ohne Dossier",
+        "doc": null
+      },
+      "notiz": "User 2026-12-29 (Chat nach Morning Check): \"Alle anderen Signale und auch GFT als Papiertrades laufen lassen bitte\". Signal 2026-12-28 aus dem Lauf 2026-12-28T22:16Z auf Schlusskursen (Schluss 958.17 USD, ATR 21.2698, ext20_atr 0.85, RSI 4h 59.7, Job-Vorschlag 1 Stk, r_eur_effektiv 29.89 EUR, Stop 926.2652 USD, = 867.63 EUR, Notfall-Stop-Vorschlag 798.22 EUR). zug=false, grund Budget. Papier-Start wie realer Fill: Eroeffnung 2026-12-29 traegt der Job ein, Stop vom Signalschluss, R auf das geplante Risiko. Fuers Review: KEIN Veto, Signal ohne Platz (wie NDX1/URI 2026-12-22). Blockiert kein Budget."
+    },
+    {
+      "symbol": "LOGN.SW",
+      "waehrung": "CHF",
+      "einstieg_datum": "2026-12-28",
+      "einstieg_kurs": 86.16,
+      "stop_initial": 82.5455,
+      "stop": 82.5455,
+      "grund": "kein Platz (Budget), Papier-Trade auf User-Wunsch 2026-12-29 - kein Veto",
+      "checkliste": {
+        "score": "ohne Dossier",
+        "doc": null
+      },
+      "notiz": "User 2026-12-29 (Chat nach Morning Check): \"Alle anderen Signale und auch GFT als Papiertrades laufen lassen bitte\". Signal 2026-12-28 aus dem Lauf 2026-12-28T22:16Z auf Schlusskursen (Schluss 86.16 CHF, ATR 2.4097, ext20_atr 1.07, RSI 4h 65.9, Job-Vorschlag 12 Stk, r_eur_effektiv 47.01 EUR, Stop 82.5455 CHF, = 89.46 EUR, Notfall-Stop-Vorschlag 82.3 EUR). zug=false, grund Budget. Papier-Start wie realer Fill: Eroeffnung 2026-12-29 traegt der Job ein, Stop vom Signalschluss, R auf das geplante Risiko. Fuers Review: KEIN Veto, Signal ohne Platz (wie NDX1/URI 2026-12-22). Blockiert kein Budget."
+    },
+    {
+      "symbol": "GFT.DE",
+      "waehrung": "EUR",
+      "einstieg_datum": "2026-12-28",
+      "einstieg_kurs": 26.8,
+      "stop_initial": 25.5806,
+      "stop": 25.5806,
+      "grund": "kein Platz (Budget), Papier-Trade auf User-Wunsch 2026-12-29 - kein Veto",
+      "checkliste": {
+        "score": "5/7",
+        "doc": "trading/Lern-Kandidaten_2026-12-29.md"
+      },
+      "notiz": "User 2026-12-29 (Chat nach Morning Check): \"Alle anderen Signale und auch GFT als Papiertrades laufen lassen bitte\". Signal 2026-12-28 aus dem Lauf 2026-12-28T22:16Z auf Schlusskursen (Schluss 26.8 EUR, ATR 0.8129, ext20_atr 0.91, RSI 4h 59.5, Job-Vorschlag 41 Stk, r_eur_effektiv 50.0 EUR, Stop 25.5806 EUR). zug=false, grund Budget. Papier-Start wie realer Fill: Eroeffnung 2026-12-29 traegt der Job ein, Stop vom Signalschluss, R auf das geplante Risiko. Fuers Review: KEIN Veto, Signal ohne Platz (wie NDX1/URI 2026-12-22). Blockiert kein Budget. GFT laeuft zusaetzlich als echter SONDER-TRADE (Bauchgefuehl-Budget, nicht LS-2): 41 x 27,15 EUR am 2026-12-29, SL 25,30 hart, Journal #33 AV, trade_audit A-033. Der Papier-Trade misst das reine LS-2-Signal zum Vergleich."
     }
   ],
   "abgelehnt_abgeschlossen": [
