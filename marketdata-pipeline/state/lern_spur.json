@@ -667,6 +667,20 @@
         "doc": "trading/Lern-Kandidaten_2026-12-30.md"
       },
       "notiz": "User 2026-12-30 (Chat nach Morning Check): \"Du kannst es ja mit Einstieg jetzt zusammen mit den anderen Signalen als Papiertrade fuehren.\" Signal 2026-12-29 aus dem Lauf 2026-12-29T22:16Z auf Schlusskursen (Schluss 50.7 EUR, ATR 2.1634, ext20_atr 1.21, RSI 4h 63.7, Job-Vorschlag 15 Stk, r_eur_effektiv 48.68 EUR, Stop 47.4548 EUR). zug=false, grund Budget. Papier-Start wie realer Fill: Eroeffnung 2026-12-30 traegt der Job ein, Stop vom Signalschluss, R auf das geplante Risiko. Fuers Review: KEIN Veto, Signal ohne Platz (wie DHL/AAPL 2026-12-29). Blockiert kein Budget."
+    },
+    {
+      "symbol": "ENR.DE",
+      "waehrung": "EUR",
+      "einstieg_datum": "2026-12-29",
+      "einstieg_kurs": 140.66,
+      "stop_initial": 133.2195,
+      "stop": 133.2195,
+      "grund": "knapp ausserhalb der Regel (EMA20/50-Kreuz, aber EMA50 unter EMA200), Papier-Trade auf User-Wunsch 2026-12-30 - kein Veto",
+      "checkliste": {
+        "score": "ohne Dossier",
+        "doc": null
+      },
+      "notiz": "User 2026-12-30 (Chat, Frage 'Warum wurde mir ENR nicht als Signal gemeldet?', dann 'Mach das mal.'). Messfall fuer den Filter ema50_ueber_ema200 (LS-2 seit 2026-11-07, Filtertest +0,02 R alle / +0,06 R letzte 5 J). Daten Digest 2026-12-30-0803, Balken 2026-12-29 (dividendenbereinigt): Schluss 140,66 EUR, EMA20 130,4062, EMA50 130,2928, EMA200 137,6659, ATR 4,9603 (3,53 %). Kreuztag zurueckgerechnet: am 2026-12-28 EMA20 129,33 < EMA50 129,87, also Kreuz am 2026-12-29 (eigene Rechnung, kein Job-Signal). Stop = Schluss - 1,5 x ATR (Digest) = 140,66 - 7,4405 = 133,2195 EUR; die Job-ATR kann leicht abweichen. Papier-Start wie realer Fill: Eroeffnung 2026-12-30 traegt der Job ein, Stop vom Signalschluss, R auf das geplante Risiko. Fuers Review: KEIN Veto, Signal knapp ausserhalb der Regel (wie ANET 2026-12-08). Blockiert kein Budget."
     }
   ],
   "abgelehnt_abgeschlossen": [
