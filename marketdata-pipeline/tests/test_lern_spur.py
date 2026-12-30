@@ -202,6 +202,21 @@ def test_papier_start_traegt_eroeffnung_t1_ein():
     assert "ausstieg_datum" not in q
 
 
+def test_papier_offen_schreibt_schluss_und_r_offen():
+    cfg = {"chandelier_atr": 3.0, "max_ht": 60}
+    q = ls.papier_update(_papier_veto(), _papier_df(), cfg)
+    assert (q["schluss"], q["schluss_datum"]) == (112.0, "2026-11-10")
+    assert q["r_offen"] == round((112.0 - 110.0) / 6.0, 2)     # geplantes Risiko 100 - 94
+
+
+def test_papier_abgeschlossen_ohne_r_offen():
+    cfg = {"chandelier_atr": 3.0, "max_ht": 60}
+    d = _papier_df()
+    d.loc["2026-11-10", "Low"] = 90.0
+    q = ls.papier_update(_papier_veto(), d, cfg)
+    assert "r_offen" not in q and "schluss" not in q
+
+
 def test_papier_start_r_auf_geplantes_risiko():
     cfg = {"chandelier_atr": 3.0, "max_ht": 60}
     d = _papier_df()

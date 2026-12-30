@@ -367,6 +367,11 @@ def papier_update(p: dict, d: pd.DataFrame, cfg: dict) -> dict:
             break
         p["geprueft_bis"] = ts.date().isoformat()
     p.update(stop=math.ceil(stop * 1e4) / 1e4, hoechster_schluss=round(hoch, 4), handelstage=ht)   # Rundung nie lockernd
+    if not p.get("ausstieg_datum"):
+        # User 2026-12-30: letzter Schluss und Papier-R wie r_offen bei echten Positionen, damit der
+        # Morning Check nicht vom Digest-Universum abhaengt (R auf das geplante Risiko wie r).
+        p.update(schluss=round(float(d.Close.iloc[-1]), 4), schluss_datum=d.index[-1].date().isoformat(),
+                 r_offen=round((float(d.Close.iloc[-1]) - e) / risk, 2) if risk > 0 else None)
     return p
 
 
