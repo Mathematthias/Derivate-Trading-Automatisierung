@@ -611,6 +611,62 @@
       "geprueft_bis": "2026-12-29",
       "hoechster_schluss": 27.25,
       "handelstage": 0
+    },
+    {
+      "symbol": "NSC",
+      "waehrung": "USD",
+      "einstieg_datum": "2026-12-29",
+      "einstieg_kurs": 334.79,
+      "stop_initial": 326.1279,
+      "stop": 326.1279,
+      "grund": "Signal mit Zug, Papier-Trade B0 auf User-Wunsch 2026-12-30 (Chart-Bedenken: tiefere Hochs im Tageschart); 4h-Wahl-Einstieg bleibt offen, ohne Budget-Reservierung - kein Veto",
+      "checkliste": {
+        "score": "4/7",
+        "doc": "trading/Lern-Kandidaten_2026-12-30.md"
+      },
+      "notiz": "User 2026-12-30 (Chat nach Morning Check): \"Ich will mir den 4h Weg offen lassen, aber wenn ein besseres Signal kommt wuerde ich das nehmen, es darf also nicht blockieren. Du kannst es ja mit Einstieg jetzt zusammen mit den anderen Signalen als Papiertrade fuehren.\" Signal 2026-12-29 aus dem Lauf 2026-12-29T22:16Z auf Schlusskursen (Schluss 334.79 USD, ATR 5.7747, ext20_atr 1.51, RSI 4h 68.5, Job-Vorschlag 6 Stk, r_eur_effektiv 48.93 EUR, Stop 326.1279 USD, = 307.02 EUR, Notfall-Stop-Vorschlag 282.46 EUR). zug=true (Rang 1, 4/7 Schattenwertung). Papier-Start wie realer Fill: Eroeffnung 2026-12-30 traegt der Job ein, Stop vom Signalschluss, R auf das geplante Risiko. Der Eintrag beendet die Reservierung in `wartend` (Veto-Abgleich ueber Symbol und Signaltag), NSC blockiert also kein Budget mehr. 4h-WAHL-EINSTIEG OFFEN bis 2027-01-05 (erste gruene 4h-Kerze nach mindestens einer roten, Stop = Fill - 1,5 x ATR des Vortags), aber NICHT reserviert: echter Kauf nur, wenn beim Ausloesen mindestens 1 R und das Kapital frei sind; der Job verfolgt den 4h-Ausloeser fuer NSC nicht mehr, Matthias prueft ihn selbst im Chart. Wird NSC real gekauft, bleibt der Papier-Trade als Vergleich B0 gegen B4a stehen. Fuers Review: KEIN Veto, Chart-Bedenken des Users als Grund notiert."
+    },
+    {
+      "symbol": "ITW",
+      "waehrung": "USD",
+      "einstieg_datum": "2026-12-29",
+      "einstieg_kurs": 281.54,
+      "stop_initial": 273.8457,
+      "stop": 273.8457,
+      "grund": "kein Platz (Budget), Papier-Trade auf User-Wunsch 2026-12-30 - kein Veto",
+      "checkliste": {
+        "score": "3/7",
+        "doc": "trading/Lern-Kandidaten_2026-12-30.md"
+      },
+      "notiz": "User 2026-12-30 (Chat nach Morning Check): \"Du kannst es ja mit Einstieg jetzt zusammen mit den anderen Signalen als Papiertrade fuehren.\" Signal 2026-12-29 aus dem Lauf 2026-12-29T22:16Z auf Schlusskursen (Schluss 281.54 USD, ATR 5.1295, ext20_atr 0.61, RSI 4h 58.7, Job-Vorschlag 6 Stk, r_eur_effektiv 43.46 EUR, Stop 273.8457 USD, = 257.8 EUR, Notfall-Stop-Vorschlag 237.17 EUR). zug=false, grund Budget. Papier-Start wie realer Fill: Eroeffnung 2026-12-30 traegt der Job ein, Stop vom Signalschluss, R auf das geplante Risiko. Fuers Review: KEIN Veto, Signal ohne Platz (wie DHL/AAPL 2026-12-29). Blockiert kein Budget."
+    },
+    {
+      "symbol": "JST.DE",
+      "waehrung": "EUR",
+      "einstieg_datum": "2026-12-29",
+      "einstieg_kurs": 60.9,
+      "stop_initial": 58.5004,
+      "stop": 58.5004,
+      "grund": "kein Platz (Budget), Papier-Trade auf User-Wunsch 2026-12-30 - kein Veto",
+      "checkliste": {
+        "score": "4/7",
+        "doc": "trading/Lern-Kandidaten_2026-12-30.md"
+      },
+      "notiz": "User 2026-12-30 (Chat nach Morning Check): \"Du kannst es ja mit Einstieg jetzt zusammen mit den anderen Signalen als Papiertrade fuehren.\" Signal 2026-12-29 aus dem Lauf 2026-12-29T22:16Z auf Schlusskursen (Schluss 60.9 EUR, ATR 1.5997, ext20_atr 1.38, RSI 4h 63.7, Job-Vorschlag 20 Stk, r_eur_effektiv 47.99 EUR, Stop 58.5004 EUR). zug=false, grund Budget. Papier-Start wie realer Fill: Eroeffnung 2026-12-30 traegt der Job ein, Stop vom Signalschluss, R auf das geplante Risiko. Fuers Review: KEIN Veto, Signal ohne Platz (wie DHL/AAPL 2026-12-29). Blockiert kein Budget."
+    },
+    {
+      "symbol": "SZG.DE",
+      "waehrung": "EUR",
+      "einstieg_datum": "2026-12-29",
+      "einstieg_kurs": 50.7,
+      "stop_initial": 47.4548,
+      "stop": 47.4548,
+      "grund": "kein Platz (Budget), Papier-Trade auf User-Wunsch 2026-12-30 - kein Veto",
+      "checkliste": {
+        "score": "4/7",
+        "doc": "trading/Lern-Kandidaten_2026-12-30.md"
+      },
+      "notiz": "User 2026-12-30 (Chat nach Morning Check): \"Du kannst es ja mit Einstieg jetzt zusammen mit den anderen Signalen als Papiertrade fuehren.\" Signal 2026-12-29 aus dem Lauf 2026-12-29T22:16Z auf Schlusskursen (Schluss 50.7 EUR, ATR 2.1634, ext20_atr 1.21, RSI 4h 63.7, Job-Vorschlag 15 Stk, r_eur_effektiv 48.68 EUR, Stop 47.4548 EUR). zug=false, grund Budget. Papier-Start wie realer Fill: Eroeffnung 2026-12-30 traegt der Job ein, Stop vom Signalschluss, R auf das geplante Risiko. Fuers Review: KEIN Veto, Signal ohne Platz (wie DHL/AAPL 2026-12-29). Blockiert kein Budget."
     }
   ],
   "abgelehnt_abgeschlossen": [
