@@ -1,9 +1,9 @@
 {
   "bestand": [
     "XLE",
+    "SKYY",
     "XLV",
-    "XLP",
-    "XLB"
+    "XLP"
   ],
   "historie": [
     {
@@ -67,17 +67,41 @@
         "XLB"
       ],
       "erzwungen": false
+    },
+    {
+      "datum": "2026-12-31",
+      "bestand": [
+        "XLE",
+        "SKYY",
+        "XLV",
+        "XLP"
+      ],
+      "erzwungen": false
     }
   ],
   "signal": {
-    "datum": "2026-11-30",
+    "datum": "2026-12-31",
     "aktionen": [
+      {
+        "aktion": "verkaufen",
+        "signal": "XLB",
+        "name": "SPDR S&P U.S. Materials Select Sector UCITS ETF",
+        "isin": "IE00BWBXM831"
+      },
       {
         "aktion": "halten",
         "signal": "XLE",
         "ziel_eur": 2000.0,
         "name": "SPDR S&P U.S. Energy Select Sector UCITS ETF",
         "isin": "IE00BWBXM492"
+      },
+      {
+        "aktion": "kaufen",
+        "signal": "SKYY",
+        "ziel_eur": 2000.0,
+        "name": "First Trust Cloud Computing UCITS ETF",
+        "isin": "IE00BFD2H405",
+        "hinweis": "Software/Cloud; TER 0,60 %"
       },
       {
         "aktion": "halten",
@@ -92,21 +116,12 @@
         "ziel_eur": 2000.0,
         "name": "SPDR S&P U.S. Consumer Staples Select Sector UCITS ETF",
         "isin": "IE00BWBXM385"
-      },
-      {
-        "aktion": "halten",
-        "signal": "XLB",
-        "ziel_eur": 2000.0,
-        "name": "SPDR S&P U.S. Materials Select Sector UCITS ETF",
-        "isin": "IE00BWBXM831"
       }
     ],
-    "umgesetzt": true,
-    "umgesetzt_am": "2026-12-03",
-    "notiz": "User 2026-12-03 (Chat nach Morning Check): \"Kern-Rotation umgesetzt\". Signal 2026-11-30 = viermal halten, keine Order, keine Fills, Bestand XLE/XLV/XLP/XLB unveraendert."
+    "umgesetzt": false
   },
   "vorschau": {
-    "datum": "2026-12-30",
+    "datum": "2026-12-31",
     "auswahl": [
       "XLE",
       "SKYY",
@@ -114,24 +129,24 @@
       "XLP"
     ],
     "scores": {
-      "XLK": -0.0411,
-      "XLF": 0.0266,
-      "XLV": 0.1325,
-      "XLE": 0.2232,
-      "XLY": 0.0223,
-      "XLP": 0.1127,
-      "XLU": 0.0358,
-      "XLB": 0.0298,
-      "SMH": -0.1232,
-      "SKYY": 0.1504,
-      "QQQ": -0.0277,
-      "IWM": -0.0358,
-      "EFA": -0.0026,
-      "EEM": -0.0777,
-      "TLT": -0.0251,
-      "IEF": -0.0043
+      "XLK": -0.0477,
+      "XLF": 0.0121,
+      "XLV": 0.1214,
+      "XLE": 0.2112,
+      "XLY": 0.0191,
+      "XLP": 0.1047,
+      "XLU": 0.0167,
+      "XLB": 0.0204,
+      "SMH": -0.1267,
+      "SKYY": 0.1372,
+      "QQQ": -0.0327,
+      "IWM": -0.0419,
+      "EFA": -0.0083,
+      "EEM": -0.075,
+      "TLT": -0.0424,
+      "IEF": -0.0155
     },
     "daten_fehlen": []
   },
-  "aktualisiert": "2026-12-30T22:05+00:00"
+  "aktualisiert": "2026-12-31T22:05+00:00"
 }
