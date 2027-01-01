@@ -49,9 +49,9 @@
       "r_offen": 0.27,
       "geprueft_bis": "2026-12-31",
       "abgesichert": false,
-      "stop_eur": 639.22,
-      "stop_broker_vorschlag_eur": 588.08,
-      "stop_broker_abweichung_pct": -2.43,
+      "stop_eur": 638.95,
+      "stop_broker_vorschlag_eur": 587.83,
+      "stop_broker_abweichung_pct": -2.39,
       "stop_broker_quittung_offen": true,
       "ausstieg_von_hand_faellig": false,
       "stop_broker_eur": 573.8
@@ -269,34 +269,11 @@
   "reviews": {
     "5": "2026-12-09"
   },
-  "kandidaten": [
-    {
-      "symbol": "TTE.PA",
-      "waehrung": "EUR",
-      "schluss": 80.45,
-      "r_eur_effektiv": 48.46,
-      "atr": 1.3461,
-      "atr_pct": 0.0167,
-      "stop_vorschlag": 78.4308,
-      "stop_vorschlag_eur": 78.43,
-      "stop_broker_vorschlag_eur": null,
-      "schluss_eur": 80.45,
-      "stueck": 24,
-      "einsatz_eur": 1930.8,
-      "ext20_atr": 1.73,
-      "rang": 0.016732441281117717,
-      "signal_datum": "2026-12-31",
-      "nachgeholt": false,
-      "rsi4h": 67.5,
-      "a6_rsi4h_ueber": false,
-      "zug": false,
-      "grund": "Budget"
-    }
-  ],
+  "kandidaten": [],
   "sperre": null,
   "stand": "2026-12-31",
-  "eurusd": 1.054,
-  "aktualisiert": "2026-12-31T22:16+00:00",
+  "eurusd": 1.0544,
+  "aktualisiert": "2027-01-01T22:16+00:00",
   "abgelehnt": [
     {
       "symbol": "HAG.DE",
@@ -802,7 +779,7 @@
     "risiko_offen_r": 1.22,
     "risiko_frei_r": 1.78,
     "budget_eur": 150.0,
-    "risiko_offen_eur": 71.37,
+    "risiko_offen_eur": 71.36,
     "risiko_frei_eur": 89.18,
     "kapital_eur": 12000,
     "kapital_gebunden_eur": 2983.35,
@@ -810,7 +787,7 @@
     "wartend_r": 1.0
   },
   "anzahl_zuege": 0,
-  "eurchf": 0.9213,
+  "eurchf": 0.9214,
   "hoch_atr": [],
   "hoch_atr_abgeschlossen": [],
   "daten_veraltet": [
