@@ -77,17 +77,21 @@
         "XLP"
       ],
       "erzwungen": false
+    },
+    {
+      "datum": "2026-12-31",
+      "bestand": [
+        "XLE",
+        "SKYY",
+        "XLV",
+        "XLP"
+      ],
+      "erzwungen": false
     }
   ],
   "signal": {
     "datum": "2026-12-31",
     "aktionen": [
-      {
-        "aktion": "verkaufen",
-        "signal": "XLB",
-        "name": "SPDR S&P U.S. Materials Select Sector UCITS ETF",
-        "isin": "IE00BWBXM831"
-      },
       {
         "aktion": "halten",
         "signal": "XLE",
@@ -96,7 +100,7 @@
         "isin": "IE00BWBXM492"
       },
       {
-        "aktion": "kaufen",
+        "aktion": "halten",
         "signal": "SKYY",
         "ziel_eur": 2000.0,
         "name": "First Trust Cloud Computing UCITS ETF",
@@ -148,5 +152,5 @@
     },
     "daten_fehlen": []
   },
-  "aktualisiert": "2026-12-31T22:05+00:00"
+  "aktualisiert": "2027-01-01T22:05+00:00"
 }
