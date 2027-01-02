@@ -1189,4 +1189,49 @@ rows:
   id: Z154
   status: offen
   added: '2026-12-26'
-updated: '2026-12-26T14:29:20+00:00'
+- date: '2027-01-12'
+  kat: 3
+  ereignis: Persimmon Trading Update zum Geschaeftsjahr 2026
+  werte: PSN.L, BDEV.L, TW.L
+  wirkung: Erster Anlass mit Aussage zum Auftragsbuch und zur Registrierung fuer 'Your First Home'. These N2.
+  quelle: persimmonhomes.com Finanzkalender, Abruf 2027-01-02
+  id: Z155
+  status: offen
+  added: '2027-01-02'
+- date: '2027-02-01'
+  kat: 2
+  ereignis: 'Bundesnetzagentur Gebotstermin Windenergie an Land: 3.514.280 kW, Hoechstwert 7,10 ct/kWh, Beihilfegenehmigung der EU-Kommission noch ausstehend'
+  werte: NDX1.DE, VWS.CO, ENR.DE
+  wirkung: Mengensignal mit Datum; ohne Genehmigung verteilt § 103 EEG die Jahresmenge auf die Gebotstermine 2027-05-01 und 2027-11-01. Kandidat WIND27.
+  quelle: bundesnetzagentur.de und netz-trends.de 2026-12-31, Abruf 2027-01-02
+  id: Z156
+  status: offen
+  added: '2027-01-02'
+- date: '2027-02-17'
+  kat: 1
+  ereignis: 'BIS-Remote-Access-Regel (November 2026): Bestandsbetreiber brauchen eine Lizenz fuer Remote-Access auf fortgeschrittene KI-Rechenleistung'
+  werte: NVDA, AMD, CRWV, RMBS, IFX.DE
+  wirkung: Kostenbasis und Zeitachse; erster Stichtag des neuen Exportkontrollregimes nach dem Inkrafttreten des ECMA zum 2027-01-01. Kandidat ECMA27.
+  quelle: chipsact.com Stand 2026-12-28, Abruf 2027-01-02 (Sekundaerquelle, Gesetzestext nicht geprueft)
+  id: Z157
+  status: offen
+  added: '2027-01-02'
+- date: '2027-03-09'
+  kat: 3
+  ereignis: Persimmon Jahresergebnis 2026
+  werte: PSN.L
+  wirkung: 'Hauptmesspunkt der These N2: Auftragsbuch, Marge und bezifferter Anteil des Programms ''Your First Home''.'
+  quelle: persimmonhomes.com Finanzkalender, Abruf 2027-01-02
+  id: Z158
+  status: offen
+  added: '2027-01-02'
+- date: '2029-01-01'
+  kat: 1
+  ereignis: 'EU-Methanverordnung: Aequivalenznachweis nach Art. 28 Abs. 1 VO (EU) 2024/1787 gilt erst ab diesem Tag (um zwei Jahre verschoben, Rat 2026-12-10)'
+  werte: TTE.PA, SHEL.L, LNG, VG
+  wirkung: Ehemaliger Treiber der verworfenen These METH; als Datum in der Akte, damit die Verschiebung nicht noch einmal uebersehen wird.
+  quelle: consilium.europa.eu 2026-12-10 und hsfkramer.com 2026-12-07, Abruf 2027-01-02
+  id: Z159
+  status: offen
+  added: '2027-01-02'
+updated: '2027-01-02T14:52:43+00:00'

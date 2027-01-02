@@ -162,14 +162,14 @@ thesen:
   titel: EU-Stahl melt-and-pour
   verdikt: beobachten
   korb_budget_pct: null
-  crowdedness_pp: 5.2
+  crowdedness_pp: 2.97
   re_check: '2027-01-16'
   falsifikat: Fastmarkets-Tagesindex 'hot-rolled coil index domestic, exw Northern Europe' schliesst auf oder unter 745,00 EUR/t - ein einziger Indexwert beendet die These sofort, ohne auf den Re-Check zu warten (Basis EXW, nicht DDP, nicht Italien, nicht Zentraleuropa). ODER die EU setzt die Verschaerfung der Stahl-Schutzquoten ueber die zweite Jahreshaelfte 2027 hinaus aus bzw. loest die melt-and-pour-Bindung.
   ausdruecke:
   - SZG.DE
   - MT.AS
   - VOE.VI
-  note: 'Sofort-Falsifikat nicht eingetreten: juengster belegter Fastmarkets-Tagesindex HRC exw Northern Europe weiter 810,00 EUR/t zum 2026-12-15 (eurometal.net 2026-12-17, Abruf 2026-12-26), +8,72 % ueber der Schwelle 745,00; ueber die Feiertage wurde kein neuerer Indexwert veroeffentlicht. Crowdedness gate_pp +5,20 PP (Vorwoche -3,19), Sprung aus MT.AS +14,13 % und SZG.DE +9,03 % im 30-Tage-Fenster - die Aktienseite zieht mit dem Preis an, Zone bleibt frisch. Punkt 6 faellt unveraendert an XLB im Kern.'
+  note: 'Sofort-Falsifikat nicht geprueft: ueber den Jahreswechsel ist kein neuerer Fastmarkets-Tagesindex HRC exw Northern Europe als der Wert 810,00 EUR/t zum 2026-12-15 belegt, die Schwelle 745,00 bleibt damit +8,72 % entfernt. Crowdedness gate_pp +2,97 PP (Vorwoche +5,20), Zone frisch; Punkt 6 faellt unveraendert an XLB im Kern.'
   historie:
   - date: '2026-10-12'
     verdikt: spielen
@@ -223,16 +223,20 @@ thesen:
     verdikt: beobachten
     crowdedness_pp: 5.2
     source: thesen-lauf
+  - date: '2027-01-02'
+    verdikt: beobachten
+    crowdedness_pp: 2.97
+    source: thesen-lauf
 - id: N2
-  titel: UK-Ersterwerber (N-2)
-  verdikt: beobachten
+  titel: 'UK-Ersterwerber: ''Your First Home'' als datierter Mittelzufluss in den englischen Neubau'
+  verdikt: freigabe
   korb_budget_pct: 0
-  crowdedness_pp: -5.94
-  re_check: '2027-01-02'
-  falsifikat: '''Your First Home'' oeffnet die Vorregistrierung nicht bis 2026-12-31, ODER das Programm wird auf Bestandsimmobilien ausgeweitet bzw. vom Neubau geloest, ODER der staatliche Eigenkapitalanteil sinkt unter 20 % -> verworfen.'
+  crowdedness_pp: -2.37
+  re_check: '2027-01-16'
+  falsifikat: 'Das Antragsfenster oeffnet nicht bis zum 2027-03-31, ODER das Programm wird auf Bestandsimmobilien ausgeweitet bzw. vom Neubau geloest, ODER der maximale staatliche Eigenkapitalanteil wird unter 20 % gesenkt, ODER die Mittel von 4,7 Mrd. GBP werden gekuerzt, ODER Persimmon nennt im Jahresergebnis am 2027-03-09 keine Teilnahme am Programm bzw. kein gegenueber dem Vorjahr hoeheres Auftragsbuch. Feststellbar aus gov.uk-Veroeffentlichungen und den RNS-Mitteilungen von Persimmon. Nicht ausgeloest wird es durch die Stufung des Darlehens auf 10, 15 oder 20 %: 20 % bleibt das Maximum und das Rechenbeispiel von gov.uk. Preis-Falsifikat: PSN.L-Schluss unter 947 p (52-Wochen-Tief).'
   ausdruecke:
   - PSN.L
-  note: Messpunkt unveraendert der 2026-12-31 (Oeffnung der Vorregistrierung 'Your First Home'), nicht erreicht, Falsifikat nicht eingetreten; Crowdedness gate_pp -5,94 PP bei n=1 (Vorwoche -8,80).
+  note: 'KARTE GEBAUT im Thesen-Lauf 2027-01-02, Checkliste 7/7, Verdikt freigabe - die Freigabe gibt Matthias im Chat. Der alte Messpunkt ist bestanden: die Vorregistrierung fuer ''Your First Home'' ging am 2026-12-22 live, also vor dem Stichtag 2026-12-31, und das Programm bleibt auf Neubauten in England beschraenkt (gov.uk, Abruf 2027-01-02). WORTLAUT-FRAGE AN MATTHIAS: gov.uk nennt das Eigenkapitaldarlehen jetzt mit 10, 15 oder 20 %, waehrend die Budget-Kommunikation von 20 % sprach. Ich habe den alten Falsifikat-Teil ''Eigenkapitalanteil sinkt unter 20 %'' NICHT als ausgeloest gewertet, weil 20 % das Maximum und das Rechenbeispiel der Regierung bleibt, und den Wortlaut in der Karte auf ''maximaler Anteil wird unter 20 % gesenkt'' praezisiert. Wer strenger liest, koennte die Stufung als Absenkung werten - dann waere die These verworfen. Crowdedness gate_pp -2,37 PP (Vorwoche -5,94), Zone frisch. Starter 716 EUR, zweite Haelfte nach dem Jahresergebnis 2027-03-09.'
   historie:
   - date: '2026-10-12'
     verdikt: beobachten
@@ -274,14 +278,94 @@ thesen:
     verdikt: beobachten
     crowdedness_pp: -5.94
     source: thesen-lauf
+  - date: '2027-01-02'
+    verdikt: freigabe
+    crowdedness_pp: -2.37
+    source: thesen-lauf
+  spur: thesen
+  budget_r: 2
+  starter_anteil: 0.5
+  karte:
+    konsens: UK-Hausbauer werden ueber Zinsen, Bezahlbarkeit und den Budget-Gegenwind gelesen; die staatliche Eigenkapitalhilfe gilt als Stimmungsposten, dessen Wirkung erst in den Volumina 2028 sichtbar wuerde, und als Wiederholung von Help to Buy, das vor allem Preise statt Stueckzahlen getrieben habe. PSN.L steht rund 22,8 % unter dem 52-Wochen-Hoch von 1.552,00 p.
+    abweichung: 'Genau der Vorwurf gegen Help to Buy ist der Ertragskanal. Die einzige kausale Auswertung des Vorgaengerprogramms (Carozzi, Hilber, Yu, CEP Discussion Paper 1681, Maerz 2020) findet: je Prozentpunkt hoeherem HtB-Anteil am Absatz stieg der Umsatz der Bautraeger um rund 1,1 %, mit groesserem Effekt auf Brutto- und Nettogewinn; an der GLA-Grenze hob das grosszuegigere Londoner Programm die Neubaupreise um 4,5 bis 6,4 %, an der englisch-walisischen Grenze stieg statt des Preises die Bautaetigkeit (plus 0,42 Neubauverkaeufe je Ward, plus 7,8 Prozentpunkte Wahrscheinlichkeit eines Neubauverkaufs). Preismitnahme ODER Mengeneffekt - beide Pfade landen beim Eigenkapitalgeber des Bautraegers. Dazu kommt die rechtliche Einhegung: 4,7 Mrd. GBP fliessen ausschliesslich in Neubauten in England von teilnehmenden Bautraegern, der Vorteil ist nicht substituierbar.'
+    katalysator:
+    - date: '2026-12-22'
+      ereignis: Vorregistrierung 'Your First Home' geoeffnet - GELIEFERT, Messpunkt des alten Falsifikats bestanden (gov.uk 2026-12-21/22)
+    - date: '2027-01-12'
+      ereignis: Persimmon Trading Update zum Geschaeftsjahr 2026 - erster Anlass mit Aussage zum Auftragsbuch und zur Scheme-Registrierung
+    - date: '2027-02-28'
+      ereignis: Antragsfenster 'Your First Home' oeffnet (gov.uk nennt nur den Monat Februar 2027; Datum als Monatsende gesetzt, damit der Abendjob nicht zu frueh prueft)
+    - date: '2027-03-09'
+      ereignis: Persimmon Jahresergebnis 2026 - Hauptmesspunkt fuer Auftragsbuch, Marge und Scheme-Anteil
+    - date: '2027-04-29'
+      ereignis: Persimmon Hauptversammlung mit Trading Update; erste Kaufabschluesse unter dem Programm ab April 2027
+    thesen_falsifikat: 'Das Antragsfenster oeffnet nicht bis zum 2027-03-31, ODER das Programm wird auf Bestandsimmobilien ausgeweitet bzw. vom Neubau geloest, ODER der maximale staatliche Eigenkapitalanteil wird unter 20 % gesenkt, ODER die Mittel von 4,7 Mrd. GBP werden gekuerzt, ODER Persimmon nennt im Jahresergebnis am 2027-03-09 keine Teilnahme am Programm bzw. kein gegenueber dem Vorjahr hoeheres Auftragsbuch. Feststellbar aus gov.uk-Veroeffentlichungen und den RNS-Mitteilungen von Persimmon. Nicht ausgeloest wird es durch die Stufung des Darlehens auf 10, 15 oder 20 %: 20 % bleibt das Maximum und das Rechenbeispiel von gov.uk.'
+    preis_falsifikat:
+      symbol: PSN.L
+      op: <
+      level: 947.0
+      text: 'PSN.L-Tagesschluss unter dem 52-Wochen-Tief 947,40 p, gerundet auf 947 p. Prueft der Abendjob am Schluss, Verkauf naechster Handelstag. Begruendung: faellt der Kurs trotz eines dotierten, datierten und auf Neubau beschraenkten Nachfrageprogramms unter das Tief, das VOR der Programmankuendigung galt, hat der Markt den Mechanismus verworfen. VORLAEUFIG, weil das 52-Wochen-Tief aus einem Yahoo-Abzug vom 2026-12-02 stammt - der Abendjob rechnet es nach.'
+    einstieg:
+      symbol: PSN.L
+      op: <
+      level: 1198.0
+      text: 'Einstieg sofort ab Freigabe. Der Kurs liegt bereits auf dem Niveau: 1.198,00 p laut stockopedia.com (Abruf 2027-01-02, Bezug letzter Schluss, wegen des Feiertags 2027-01-01 vermutlich der 2026-12-31; Gegenprobe: 1.552,00 p mal minus 22,81 % ergibt 1.198 p, passt). Eine tiefere Marke waere eine Kursprognose und damit nach Regel keine Marke. VORLAEUFIG bis zur Nachrechnung durch den Abendjob.'
+    horizont: '2027-07-02'
+    vehikel:
+    - Persimmon plc, Direktaktie (ISIN GB0006825383, WKN 882058, Handel u. a. Boerse Stuttgart und Tradegate)
+    ziel: 'Horizont-These: Neubewertung bis zum Jahresergebnis und den ersten Abschluessen im April 2027; kein festes Kursziel.'
+    zweite_haelfte: Zweite Haelfte nach dem Jahresergebnis am 2027-03-09, wenn kein Thesen-Falsifikat eingetreten ist und der Kurs ueber dem Preis-Falsifikat steht. Hauptkatalysator ist dieses Ergebnis, nicht die Oeffnung des Antragsfensters.
+    notiz: 'STARTER 716 EUR (50 % von 2 R). Rechenweg: 1 R = 150 EUR; Abstand Einstieg 1.198 p zum Preis-Falsifikat 947 p = (1198 - 947) / 1198 = 20,95 %; Starter = 150 / 0,2095 = 715,94, gerundet 716 EUR. Zweite Haelfte weitere 716 EUR, Gesamteinsatz rund 1.432 EUR bei 2 R = 300 EUR Gesamtrisiko bis zum Preis-Falsifikat. Die Thesen-Spur traegt das: TDIP bindet 1.394,70 EUR, zusammen 2.827 EUR gegen den Rahmen von rund 3.000 EUR. STUECKZAHL erst beim Fill aus dem dann gueltigen EUR/GBP-Kurs rechnen - bindend ist der EUR-Betrag, nicht eine hier geschaetzte Stueckzahl. STOP-LOGIK: kein Broker-Stop, Pruefung am Tagesschluss durch den Abendjob, Verkauf am naechsten Handelstag; ein enger Broker-Stop hat bei TECH genau diesen Fehler produziert. WAEHRUNG: die Position laeuft in GBP, das Waehrungsrisiko kommt zum Kursrisiko hinzu und ist im 2-R-Rahmen NICHT abgedeckt. VEHIKEL: ein UCITS-ETF auf UK-Hausbauer ist nicht bekannt (Einschaetzung, nicht belegt; UK-Immobilien-ETFs halten REITs, keine Bautraeger),
+      deshalb Direktaktie statt ETF.'
+    story: 'PSN.L steht rund 22,8 % unter dem 52-Wochen-Hoch von 1.552,00 p, das Tief der Spanne liegt bei 947,40 p (Yahoo-Abzug 2026-12-02). Getragen hat den Rueckgang das britische Zins- und Bezahlbarkeitsbild, dazu das Herbstbudget vom 2026-10-28, das Vermieter staerker besteuert und damit eine Kaeuferklasse aus dem Neubau nimmt. Im selben Budget hat die Regierung aber ''Your First Home'' bestaetigt: 4,7 Mrd. GBP, Eigenkapitaldarlehen von bis zu 20 % des Kaufpreises, Eigenanteil ab 2,5 %, fuenf Jahre zinsfrei, Einkommensgrenzen 110.000 GBP ausserhalb und 140.000 GBP in London. Am 2026-12-22 ging die Vorregistrierung live, Antraege folgen im Februar 2027, die ersten Abschluesse im April 2027. Der Kurs preist das Zinsbild, nicht den datierten Mittelzufluss. Quellen: gov.uk 2026-12-21/22, mhclgmedia.blog.gov.uk 2026-12-22, zoopla.co.uk Stand 2026-11-03, alle Abruf 2027-01-02.'
+    gegenthese: 'Staerkster Gegenfall: das Programm hebt Preise statt Stueckzahlen, und weil die oertlichen Preisobergrenzen die teuren Lagen ausschliessen und Persimmon dort baut, wo das Angebot nicht knapp ist, bleibt vom Preiseffekt wenig. Dazu die Stufung des Darlehens auf 10, 15 oder 20 %, die den Zufluss je Kaeufer unter das Maximum druecken kann, und die Luecke zwischen rund 70.000 gefoerderten Kaeufern und nur rund 20.000 zusaetzlich gestuetzten Neubauten (zoopla.co.uk, Stand 2026-11-03) - der groesste Teil des Geldes laeuft in ohnehin geplante Haeuser. Warum er nicht traegt: Preismitnahme ist fuer den Aktionaer kein Schaden, sondern Marge, und die zitierte Auswertung misst den Umsatz- und Gewinneffekt beim Bautraeger in beiden Faellen. Eingepreist ist er ueberdies teilweise durch den Abstand von 22,8 % zum Hoch. Er bleibt aber ein echter Einwand fuer die Mengenseite und ist deshalb hier und nicht in der Abweichung notiert.'
+    szenarien:
+    - name: Bull
+      beschreibung: Das Antragsfenster oeffnet im Februar, Persimmon meldet am 2027-03-09 ein hoeheres Auftragsbuch und einen bezifferten Scheme-Anteil, der Kurs arbeitet sich Richtung 1.400 p zurueck.
+      ausloeser: Trading Update 2027-01-12 mit hoeherem Auftragsbuch, danach Jahresergebnis mit Scheme-Anteil.
+      wirkung_r: plus 1,5 bis 2 R bei rund 17 % Kursgewinn auf den vollen Einsatz
+    - name: Base
+      beschreibung: Der Kurs pendelt zwischen 1.050 und 1.250 p, das Programm laeuft an, die Wirkung zeigt sich erst in den Halbjahreszahlen im August; ohne Fortschritt bis zum Horizont 2027-07-02 Entscheidung ueber den Ausstieg.
+      ausloeser: Programmstart wie terminiert, aber keine bezifferte Wirkung im Jahresergebnis.
+      wirkung_r: minus 0,5 bis plus 0,5 R
+    - name: Bear
+      beschreibung: Thesen-Falsifikat oder PSN.L-Schluss unter 947 p; Ausstieg am naechsten Handelstag, Verlust bis 2 R.
+      ausloeser: Verschiebung des Antragsfensters ueber den 2027-03-31, Kuerzung der Mittel, Ausweitung auf Bestandsimmobilien, oder Kursschluss unter dem 52-Wochen-Tief.
+      wirkung_r: bis minus 2 R (300 EUR), Waehrungseffekt zusaetzlich
+    checkliste:
+      score: 7/7
+      datum: '2027-01-02'
+      gate: bestanden (mindestens 6/7, Pflichtpunkte 1, 3, 4 erfuellt)
+      punkte:
+      - nr: 1
+        ok: true
+        text: 'Abweichung: nicht ''das Programm hilft Hausbauern'' (das ist Konsens), sondern die Umkehrung des Skeptiker-Arguments - die Preismitnahme, die man dem Programm vorwirft, ist laut Carozzi/Hilber/Yu 2020 genau der Kanal, der Umsatz und Gewinn des Bautraegers hebt (plus 1,1 % Umsatz je Prozentpunkt HtB-Anteil).'
+      - nr: 2
+        ok: true
+        text: 'Datierte Katalysatoren binnen 6 Monaten: 2027-01-12 Trading Update, 2027-03-09 Jahresergebnis, 2027-04-29 Hauptversammlung (persimmonhomes.com Finanzkalender, Abruf 2027-01-02); Antragsfenster Februar und erste Abschluesse April 2027 nur monatsgenau belegt.'
+      - nr: 3
+        ok: true
+        text: 'Thesen-Falsifikat aus gov.uk-Veroeffentlichungen und Persimmon-RNS feststellbar, Preis-Falsifikat PSN.L-Schluss unter 947 p vom Abendjob pruefbar. Der EINTRITT des Treibers ist belegbar: die Vorregistrierung ging am 2026-12-22 live.'
+      - nr: 4
+        ok: true
+        text: Crowdedness gate_pp -2,37 PP, abgelesen aus thesen_crowdedness.json vom 2027-01-01T22:06 (Vorwoche -5,94), Zone frisch; PSN.L -0,75 % gegen FTSE +1,62 % im 30-Tage-Fenster.
+      - nr: 5
+        ok: true
+        text: Staerkster Gegenfall ist Preismitnahme statt Menge - fuer den Aktionaer Marge statt Schaden, deshalb schwaecher als die These; die Mengenseite bleibt der echte Einwand.
+      - nr: 6
+        ok: true
+        text: 'Kein Klumpen: PSN.L ist Consumer Discretionary / Hausbau. Kern haelt XLE, XLV, XLP plus XLB bzw. nach dem Signal 2026-12-31 SKYY; TDIP ist Information Technology. Keine Ueberschneidung.'
+      - nr: 7
+        ok: true
+        text: 'Vehikel handelbar und ethisch zulaessig: Persimmon plc, ISIN GB0006825383, in Deutschland handelbar; kein Ruestungsbezug. Ein UCITS-ETF auf UK-Hausbauer ist nicht bekannt, deshalb Direktaktie - das ist die einzige Abweichung von der ETF-Praeferenz.'
 - id: N3
   titel: Deutscher Kapazitaetsmarkt - Zuschlag 2026-11-03
   verdikt: beobachten
-  re_check: '2027-01-02'
-  crowdedness_pp: 3.23
+  re_check: '2027-02-13'
+  crowdedness_pp: 4.11
   korb_budget_pct: 0
   falsifikat: (a) Die BNetzA verschiebt den gesetzlichen zweiten Gebotstermin 2026-12-29 oder die Ausschreibung bleibt aus, ODER (b) das Zuschlagsvolumen der zweiten Runde bleibt deutlich unter den gesetzlich verbleibenden rund 3.840 rMW, ODER (c) ENR.DE meldet im Q1-FY2027-Bericht (Februar 2027) fuer Gas Services erstmals wieder einen Auftragseingang unter dem Umsatz -> verworfen.
-  note: Gebotstermin StromVKG-Runde 2 am 2026-12-29 steht unveraendert (Z135/Z73), Falsifikat (a) damit noch offen; Zuschlagstermin weiterhin nicht publiziert, deshalb kein datierter Messpunkt fuer Punkt 2. Crowdedness gate_pp +3,23 PP (Vorwoche +2,63), Zone frisch.
+  note: 'RE-CHECK 2027-01-02: Falsifikat (a) ERLEDIGT und nicht eingetreten - der zweite StromVKG-Gebotstermin lief am 2026-12-29 um 24:00 wie angekuendigt, ausgeschrieben waren 3.840,031 rMW bei einem Hoechstwert von 244.000 EUR je rMW und Jahr, also genau die gesetzlich verbleibende Menge (bundesnetzagentur.de, Abruf 2027-01-02). Damit bekommt Falsifikat (b) erstmals einen Messpunkt: das Zuschlagsvolumen. Zuschlagstermin ist weiter nicht publiziert; Runde 1 brauchte vom Gebotstermin 2026-09-08 bis zur Ergebnismitteilung 2026-11-03 genau 56 Tage, was fuer Runde 2 auf rund 2027-02-23 fuehrt (eigene Herleitung aus netz-trends.de 2026-12-24, kein belegter Termin). Vergleichsmassstab aus Runde 1: 11 Zuschlaege ueber 5.159,969 MW, mengengewichtet 155.296 EUR je MW und Jahr, 41 Gebote ueber rund 11.958 MW. Crowdedness gate_pp +4,11 PP (Vorwoche +3,23), Zone frisch. Re-Check auf den 2027-02-13 gezogen, weil der ENR-Q1-Bericht (Falsifikat c) vor den Zuschlaegen liegt.'
   historie:
   - date: '2026-10-12'
     verdikt: beobachten
@@ -326,6 +410,10 @@ thesen:
   - date: '2026-12-26'
     verdikt: beobachten
     crowdedness_pp: 3.23
+    source: thesen-lauf
+  - date: '2027-01-02'
+    verdikt: beobachten
+    crowdedness_pp: 4.11
     source: thesen-lauf
   ausdruecke:
   - ENR.DE
@@ -501,13 +589,13 @@ thesen:
   titel: US-Arzneimittelpreis-Pfad - Payer-Seite (Managed Care)
   verdikt: beobachten
   re_check: '2027-01-16'
-  crowdedness_pp: -2.42
+  crowdedness_pp: 3.71
   korb_budget_pct: 0
   falsifikat: CMS verschiebt oder entschaerft den Wirksamkeitstermin der Medicare-Verhandlungspreise Runde 2 (2027-01-01), ODER UNH bzw. ELV nennen in den Q4-Guidances eine Medical-Loss-Ratio, die den Arzneimittelkosten-Entlastungseffekt ausdruecklich nicht enthaelt, ODER (CRUSH, Chat 2026-11-19) UNH bzw. ELV beziffern die Rueckforderung aus der CMS-Regel CRUSH (Medicare-Advantage-Risikoausgleich, Hochrechnung bis Zahlungsjahr 2018) auf mehr als einen Jahresgewinn, ODER UNH nennt im Ausblick 2027 ein bereinigtes EPS unter 21,00 USD (mehr als 10 % unter Konsens 23,33 USD laut TIKR 2026-11-17), ODER der Break Up Big Medicine Act (Warren/Hawley) kommt in einem Senatsausschuss voran -> verworfen
   ausdruecke:
   - UNH
   - ELV
-  note: Wirksamkeit der Medicare-Verhandlungspreise Runde 2 zum 2027-01-01 unveraendert (Z30), kein Falsifikat-Teil eingetreten; Crowdedness gate_pp -2,42 PP (Vorwoche -3,83). Punkt 6 faellt an XLV im Kern.
+  note: Wirksamkeit der Medicare-Verhandlungspreise Runde 2 zum 2027-01-01 ist jetzt Vergangenheit und kein Falsifikat-Teil ist eingetreten; die Messung verschiebt sich auf die Q4-Guidances von UNH und ELV. Crowdedness gate_pp +3,71 PP (Vorwoche -2,42), Zone frisch; Punkt 6 faellt weiter an XLV im Kern.
   historie:
   - date: '2026-10-26'
     verdikt: beobachten
@@ -552,6 +640,10 @@ thesen:
   - date: '2026-12-26'
     verdikt: beobachten
     crowdedness_pp: -2.42
+    source: thesen-lauf
+  - date: '2027-01-02'
+    verdikt: beobachten
+    crowdedness_pp: 3.71
     source: thesen-lauf
 - id: N8
   titel: US-Hafengebuehren auf China-Tonnage - Ablauf der Aussetzung 2026-11-10
@@ -725,13 +817,13 @@ thesen:
   titel: Tech-Ruecksetzer (US-Tech-Sektor nach -20 %)
   verdikt: spielen
   korb_budget_pct: null
-  crowdedness_pp: 3.47
-  re_check: '2027-01-02'
+  crowdedness_pp: 0.33
+  re_check: '2027-01-30'
   falsifikat: 'Thesen-Falsifikat: ein Big-4-Hyperscaler (MSFT, GOOGL, AMZN, META) senkt die Capex-Guidance, oder NVDA guidet am 2026-11-17 den Q4-Umsatz unter Konsens, oder NVDA bestaetigt (8-K, 10-Q oder Pressemitteilung) eine SEC-Untersuchung mit Bezug auf Umsatzrealisierung bzw. Restatement, oder NVDA bestaetigt eine Behoerdenermittlung (SEC, DOJ oder andere Behoerde) zu Umsatz, Kunden oder oeffentlichen Angaben mit bezifferter oder zurueckgestellter Geldfolge, oder NVDA kuendigt eine Korrektur veroeffentlichter Umsaetze an (ergaenzt 2026-11-23, geschaerft 2026-12-28, User; ein Medienbericht oder blosse Kontrollmaengel loesen nicht aus). Preis-Falsifikat: XLK-Schluss unter Karten-Level (35 % unter 52W-Hoch).'
   ausdruecke:
   - XLK
-  note: 'THESEN-LAUF 2026-12-26: VERKUERZTE FEIERTAGSWOCHE, SEITWAERTS, FALSIFIKAT HAELT - ABER EIN ALTER BEFUND IST FALSCH. XLK-Schluss 167,56 USD am 2026-12-24 gegen 168,27 USD am 2026-12-18, also -0,42 % in der Woche (nur drei Handelstage, 25.12. Feiertag); Abstand zum Preis-Falsifikat 131,30 jetzt +27,62 % (Vorwoche +28,16 %), Abstand zum 52W-Hoch 202,00 -17,05 % (Vorwoche -16,70 %). Base-Szenario 160-180 USD unveraendert. KEIN FALSIFIKAT-EREIGNIS in der Woche: kein Capex-Schnitt eines Big-4-Hyperscalers seit dem 2026-12-18, kein Restatement und keine Umsatzkorrektur bei NVDA; NVDA erholte sich am 2026-12-24 um 4,28 % im Zuge der US-China-Waffenruhe-Verlaengerung. NEUER BEFUND ZUR KARTE, NICHT ZUM FALSIFIKAT: Microsoft hat am 2026-10-28 auf dem FQ1-2027-Call die Capex-Guidance fuer das Kalenderjahr 2026 von rund 175 auf rund 170 Mrd. USD GESENKT, Begruendung Amy Hood: Lieferungen Dritter verschoben nach H1 2027 (yieldtheory.app, Stand 2026-10-30, und valueaddvc.com, beide Abruf 2026-12-26).
-    Das liegt zehn Tage VOR der Kartenerstellung und kann das Falsifikat nicht ausloesen, widerlegt aber den Kartensatz karte.abweichung ''kein Hyperscaler hat Capex gekuerzt (Thesen-Lauf 2026-11-07)'' - der war schon am 2026-11-07 nicht richtig. Die Kartenlogik traegt trotzdem: eine Kuerzung um 2,9 % wegen Lieferverzug ist kein Nachfrageeinbruch, und die verschobene Menge faellt in H1 2027. Vorschlag an Matthias: karte.abweichung praeziser fassen (''kein Hyperscaler hat Capex aus Nachfragegruenden gekuerzt''), Falsifikat-Wortlaut unveraendert. Zusammen mit der seit 2026-12-12 offenen Schaerfung des dritten Falsifikat-Teils liegen damit ZWEI Wortlaut-Fragen bei ihm. CROWDEDNESS gate_pp +3,47 PP (Zone frisch, n=1, Fenster 2026-11-24 bis 2026-12-24); Vorwoche +3,02 PP; mittelwert_pp +6,66 PP; seit_katalysator ab 2026-12-09 rel_index_pp +1,78 PP bei n=1. Position unveraendert 9 Stueck, 1.394,70 EUR, Risiko rund 275 von 300 EUR.'
+  note: 'THESEN-LAUF 2027-01-02: Falsifikat haelt, Kurs gibt nach. XLK-Schluss 162,99 USD am 2026-12-31 gegen 167,56 am 2026-12-24, also -2,73 % in der Woche; Abstand zum Preis-Falsifikat 131,30 noch +24,14 % (Vorwoche +27,62 %), Abstand zum 52W-Hoch 202,00 jetzt -19,31 % (Vorwoche -17,05 %), Einstiegsmarke 161,60 nur noch 0,86 % entfernt und weiter nie beruehrt (erstmals null). KEIN FALSIFIKAT-EREIGNIS: kein Big-4-Capex-Schnitt seit dem 2026-12-26 (letzte datierte Revision unveraendert MSFT 2026-10-28 auf rund 170 Mrd. USD, amcompute.com Abruf 2027-01-02; naechster planmaessiger Anlass sind die Q4-Berichte ab 2027-01-27), kein Restatement und keine Umsatzkorrektur bei NVDA. Die NVDA-Nachrichten der Woche loesen nach Kartenwortlaut NICHT aus: S&P-Herabstufung auf AA- mit negativem Ausblick am 2026-12-22 (Governance), Reuters-Bericht vom 2026-12-29 ueber vermehrte Bestellstornierungen bei Distributoren bei weiter knapper Ware, Singapur-Anklage gegen Megaspeed ueber 161,8 Mio. USD (Verfahren
+    gegen Megaspeed, nicht gegen NVDA), Lead-Plaintiff-Frist der Sammelklage 2027-01-08 - das sind Medienberichte, eine Rating-Aktion und ein Verfahren Dritter, keine von NVDA bestaetigte Behoerdenermittlung mit bezifferter oder zurueckgestellter Geldfolge (tipranks.com 2026-12-31, globenewswire.com 2026-12-29, Abruf 2027-01-02). CROWDEDNESS gate_pp +0,33 PP (Vorwoche +3,47), Zone frisch, n=1; mittelwert_pp -1,54 PP; seit_katalysator ab 2026-12-09 rel_index_pp +1,22 PP. Position unveraendert 9 Stueck, 1.394,70 EUR, Risiko rund 275 von 300 EUR. Re-Check auf den 2027-01-30 gezogen, damit die Big-4-Q4-Berichte ab 2027-01-27 in die Bewertung eingehen.'
   historie:
   - date: '2026-11-07'
     verdikt: spielen
@@ -781,6 +873,10 @@ thesen:
     verdikt: spielen
     crowdedness_pp: 3.47
     source: chat
+  - date: '2027-01-02'
+    verdikt: spielen
+    crowdedness_pp: 0.33
+    source: thesen-lauf
   spur: thesen
   budget_r: 2
   starter_anteil: 0.5
@@ -816,10 +912,11 @@ thesen:
     - SPDR S&P U.S. Technology Select Sector UCITS ETF (IE00BWBXM948)
     zweite_haelfte: 'Kartenaenderung 2026-11-18 (User): Tranche 2 und 3 zusammen sofort, Einstiegsmarke gilt als erreicht. Vorher: nach NVDA Q3 (2026-11-17) ohne Thesen-Falsifikat, nur wenn der Starter an der Marke (Tranche 2) gefuellt ist, Kurs ueber Preis-Falsifikat'
     ziel: 'Horizont-These: Erholung Richtung 52W-Hoch binnen 6 Monaten; kein festes Kursziel'
-    notiz: 'KARTENAENDERUNG 2026-12-28 (User, Chat nach Morning Check: "Setze das so um wie vorgeschlagen"): Zwei Wortlaut-Fragen erledigt. (1) Thesen-Falsifikat, dritter Teil, nach Vorschlag aus dem Thesen-Lauf 2026-12-12: zusaetzlich loest eine von NVDA bestaetigte Behoerdenermittlung (SEC, DOJ oder andere) zu Umsatz, Kunden oder oeffentlichen Angaben mit bezifferter oder zurueckgestellter Geldfolge aus. Der alte Ausloeser (SEC-Untersuchung mit Bezug auf Umsatzrealisierung bzw. Restatement, Umsatzkorrektur) bleibt daneben stehen, damit die Aenderung nur verschaerft und nichts lockert. Medienberichte und blosse Kontrollmaengel loesen nicht aus. Stand 10-Q 2026-12-09: NICHT ausgeloest - Ermittlung bestaetigt (Megaspeed/Kunden, oeffentliche Angaben), aber Exportstrafen nur ''reasonably possible and could be material'', weder beziffert noch zurueckgestellt. Pruefen beim Re-Check 2027-01-02 und bei jedem NVDA-Filing (8-K, 10-Q, 10-K). (2) karte.abweichung praezisiert auf ''kein Hyperscaler hat Capex aus Nachfragegruenden gekuerzt'' nach Vorschlag aus dem Thesen-Lauf 2026-12-26 (MSFT-Senkung 2026-10-28 wegen Lieferverzug). Preis-Falsifikat 131,30, Einstiegsmarke, Position und Verdikt unveraendert. || KARTENAENDERUNG 2026-11-23 (User, Morning Check, Antwort "Uebernehmen"): Thesen-Falsifikat um einen dritten Teil ergaenzt - NVDA bestaetigt eine SEC-Untersuchung mit Bezug auf Umsatzrealisierung bzw. Restatement oder kuendigt eine Korrektur veroeffentlichter Umsaetze an. Anlass: Reuters 2026-11-20, SEC-Enforcement prueft Bilanzierungsfragen bei Nvidia (WSJ zuerst 2026-11-17), unbestaetigt. Ein Medienbericht allein loest NICHT aus, erst eine Bestaetigung durch NVDA oder SEC. Verschaerfung, keine Lockerung; Preis-Falsifikat 131,30 und Einstiegsmarke unveraendert. || KARTENAENDERUNG 2026-11-18 (User, Chat-Auswahl "Beide Tranchen jetzt"): Einstiegsmarke 161,60 gilt als erreicht, Tranche 2 und 3 werden zusammen sofort gekauft. Begruendung User: NVDA hat geliefert, der Sektor reagiert positiv, die Marke (XLK-Schluss 17.11. 163,26 USD, 1,03 % darueber) wird vermutlich nicht mehr erreicht. Gegenargumente Claude (im Chat genannt): zweite Kartenaenderung binnen einer Woche aus demselben
-      Motiv; die Karte nennt Erholung vor der Marke ausdruecklich ein Ergebnis, keinen Fehler (szenarien.kein_trade); laut Gegenthese erreichte XLK nach einem Erholungstag knapp vor -20 % die Marke in 19 von 25 Faellen doch noch; 1 % Abstand ist weniger als eine Tages-ATR. Fuer den User spricht: -19,2 % und -20 % sind statistisch kaum unterscheidbar (Messung 2026-11-09 bei -15 %: 6M Median +21,1 %). Groesse: Gesamtrisiko bis Preis-Falsifikat bleibt 2 R = 300 EUR; Restrisiko 300 - 106 (Vorab) = 194 EUR; Einsatz hoechstens 194 / ((XLK - 131,30) / XLK), bei XLK 163,26 = 19,58 % Abstand rund 990 EUR, beim geschaetzten ETF-Kurs ~155 EUR 6 Stueck (~930 EUR, ~182 EUR Risiko). Fill in karte.position eintragen. einstieg.level bleibt unveraendert, damit die Abweichung im Audit sichtbar bleibt. || Kartenaenderung 2026-11-11 (User, Option 2 im Chat: XLK erholte sich vor der Marke, "wuerde meine Ungeduld lindern"). Budget unveraendert 2 R = 300 EUR Gesamtrisiko bis Preis-Falsifikat. Drei Tranchen: (1)
-      VORAB 400 EUR SPDR Technology UCITS ETF sofort nach Freigabe (Merge), Risiko bei XLK 168,91 = 400 x 22,3 % = 89 EUR; wird in karte.vorab eingetragen, NICHT in karte.position, damit die Einstiegsmarke scharf bleibt. (2) STARTER bei XLK-Schluss < 161,60 (-20 %, Marke unveraendert): Restrisiko-Haelfte; nach Fill (1) = 476,70 EUR mit ~106 EUR Risiko bleiben 194 EUR, bei 18,75 % Abstand rund 517 EUR. (3) ZWEITE HAELFTE nach NVDA Q3 (2026-11-17) ohne Thesen-Falsifikat und nur, wenn (2) gefuellt ist: rund 518 EUR. Restrisiko fuer (2)+(3) = 300 EUR minus tatsaechliches Risiko von (1) zum Fill-Kurs. Wird die Marke bis zum Horizont nicht erreicht, bleibt es bei (1). Begruendung (1): Messung 2026-11-09, Tech-ETFs bei -15 %: 6M Median +21,1 %, nur 18 % fielen noch 20 % tiefer (n 39). Bewusst nicht Halbleiter (1.400 EUR bereits auf der Langfrist-Ebene). Gegenargumente: nur 6 Episoden im Haupt-Backtest, reine Tech-Korrekturen liefen schlechter als breite, wettet gegen den Kern (Rotation meidet Tech),
-      USD-Risiko. FILL (1) 2026-11-11 (User): 3 x 158,90 EUR = 476,70 EUR, Gebuehr 0,00, Journal #114.'
+    notiz: 'KARTENAENDERUNG 2026-12-28 (User, Chat nach Morning Check: "Setze das so um wie vorgeschlagen"): Zwei Wortlaut-Fragen erledigt. (1) Thesen-Falsifikat, dritter Teil, nach Vorschlag aus dem Thesen-Lauf 2026-12-12: zusaetzlich loest eine von NVDA bestaetigte Behoerdenermittlung (SEC, DOJ oder andere) zu Umsatz, Kunden oder oeffentlichen Angaben mit bezifferter oder zurueckgestellter Geldfolge aus. Der alte Ausloeser (SEC-Untersuchung mit Bezug auf Umsatzrealisierung bzw. Restatement, Umsatzkorrektur) bleibt daneben stehen, damit die Aenderung nur verschaerft und nichts lockert. Medienberichte und blosse Kontrollmaengel loesen nicht aus. Stand 10-Q 2026-12-09: NICHT ausgeloest - Ermittlung bestaetigt (Megaspeed/Kunden, oeffentliche Angaben), aber Exportstrafen nur ''reasonably possible and could be material'', weder beziffert noch zurueckgestellt. Pruefen beim Re-Check 2027-01-02 und bei jedem NVDA-Filing (8-K, 10-Q, 10-K). (2) karte.abweichung praezisiert auf ''kein Hyperscaler
+      hat Capex aus Nachfragegruenden gekuerzt'' nach Vorschlag aus dem Thesen-Lauf 2026-12-26 (MSFT-Senkung 2026-10-28 wegen Lieferverzug). Preis-Falsifikat 131,30, Einstiegsmarke, Position und Verdikt unveraendert. || KARTENAENDERUNG 2026-11-23 (User, Morning Check, Antwort "Uebernehmen"): Thesen-Falsifikat um einen dritten Teil ergaenzt - NVDA bestaetigt eine SEC-Untersuchung mit Bezug auf Umsatzrealisierung bzw. Restatement oder kuendigt eine Korrektur veroeffentlichter Umsaetze an. Anlass: Reuters 2026-11-20, SEC-Enforcement prueft Bilanzierungsfragen bei Nvidia (WSJ zuerst 2026-11-17), unbestaetigt. Ein Medienbericht allein loest NICHT aus, erst eine Bestaetigung durch NVDA oder SEC. Verschaerfung, keine Lockerung; Preis-Falsifikat 131,30 und Einstiegsmarke unveraendert. || KARTENAENDERUNG 2026-11-18 (User, Chat-Auswahl "Beide Tranchen jetzt"): Einstiegsmarke 161,60 gilt als erreicht, Tranche 2 und 3 werden zusammen sofort gekauft. Begruendung User: NVDA hat geliefert, der Sektor reagiert
+      positiv, die Marke (XLK-Schluss 17.11. 163,26 USD, 1,03 % darueber) wird vermutlich nicht mehr erreicht. Gegenargumente Claude (im Chat genannt): zweite Kartenaenderung binnen einer Woche aus demselben Motiv; die Karte nennt Erholung vor der Marke ausdruecklich ein Ergebnis, keinen Fehler (szenarien.kein_trade); laut Gegenthese erreichte XLK nach einem Erholungstag knapp vor -20 % die Marke in 19 von 25 Faellen doch noch; 1 % Abstand ist weniger als eine Tages-ATR. Fuer den User spricht: -19,2 % und -20 % sind statistisch kaum unterscheidbar (Messung 2026-11-09 bei -15 %: 6M Median +21,1 %). Groesse: Gesamtrisiko bis Preis-Falsifikat bleibt 2 R = 300 EUR; Restrisiko 300 - 106 (Vorab) = 194 EUR; Einsatz hoechstens 194 / ((XLK - 131,30) / XLK), bei XLK 163,26 = 19,58 % Abstand rund 990 EUR, beim geschaetzten ETF-Kurs ~155 EUR 6 Stueck (~930 EUR, ~182 EUR Risiko). Fill in karte.position eintragen. einstieg.level bleibt unveraendert, damit die Abweichung im Audit sichtbar bleibt. || Kartenaenderung
+      2026-11-11 (User, Option 2 im Chat: XLK erholte sich vor der Marke, "wuerde meine Ungeduld lindern"). Budget unveraendert 2 R = 300 EUR Gesamtrisiko bis Preis-Falsifikat. Drei Tranchen: (1) VORAB 400 EUR SPDR Technology UCITS ETF sofort nach Freigabe (Merge), Risiko bei XLK 168,91 = 400 x 22,3 % = 89 EUR; wird in karte.vorab eingetragen, NICHT in karte.position, damit die Einstiegsmarke scharf bleibt. (2) STARTER bei XLK-Schluss < 161,60 (-20 %, Marke unveraendert): Restrisiko-Haelfte; nach Fill (1) = 476,70 EUR mit ~106 EUR Risiko bleiben 194 EUR, bei 18,75 % Abstand rund 517 EUR. (3) ZWEITE HAELFTE nach NVDA Q3 (2026-11-17) ohne Thesen-Falsifikat und nur, wenn (2) gefuellt ist: rund 518 EUR. Restrisiko fuer (2)+(3) = 300 EUR minus tatsaechliches Risiko von (1) zum Fill-Kurs. Wird die Marke bis zum Horizont nicht erreicht, bleibt es bei (1). Begruendung (1): Messung 2026-11-09, Tech-ETFs bei -15 %: 6M Median +21,1 %, nur 18 % fielen noch 20 % tiefer (n 39). Bewusst nicht Halbleiter
+      (1.400 EUR bereits auf der Langfrist-Ebene). Gegenargumente: nur 6 Episoden im Haupt-Backtest, reine Tech-Korrekturen liefen schlechter als breite, wettet gegen den Kern (Rotation meidet Tech), USD-Risiko. FILL (1) 2026-11-11 (User): 3 x 158,90 EUR = 476,70 EUR, Gebuehr 0,00, Journal #114.'
     story: 'XLK fiel vom 52W-Hoch 202,00 USD auf 164,74 USD (Schluss 2026-11-06, -18,4 %), davon -4,9 % am 2026-10-30 und -8,0 % am 2026-11-05 (162,38 USD, -19,6 %, 0,78 USD ueber der Marke). Ausloeser laut Reuters/DJ: Midterm-Sieg der Demokraten und Sorge um neue Rechenzentren, schwache Ausblicke von Qualcomm und Arm, Zweifel an der Finanzierung des AI-Capex, zuletzt eine zu 78 % eingepreiste Zinserhoehung im Dezember. Die Gewinne brachen dabei nicht ein: S&P-IT Q3 94 % Beats und +69,2 % Gewinnwachstum, Forward-KGV 17,3 gegen 25-Jahres-Schnitt 20,0 (FactSet 2026-11-06). Es ist eine reine Tech-Korrektur: S&P 500 nur -5,6 % zum Hoch, XLK -12,3 % gegen SPY in 21 Tagen. Quellen: trading/TDIP_Einstieg_Analyse_2026-11-09.md.'
     gegenthese: 'Staerkstes Gegenargument: Billig ist die Bewertung nur, wenn die Gewinnschaetzungen fuer 2027 halten; der Markt zweifelt genau daran (AI-Capex 2027 laut BofA 1,2 Bio. USD bei Free Cashflow -180 Mrd. USD, Rechenzentren-Politik, Zinsen). Historisch liefen reine Tech-Korrekturen klar schlechter als breite: bei -20 % ab 2003 im Mittel +8,7 % gegen +26,1 % nach 6 Monaten. Nach einem Erholungstag knapp vor -20 % kam -20 % in 19 von 25 Faellen doch noch. Teilweise eingepreist durch das tiefe Forward-KGV, aber nicht klar schwaecher als die These.'
     szenarien:
@@ -1087,7 +1184,7 @@ thesen:
   - VWS.CO
   - PRY.MI
   - NEX.PA
-  note: Bewerbungsfenster IJmuiden Ver Gamma-A/B lief wie geplant bis 2026-12-10, Zuschlagsbekanntgabe im Februar 2027 (Z147, nur Monat belegt); Falsifikat nicht eingetreten. Crowdedness gate_pp -10,56 PP (Vorwoche -10,10); Punkt 1 faellt weiter, weil 2 GW gegen den Auftragsbestand der Ausdruecke nicht gerechnet ist.
+  note: Zuschlagsbekanntgabe IJmuiden Ver Gamma-A/B weiter fuer Februar 2027 erwartet, nur der Monat ist belegt; Falsifikat nicht eingetreten. Crowdedness gate_pp -5,89 PP (Vorwoche -10,56); Punkt 1 faellt unveraendert, weil 2 GW gegen den Auftragsbestand der Ausdruecke nicht gerechnet sind.
   historie:
   - date: '2026-11-21'
     verdikt: beobachten
@@ -1113,7 +1210,11 @@ thesen:
     verdikt: beobachten
     crowdedness_pp: -10.56
     source: thesen-lauf
-  crowdedness_pp: -10.56
+  - date: '2027-01-02'
+    verdikt: beobachten
+    crowdedness_pp: -5.89
+    source: thesen-lauf
+  crowdedness_pp: -5.89
 - id: LUABS
   titel: Lockup-Absorption - Kauf nach dem Ablauftag statt Short auf das Datum
   verdikt: beobachten
@@ -1122,7 +1223,7 @@ thesen:
   ausdruecke:
   - QNT
   - INIO
-  note: Crowdedness gate_pp +68,89 PP (Vorwoche +64,95), getrieben von QNT +111,08 % im 30-Tage-Fenster; Punkt 4 faellt weiter deutlich, Punkt 3 mangels erreichbarem Backtest ebenfalls. Erste datierte Stichproben fuer den fehlenden Backtest liefern ANTLU (Tranche 2027-01-05) und NDXDL (Messfenster bis rund 2027-01-20).
+  note: 'Crowdedness gate_pp +23,79 PP (Vorwoche +68,89), der Einbruch kommt allein aus dem gewanderten Fenster bei QNT, Punkt 4 faellt weiter. Punkt 3 bleibt offen und der Grund ist jetzt benannt: die frei zugaenglichen Lockup-Kalender (tickerlaunch.com, stockanalysis.com, Abruf 2027-01-02) geben nur einzelne Termine ohne Datumsreihe heraus, der Rest liegt hinter einer Bezahlschranke - ein Backtest ueber mindestens 15 Ablaeufe ist aus erreichbaren Quellen derzeit nicht baubar.'
   historie:
   - date: '2026-11-21'
     verdikt: beobachten
@@ -1148,7 +1249,11 @@ thesen:
     verdikt: beobachten
     crowdedness_pp: 68.89
     source: thesen-lauf
-  crowdedness_pp: 68.89
+  - date: '2027-01-02'
+    verdikt: beobachten
+    crowdedness_pp: 23.79
+    source: thesen-lauf
+  crowdedness_pp: 23.79
 - id: DESOL
   titel: BNetzA Solar erstes Segment (Freiflaeche) - Gebotstermin 2026-12-01
   verdikt: beobachten
@@ -1156,7 +1261,7 @@ thesen:
   falsifikat: Die BNetzA senkt das Ausschreibungsvolumen des Gebotstermins 2026-12-01 erneut deutlich unter die Basis von 3.300 MW (die Maerz-Runde wurde auf rund 2.300 MW gesenkt), ODER der Termin wird verschoben, ODER die Runde ist wie zuletzt ueberzeichnet bei fallenden Zuschlagswerten, sodass die Projektierermarge sinkt statt der Menge zu folgen -> verworfen.
   ausdruecke:
   - S92.DE
-  note: Crowdedness gate_pp +20,05 PP bei n=1 (Vorwoche +22,53) und damit weiter ueber der Schwelle 20 - Punkt 4 faellt knapp, zusaetzlich faellt Punkt 6 (S92.DE im Sektor von TDIP). Zuschlagsbekanntgabe zum Gebotstermin 2026-12-01 wird fuer rund 2027-02-15 erwartet (Z148, eigene Herleitung, kein belegter Termin).
+  note: Crowdedness gate_pp +6,56 PP (Vorwoche +20,05) - Punkt 4 haelt damit erstmals seit Wochen wieder, Punkt 6 faellt aber unveraendert (S92.DE im Sektor von TDIP). Zuschlagsbekanntgabe zum Gebotstermin 2026-12-01 weiter fuer rund 2027-02-15 erwartet (eigene Herleitung, kein belegter Termin).
   historie:
   - date: '2026-11-21'
     verdikt: beobachten
@@ -1182,7 +1287,11 @@ thesen:
     verdikt: beobachten
     crowdedness_pp: 20.05
     source: thesen-lauf
-  crowdedness_pp: 20.05
+  - date: '2027-01-02'
+    verdikt: beobachten
+    crowdedness_pp: 6.56
+    source: thesen-lauf
+  crowdedness_pp: 6.56
 - id: FRTB
   titel: 'FRTB-Stichtag 2027-01-01: Marktrisiko-Eigenmittel mit befristetem Daempfer'
   verdikt: verworfen
@@ -1220,7 +1329,7 @@ thesen:
   ausdruecke:
   - ITRK.L
   - SGSN.SW
-  note: 'Stichtag EU-Maschinenverordnung 2027-01-20 unveraendert, kein Falsifikat-Teil eingetreten; Crowdedness gate_pp -2,07 PP (Vorwoche +0,80). Punkt 1 bleibt die Bremse: der Anteil der Maschinenzertifizierung am Umsatz von ITRK.L und SGSN.SW ist aus den Segmentberichten vermutlich nicht herleitbar.'
+  note: 'Stichtag EU-Maschinenverordnung 2027-01-20 unveraendert, kein Falsifikat-Teil eingetreten; Crowdedness gate_pp -0,28 PP (Vorwoche -2,07). Punkt 1 bleibt die Bremse: der Anteil der Maschinenzertifizierung am Umsatz von ITRK.L und SGSN.SW ist aus den Segmentberichten vermutlich nicht herleitbar.'
   historie:
   - date: '2026-11-28'
     verdikt: beobachten
@@ -1242,7 +1351,11 @@ thesen:
     verdikt: beobachten
     crowdedness_pp: -2.07
     source: thesen-lauf
-  crowdedness_pp: -2.07
+  - date: '2027-01-02'
+    verdikt: beobachten
+    crowdedness_pp: -0.28
+    source: thesen-lauf
+  crowdedness_pp: -0.28
 - id: BATPA
   titel: Digitaler Batteriepass ab 2027-02-18 (Art. 77 VO (EU) 2023/1542)
   verdikt: beobachten
@@ -1251,7 +1364,7 @@ thesen:
   ausdruecke:
   - 373220.KS
   - SAP.DE
-  note: Stichtag Batteriepass 2027-02-18 unveraendert, kein Omnibus-Aufschub bekannt; Crowdedness gate_pp +1,22 PP (Vorwoche +6,72). Punkt 6 faellt an SAP.DE im Sektor von TDIP, der Ausdruck bleibt schwach.
+  note: Stichtag Batteriepass 2027-02-18 unveraendert, kein Omnibus-Aufschub bekannt; Crowdedness gate_pp +6,53 PP (Vorwoche +1,22). Punkt 6 faellt an SAP.DE im Sektor von TDIP, der Ausdruck bleibt schwach.
   historie:
   - date: '2026-11-28'
     verdikt: beobachten
@@ -1273,7 +1386,11 @@ thesen:
     verdikt: beobachten
     crowdedness_pp: 1.22
     source: thesen-lauf
-  crowdedness_pp: 1.22
+  - date: '2027-01-02'
+    verdikt: beobachten
+    crowdedness_pp: 6.53
+    source: thesen-lauf
+  crowdedness_pp: 6.53
 - id: EUDR
   titel: EU-Entwaldungsverordnung ab 2026-12-30 fuer grosse und mittlere Unternehmen
   verdikt: beobachten
@@ -1282,7 +1399,7 @@ thesen:
   ausdruecke:
   - NESN.SW
   - UPM.HE
-  note: EUDR-Anwendung fuer grosse und mittlere Unternehmen ab 2026-12-30 steht unveraendert (Z28), keine erneute Verschiebung bekannt; Crowdedness gate_pp -3,18 PP (Vorwoche -3,54). Punkt 6 faellt doppelt (XLP und XLB im Kern).
+  note: Die EUDR gilt seit dem 2026-12-30 fuer grosse und mittlere Unternehmen, eine dritte Verschiebung ist nicht erfolgt und das Vereinfachungspaket hat die Sorgfaltserklaerung nur verschlankt, nicht ausgesetzt (Kleinstunternehmen erst ab 2027-06-30); Falsifikat damit nicht eingetreten, offen bleibt allein die Laenderrisiko-Einstufung. Crowdedness gate_pp -2,93 PP (Vorwoche -3,18); Punkt 6 faellt doppelt (XLP und XLB im Kern).
   historie:
   - date: '2026-11-28'
     verdikt: beobachten
@@ -1304,7 +1421,11 @@ thesen:
     verdikt: beobachten
     crowdedness_pp: -3.18
     source: thesen-lauf
-  crowdedness_pp: -3.18
+  - date: '2027-01-02'
+    verdikt: beobachten
+    crowdedness_pp: -2.93
+    source: thesen-lauf
+  crowdedness_pp: -2.93
 - id: HFKW
   titel: EU-HFKW-Quote halbiert sich zum 2027-01-01, Anhang-IV-Verbot bis 12 kW
   verdikt: beobachten
@@ -1313,7 +1434,7 @@ thesen:
   ausdruecke:
   - NIBE-B.ST
   - ARIS.MI
-  note: 'Mengenstufe nach Anhang VII zum 2027-01-01 unveraendert (Z55), keine Aussetzung bekannt; Crowdedness gate_pp -5,72 PP (Vorwoche -6,10). Der Befund vom 2026-12-19 steht: das tragende Verbot bis 12 kW liegt 2029, Punkt 2 traegt nur noch ueber die Mengenhalbierung, Punkt 1 braucht die R-290-Anteile aus den Berichten 2026 (Februar).'
+  note: 'Die Mengenstufe nach Anhang VII ist zum 2027-01-01 in Kraft getreten, keine Aussetzung bekannt; Crowdedness gate_pp -2,99 PP (Vorwoche -5,72). Der Befund vom 2026-12-19 steht: das tragende Verbot bis 12 kW liegt 2029, Punkt 2 traegt nur noch ueber die Mengenhalbierung, Punkt 1 braucht die R-290-Anteile aus den Berichten 2026.'
   historie:
   - date: '2026-12-05'
     verdikt: beobachten
@@ -1331,7 +1452,11 @@ thesen:
     verdikt: beobachten
     crowdedness_pp: -5.72
     source: thesen-lauf
-  crowdedness_pp: -5.72
+  - date: '2027-01-02'
+    verdikt: beobachten
+    crowdedness_pp: -2.99
+    source: thesen-lauf
+  crowdedness_pp: -2.99
 - id: UKCBM
   titel: UK CBAM startet 2027-01-01 - Importkosten-Nachteil der UK-Inlandsproduktion faellt
   verdikt: beobachten
@@ -1341,7 +1466,7 @@ thesen:
   - CRH
   - HEI.DE
   - NHY.OL
-  note: UK-CBAM-Start zum 2027-01-01 unveraendert (Z69), keine Verschiebung und keine Sektorausnahme bekannt; Crowdedness gate_pp -5,55 PP (Vorwoche -4,42). Punkt 6 faellt an XLB im Kern.
+  note: 'UK CBAM ist zum 2027-01-01 gestartet, keine Verschiebung und keine Sektorausnahme (thebrief.news, Abruf 2027-01-02); wichtige Einschraenkung derselben Quelle: Zahlungen werden erst ab 2028 faellig, die Kostendifferenz entsteht 2027 also buchhalterisch und nicht im Zahlungsstrom. Crowdedness gate_pp -6,74 PP (Vorwoche -5,55); Punkt 6 faellt an XLB im Kern.'
   historie:
   - date: '2026-12-05'
     verdikt: beobachten
@@ -1359,7 +1484,11 @@ thesen:
     verdikt: beobachten
     crowdedness_pp: -5.55
     source: thesen-lauf
-  crowdedness_pp: -5.55
+  - date: '2027-01-02'
+    verdikt: beobachten
+    crowdedness_pp: -6.74
+    source: thesen-lauf
+  crowdedness_pp: -6.74
 - id: LNGEU
   titel: EU-Importverbot fuer russisches LNG unter Langfristvertraegen ab 2027-01-01
   verdikt: beobachten
@@ -1368,7 +1497,7 @@ thesen:
   ausdruecke:
   - LNG
   - VG
-  note: EU-Importverbot fuer russisches LNG unter Langfristvertraegen zum 2027-01-01 unveraendert (Z29); Crowdedness gate_pp -1,35 PP (Vorwoche -1,39). Punkt 6 faellt an XLE im Kern, Punkt 1 wartet auf die Q4-2026-Berichte von LNG und VG.
+  note: EU-Importverbot fuer russisches LNG unter Langfristvertraegen ist zum 2027-01-01 wirksam geworden, kein Aufschub bekannt; Crowdedness gate_pp -4,47 PP (Vorwoche -1,35). Punkt 6 faellt an XLE im Kern, Punkt 1 wartet auf die Q4-2026-Berichte von LNG und VG.
   historie:
   - date: '2026-12-05'
     verdikt: beobachten
@@ -1386,16 +1515,20 @@ thesen:
     verdikt: beobachten
     crowdedness_pp: -1.35
     source: thesen-lauf
-  crowdedness_pp: -1.35
+  - date: '2027-01-02'
+    verdikt: beobachten
+    crowdedness_pp: -4.47
+    source: thesen-lauf
+  crowdedness_pp: -4.47
 - id: METH
   titel: 'EU-Methanverordnung: Aequivalenznachweis ab 2027-01-01, nur Sanktionen ausgesetzt'
-  verdikt: beobachten
+  verdikt: verworfen
   re_check: '2027-02-13'
   falsifikat: Die Kommission oder der Gesetzgeber verschiebt die Pflicht aus Art. 27/28 VO (EU) 2024/1787 selbst ueber den 2027-01-01 hinaus (nicht nur die Sanktionen), ODER der Aequivalenznachweis wird so gefasst, dass eine Selbstauskunft des Lieferanten genuegt und kein messbarer Unterschied zwischen nachweisfaehigen und nicht nachweisfaehigen Lieferanten entsteht, ODER TTE.PA und SHEL.L nennen in den Q4-2026-Berichten keinen Vorteil aus zertifizierten Methanwerten -> verworfen. Feststellbar aus EUR-Lex und dem Register der Durchfuehrungsrechtsakte.
   ausdruecke:
   - TTE.PA
   - SHEL.L
-  note: Aequivalenznachweis nach Art. 27/28 VO (EU) 2024/1787 zum 2027-01-01 unveraendert, Sanktionsverzicht bis 2029 betrifft nur die Sanktionen (Z40); Crowdedness gate_pp +0,42 PP (Vorwoche -1,42). Punkt 6 faellt an XLE im Kern.
+  note: FALSIFIKAT EINGETRETEN, und es ist zwei Laeufe lang uebersehen worden. Der Rat hat am 2026-12-10 die Aenderung der Methanverordnung endgueltig angenommen; das Europaeische Parlament hatte sie am 2026-11-26 beschlossen. Der Aequivalenznachweis nach Art. 28 Abs. 1 VO (EU) 2024/1787 gilt damit erst ab 2029-01-01 statt ab 2027-01-01, der erste Bericht ist zum 2030-05-31 faellig, Art. 29 Abs. 1 rutscht auf 2030-08-05 (consilium.europa.eu 2026-12-10 und hsfkramer.com 2026-12-07, Abruf 2027-01-02; Fundstelle der Aenderungs-verordnung nach Trefferlage VO (EU) 2026/2825, Veroeffentlichung im Amtsblatt zwischen 2026-12-23 und 2026-12-27, nicht am Volltext geprueft). Das ist ausdruecklich die Verschiebung der PFLICHT und nicht nur der Sanktionen, also genau Falsifikat-Teil 1. Die Laeufe 2026-12-12 und 2026-12-26 trugen 'unveraendert zum 2027-01-01' ein - falsch, die Annahme stand ab dem 2026-12-10 fest. Crowdedness gate_pp +0,34 PP.
   historie:
   - date: '2026-12-05'
     verdikt: beobachten
@@ -1413,7 +1546,11 @@ thesen:
     verdikt: beobachten
     crowdedness_pp: 0.42
     source: thesen-lauf
-  crowdedness_pp: 0.42
+  - date: '2027-01-02'
+    verdikt: verworfen
+    crowdedness_pp: 0.34
+    source: thesen-lauf
+  crowdedness_pp: 0.34
 - id: ANTLU
   titel: Anthropic-Lockup-Treppe trifft Nasdaq-100-Fast-Entry
   verdikt: beobachten
@@ -1421,7 +1558,7 @@ thesen:
   falsifikat: Die Nasdaq-100-Aufnahme von ANT zum 2026-12-21 wird vor dem Wirksamwerden zurueckgenommen oder verschoben, ODER ANT schliesst in den zehn Handelstagen nach dem 2026-12-21 tiefer als am Schluss des 2026-12-14 (dann hat die passive Nachfrage die Lockup-Menge nicht aufgefangen), ODER eine Tranche der Lockup-Treppe (303 Mio Stueck am 2026-12-15, 303 Mio am 2027-01-05, 353 Mio am 2027-01-19, 353 Mio am 2027-02-26) wird per Waiver vorgezogen oder verlaengert, sodass die Treppe als datierter Mechanismus entfaellt -> verworfen. Feststellbar aus der Nasdaq-Index-Mitteilung, den SEC-Einreichungen von ANT und Tagesschlusskursen.
   ausdruecke:
   - ANT
-  note: 'ERSTE MESSUNG LIEGT VOR und sie ist eindeutig: Crowdedness gate_pp +88,54 PP bei n=1 (ANT +91,73 % im Fenster 2026-11-24 bis 2026-12-24), vorige Woche noch ''nicht messbar'' mangels Kurshistorie. Punkt 4 faellt damit klar. Falsifikat-Teil 2 (ANT schliesst in den zehn Handelstagen nach dem 2026-12-21 tiefer als am Schluss des 2026-12-14) ist bisher nicht eingetreten - ANT legte am 2026-12-24 rund 11 % zu (techflowpost.com 2026-12-24, Abruf 2026-12-26); das Messfenster laeuft noch. Naechster Messpunkt Lockup-Tranche 2 am 2027-01-05 (Z146). Interessenkonflikt unveraendert in der Akte: ANT ist Anthropic, der Hersteller des Modells, das diesen Lauf schreibt.'
+  note: 'Crowdedness gate_pp +32,51 PP (Vorwoche +88,54), Punkt 4 faellt weiterhin klar. Lockup-Tranche 2 mit 303 Mio Stueck am 2027-01-05 steht unmittelbar bevor und ist der naechste Messpunkt; Falsifikat-Teil 2 (Zehn-Tage-Fenster nach dem 2026-12-21) ist noch nicht entschieden. Interessenkonflikt unveraendert in der Akte: ANT ist Anthropic, der Hersteller des Modells, das diesen Lauf schreibt.'
   historie:
   - date: '2026-12-12'
     verdikt: beobachten
@@ -1435,7 +1572,11 @@ thesen:
     verdikt: beobachten
     crowdedness_pp: 88.54
     source: thesen-lauf
-  crowdedness_pp: 88.54
+  - date: '2027-01-02'
+    verdikt: beobachten
+    crowdedness_pp: 32.51
+    source: thesen-lauf
+  crowdedness_pp: 32.51
 - id: IPAY
   titel: 'Instant Payments Regulation 2027-01-09: Empfangspflicht und Gebuehrenparitaet in Nicht-Euro-Mitgliedstaaten'
   verdikt: beobachten
@@ -1445,7 +1586,7 @@ thesen:
   - SWED-A.ST
   - DNB.OL
   - PKO.WA
-  note: 'Frist 2027-01-09 unveraendert (Z85), kein Aufschub bekannt; Crowdedness gate_pp -7,59 PP (Vorwoche -6,53). Punkt 1 faellt nach dem Befund vom 2026-12-19 an der Groesse: der Euro-Zahlungsverkehr ist bei SWED-A, DNB und PKO Randgeschaeft.'
+  note: 'Frist 2027-01-09 unveraendert, kein Aufschub bekannt; Crowdedness gate_pp -0,18 PP (Vorwoche -7,59). Punkt 1 faellt nach dem Befund vom 2026-12-19 an der Groesse: der Euro-Zahlungsverkehr ist bei SWED-A, DNB und PKO Randgeschaeft.'
   historie:
   - date: '2026-12-12'
     verdikt: beobachten
@@ -1459,7 +1600,11 @@ thesen:
     verdikt: beobachten
     crowdedness_pp: -7.59
     source: thesen-lauf
-  crowdedness_pp: -7.59
+  - date: '2027-01-02'
+    verdikt: beobachten
+    crowdedness_pp: -0.18
+    source: thesen-lauf
+  crowdedness_pp: -0.18
 - id: PORT3
   titel: 'Section-301-Hafengebuehren auf China-Tonnage: Ablauf der Aussetzung 2027-01-09'
   verdikt: beobachten
@@ -1468,7 +1613,7 @@ thesen:
   ausdruecke:
   - SBLK
   - MAERSK-B.CO
-  note: 'FAST TOT, ABER NOCH NICHT FORMAL: Bessent und Greer haben am 2026-12-24 eine Verlaengerung der US-China-Waffenruhe um sechs Monate bis zum 2027-07-10 angekuendigt, Chinas Handelsministerium hat das Datum bestaetigt (techtimes.com 2026-12-25, Abruf 2026-12-26). Welche Einzelmassnahmen mitwandern, hat keine der beiden Seiten gesagt, und zum Stand des Berichts ist KEINE Federal-Register-Bekanntmachung erschienen; die Hafengebuehren-Aussetzung traegt formal weiter den 2027-01-09 (als-int.com 2026-12-22, Stand 2026-12-19, Abruf 2026-12-26). Das Falsifikat verlangt ausdruecklich die USTR-Bekanntmachung im Federal Register, deshalb bleibt das Verdikt bis dahin beobachten - erscheint die Bekanntmachung vor dem 2027-01-09, ist die These verworfen und die Basisrate fuer den planmaessigen Ablauf steht bei 0 von 3. Crowdedness gate_pp +3,52 PP (Vorwoche +5,25).'
+  note: 'Stand unveraendert und jetzt auf die letzte Woche vor dem Stichtag zugespitzt: die juengste Bekanntmachung im Federal Register ist weiter die vom 2026-11-10, die die Aussetzung bis 2027-01-09 23:59 ET traegt; eine Verlaengerungs-Bekanntmachung ist bis zum 2027-01-02 nicht erschienen, obwohl Bessent und Greer am 2026-12-23 eine Waffenruhe-Verlaengerung bis 2027-07-10 angekuendigt haben (federalregister.gov Dokument 2026-22867 und xindemarinenews.com, Abruf 2027-01-02). Crowdedness gate_pp +9,27 PP (Vorwoche +3,52). Das Falsifikat verlangt die Bekanntmachung, deshalb bleibt es bis zum 2027-01-09 bei beobachten.'
   historie:
   - date: '2026-12-12'
     verdikt: beobachten
@@ -1482,7 +1627,11 @@ thesen:
     verdikt: beobachten
     crowdedness_pp: 3.52
     source: thesen-lauf
-  crowdedness_pp: 3.52
+  - date: '2027-01-02'
+    verdikt: beobachten
+    crowdedness_pp: 9.27
+    source: thesen-lauf
+  crowdedness_pp: 9.27
 - id: ETSOF
   titel: EU-ETS fuer Offshore-Schiffe ab 5.000 BRZ zum 2027-01-01
   verdikt: beobachten
@@ -1492,7 +1641,7 @@ thesen:
   - SUBC.OL
   - DOF.OL
   - TDW
-  note: EU-ETS-Stufe fuer Offshore-Schiffe ab 5.000 BRZ zum 2027-01-01 unveraendert (Z70); Crowdedness gate_pp +7,57 PP (Vorwoche +12,43), weiterhin mit grosser Spreizung (SUBC.OL +19,64 gegen TDW -4,51) und DOF.OL ohne Kurse - bei n=2 kein belastbares Mass. Punkt 6 faellt an XLE im Kern.
+  note: Die EU-ETS-Stufe fuer Offshore-Schiffe ab 5.000 BRZ ist zum 2027-01-01 wirksam geworden, keine Ausnahme bekannt; Crowdedness gate_pp +3,82 PP (Vorwoche +7,57), weiter mit grosser Spreizung (SUBC.OL +18,38 gegen TDW -10,74) und DOF.OL ohne Kurse, bei n=2 also kein belastbares Mass. Punkt 6 faellt an XLE im Kern.
   historie:
   - date: '2026-12-12'
     verdikt: beobachten
@@ -1506,7 +1655,11 @@ thesen:
     verdikt: beobachten
     crowdedness_pp: 7.57
     source: thesen-lauf
-  crowdedness_pp: 7.57
+  - date: '2027-01-02'
+    verdikt: beobachten
+    crowdedness_pp: 3.82
+    source: thesen-lauf
+  crowdedness_pp: 3.82
 - id: NDXDL
   titel: 'Nasdaq-100-Streichungen zum 2026-12-21: Absorption nach dem Zwangsverkauf'
   verdikt: beobachten
@@ -1518,7 +1671,7 @@ thesen:
   - DXCM
   - MCHP
   - ODFL
-  note: 'Messfenster laeuft: der Korb der fuenf Streichungen liegt im 30-Tage-Fenster klar vorn (CRWV +30,71, MCHP +16,22 relativ), Falsifikat-Teil 2 misst aber erst die zwanzig Handelstage ab dem 2026-12-21 und ist noch nicht entschieden. Crowdedness gate_pp +7,97 PP (Vorwoche +6,69). Punkt 6 faellt mehrfach (XLV im Kern, IT bei TDIP).'
+  note: 'Messfenster laeuft weiter: Falsifikat-Teil 2 misst die zwanzig Handelstage ab dem 2026-12-21 und ist damit erst um den 2027-01-20 entschieden. Crowdedness gate_pp +0,75 PP (Vorwoche +7,97). Punkt 6 faellt mehrfach (XLV im Kern, IT bei TDIP).'
   historie:
   - date: '2026-12-12'
     verdikt: beobachten
@@ -1532,7 +1685,11 @@ thesen:
     verdikt: beobachten
     crowdedness_pp: 7.97
     source: thesen-lauf
-  crowdedness_pp: 7.97
+  - date: '2027-01-02'
+    verdikt: beobachten
+    crowdedness_pp: 0.75
+    source: thesen-lauf
+  crowdedness_pp: 0.75
 - id: SOLV
   titel: 'Solvency-II-Review: RL (EU) 2025/2 ab 2027-01-30 anzuwenden, Risikomarge und Aktien-Untermodul sinken'
   verdikt: verworfen
@@ -1563,7 +1720,7 @@ thesen:
   - MT.AS
   - HEI.DE
   - YAR.OL
-  note: Erste Preisfeststellung weiter zum 2027-01-04 terminiert (Z149), Verkaufsstart 2027-02-01 (Z150/Z31), kein Aufschub bekannt; Crowdedness gate_pp +2,33 PP, Zone frisch, erste Messung. Punkt 6 faellt unveraendert an XLB im Kern - die Rotations-Vorschau vom 2026-12-24 (XLE, SKYY, XLV, XLP) wuerde XLB ersetzen, umgesetzt ist sie nicht. Re-Check auf den 2027-01-09 gezogen, damit der erste bezifferte Zertifikatspreis in die Bewertung eingeht.
+  note: Erste CBAM-Preisfeststellung weiter zum 2027-01-04 terminiert, Verkaufsstart 2027-02-01, kein Aufschub bekannt; Crowdedness gate_pp -1,26 PP (Vorwoche +2,33), Zone frisch. Punkt 6 faellt unveraendert an XLB im Kern; der Re-Check am 2027-01-09 faellt bewusst hinter die erste Preiszahl.
   historie:
   - date: '2026-12-19'
     verdikt: beobachten
@@ -1573,7 +1730,11 @@ thesen:
     verdikt: beobachten
     crowdedness_pp: 2.33
     source: thesen-lauf
-  crowdedness_pp: 2.33
+  - date: '2027-01-02'
+    verdikt: beobachten
+    crowdedness_pp: -1.26
+    source: thesen-lauf
+  crowdedness_pp: -1.26
 - id: DACT
   titel: 'EU Data Act Art. 29 ab 2027-01-12: Wechselentgelte fuer Datenverarbeitungsdienste fallen auf null'
   verdikt: beobachten
@@ -1582,7 +1743,7 @@ thesen:
   ausdruecke:
   - OVH.PA
   - IOS.DE
-  note: Art. 29 Data Act greift unveraendert zum 2027-01-12 (Z53); Crowdedness gate_pp +17,87 PP, erste Messung, Zone halb gelaufen (OVH.PA +25,66 relativ) - Punkt 4 haelt noch, aber knapp. Punkt 6 faellt weiter an TDIP (beide Ausdruecke im Sektor Information Technology).
+  note: 'Art. 29 Data Act greift unveraendert zum 2027-01-12; Crowdedness gate_pp +13,76 PP (Vorwoche +17,87), Zone halb gelaufen, Punkt 4 haelt. Punkt 6 faellt jetzt doppelt: beide Ausdruecke liegen im Sektor von TDIP, und mit SKYY steht seit dem Rotationssignal 2026-12-31 auch im Kern ein Cloud-ETF.'
   historie:
   - date: '2026-12-19'
     verdikt: beobachten
@@ -1592,7 +1753,11 @@ thesen:
     verdikt: beobachten
     crowdedness_pp: 17.87
     source: thesen-lauf
-  crowdedness_pp: 17.87
+  - date: '2027-01-02'
+    verdikt: beobachten
+    crowdedness_pp: 13.76
+    source: thesen-lauf
+  crowdedness_pp: 13.76
 - id: SDLUK
   titel: 'Ofcom-Auktion oberes 1,4-GHz-Band (SDL): Bewerbungsfenster oeffnet 2027-01-14'
   verdikt: beobachten
@@ -1601,7 +1766,7 @@ thesen:
   ausdruecke:
   - VOD.L
   - BT-A.L
-  note: 'Bewerbungsfenster Ofcom oberes 1,4-GHz-Band oeffnet unveraendert am 2027-01-14 (Z152); Crowdedness gate_pp +11,11 PP, erste Messung, Zone halb gelaufen (VOD.L +18,97 relativ). Punkt 1 bleibt schwach und das steht so in der Akte: die Long-Lesart ist eine Erwartung an den Zuschlagspreis, keine mechanische Kette.'
+  note: 'Bewerbungsfenster Ofcom oberes 1,4-GHz-Band oeffnet unveraendert am 2027-01-14; Crowdedness gate_pp +11,81 PP (Vorwoche +11,11), Zone halb gelaufen. Punkt 1 bleibt schwach und das steht so in der Akte: die Long-Lesart ist eine Erwartung an den Zuschlagspreis, keine mechanische Kette.'
   historie:
   - date: '2026-12-19'
     verdikt: beobachten
@@ -1611,7 +1776,11 @@ thesen:
     verdikt: beobachten
     crowdedness_pp: 11.11
     source: thesen-lauf
-  crowdedness_pp: 11.11
+  - date: '2027-01-02'
+    verdikt: beobachten
+    crowdedness_pp: 11.81
+    source: thesen-lauf
+  crowdedness_pp: 11.81
 - id: CBAND
   titel: 'FCC Auction 115 oberes C-Band: Raeumungspraemien 5,6 Mrd USD fuer SES, Gebotsstart 2027-04-27'
   verdikt: beobachten
@@ -1620,13 +1789,17 @@ thesen:
   ausdruecke:
   - SESG.PA
   - ETL.PA
-  note: 'User-Idee NEIN, Kandidat aus Abschnitt C des Thesen-Laufs 2026-12-26. Quellengruppe: Auktions- und Vergabekalender, also Nicht-Kursdaten. MECHANIK: Die FCC hat am 2026-07-27 die Anreizzahlungen fuer die Raeumung des oberen C-Bands festgelegt - 5,6 Mrd USD an SES und 504 Mio USD an Eutelsat (satellitetoday.com und advanced-television.com, beide 2026-07-27, Abruf 2026-12-26). Die Auktion selbst ist jetzt datiert: Bewerbungsfenster 2027-01-06 bis 2027-01-20, Vorauszahlungen 2027-03-18, Probeauktion 2027-04-21, Gebotsstart 2027-04-27, gesetzliche Frist fuer den Abschluss 2027-07-04; versteigert werden 160 MHz zwischen 3,98 und 4,14 GHz in acht 20-MHz-Bloecken, Lizenzen 15 Jahre (lightreading.com 2026-11-13 und Federal Register Bd. 91 Nr. 226 vom 2026-11-25, Dok. 2026-24013, Abruf 2026-12-26). ABWEICHUNG VOM KONSENS, UND SIE IST EINE ZAHL STATT EINER LESART: die Marktkapitalisierung von SES lag am 2026-12-24 bei rund 1,74 Mrd (Waehrungsangabe der Quelle uneindeutig GBP/EUR, Kurs 5,03
-    EUR; stockanalysis.com, Abruf 2026-12-26), also bei grob einem Drittel bis der Haelfte der zugesagten 5,6 Mrd USD. Entweder der Markt unterschaetzt die Zahlung, oder es gibt einen Grund, warum er sie abzinst - Bedingungen, Zeitachse, Raeumungs-Capex, Steuer, Schuldenlast. Genau diese Frage ist die Arbeit vor einer Karte, und sie ist an Primaerquellen (FCC-Order, SES-Berichte) entscheidbar. HAKEN, offen hingeschrieben: die Zahlen stehen seit dem 2026-07-27 oeffentlich, die Zuteilung ist also kein Informationsvorsprung - der moegliche Vorsprung liegt allein in der Bewertungsluecke. Sektor Communication Services, kein Klumpen mit dem Kern (XLE/XLV/XLP/XLB) und keiner mit TDIP (IT). Ticker-Schreibweise SESG.PA und ETL.PA ist eine Annahme aus der Euronext-Notierung; misst der Abendjob nichts, steht der Grund in fehler[].'
+  note: 'Erste Crowdedness-Messung liegt vor: gate_pp +6,86 PP, Zone frisch, n=2, getragen von SESG.PA +12,17 relativ. Bewerbungsfenster FCC Auktion 115 laeuft vom 2027-01-06 bis 2027-01-20, erster Messpunkt ist danach die Liste der qualifizierten Bieter. Punkt 5 bleibt die Bremse: der Starlink-Druck auf SES ist der dominante Treiber und nicht schwaecher als eine einmalige Raeumungspraemie.'
   historie:
   - date: '2026-12-26'
     verdikt: beobachten
     crowdedness_pp: null
     source: thesen-lauf
+  - date: '2027-01-02'
+    verdikt: beobachten
+    crowdedness_pp: 6.86
+    source: thesen-lauf
+  crowdedness_pp: 6.86
 - id: VDMAP
   titel: 'Deutscher Maschinenbau: Auftragseingang plus 5 % gegen vierten Produktionsrueckgang in Folge, VDMA-Prognose plus 3 % fuer 2027'
   verdikt: beobachten
@@ -1636,13 +1809,17 @@ thesen:
   - KRN.DE
   - DUE.DE
   - G1A.DE
-  note: 'User-Idee NEIN, Kandidat aus Abschnitt C des Thesen-Laufs 2026-12-26. Quellengruppe: Branchenverbandsdaten, also Nicht-Kursdaten. MECHANIK: Der reale Auftragseingang des deutschen Maschinenbaus lag in den ersten zehn Monaten 2026 rund 5 % ueber dem Vorjahr, waehrend die Produktion 2026 das vierte Jahr in Folge faellt; der VDMA erwartet fuer 2027 ein Produktionsplus von 3 % (zerspanung-maschinenmarkt.de 2026-12-03, Abruf 2026-12-26). Auftragseingang laeuft der Produktion im Maschinenbau um zwei bis drei Quartale voraus, die Luecke zwischen beiden ist also kein Widerspruch, sondern ein Bestandsaufbau, der sich 2027 in Umsatz uebersetzen muss. ABWEICHUNG VOM KONSENS: der Markt liest den Maschinenbau ueber die Produktionszahl, die seit vier Jahren faellt, und ueber die schwache Inlandsnachfrage - der Auftragsbestand ist die fuehrende Groesse. HAKEN, offen hingeschrieben und er ist erheblich: der Oktober lag bei -1 % real (Inland -2 %, Ausland unveraendert, aktiencheck.de und finanzen.net,
-    beide Dezember 2026, Abruf 2026-12-26), die Reihe ist also nicht monoton; und VDMA-Zahlen sind oeffentlich und monatlich, der Informationsvorsprung liegt allenfalls in der Verknuepfung mit dem Auftragsbestand der Einzelwerte. Sektor Industrials, kein Klumpen mit dem Kern und keiner mit TDIP. Ueberschneidung mit MASCH (gleicher Sektor, G1A.DE und ITRK.L): zwei Karten gleichzeitig gehen hier nicht.'
+  note: 'Erste Crowdedness-Messung liegt vor: gate_pp -6,11 PP, Zone frisch, n=3, gedrueckt von DUE.DE -17,44 relativ. Punkt 1 traegt, Punkt 7 ist die Schwaeche: KRN.DE (Abfuellanlagen), DUE.DE (Lackieranlagen) und G1A.DE (Nahrungsmitteltechnik) bilden den VDMA-Aggregatauftragseingang nur lose ab, ein UCITS-ETF auf deutschen Maschinenbau ist nicht bekannt.'
   historie:
   - date: '2026-12-26'
     verdikt: beobachten
     crowdedness_pp: null
     source: thesen-lauf
+  - date: '2027-01-02'
+    verdikt: beobachten
+    crowdedness_pp: -6.11
+    source: thesen-lauf
+  crowdedness_pp: -6.11
 - id: AIRDL
   titel: 'Airbus-Auslieferungen: 161 Flugzeuge noetig im Dezember fuer das Ziel 870, Verschiebung statt Ausfall'
   verdikt: beobachten
@@ -1652,11 +1829,58 @@ thesen:
   - AIR.PA
   - SAF.PA
   - MTX.DE
-  note: 'User-Idee NEIN, Kandidat aus Abschnitt C des Thesen-Laufs 2026-12-26. Quellengruppe: Lieferketten- und Kapazitaetsdaten, also Nicht-Kursdaten. MECHANIK: Airbus muesste im Dezember 2026 rund 161 Flugzeuge ausliefern, um das Jahresziel von 870 zu erreichen - ein Rekordmonat (aeromorning.com, aviationa2z.com und air-journal.fr, alle Dezember 2026, Abruf 2026-12-26). ABWEICHUNG VOM KONSENS, UND SIE IST SCHWACH, DAS GEHOERT HINGESCHRIEBEN: die Long-Lesart ist, dass eine Fehlmenge eine Verschiebung ins erste Quartal 2027 ist und keine Stornierung - der Auftragsbestand bleibt, die Rate der Zulieferer bleibt, und ein Kursrueckschlag auf eine verfehlte Jahreszahl trifft eine Mechanik, die unveraendert ist. Das ist eine Erwartung an eine Kursreaktion, keine mechanische Kette, und damit genau der Fehlertyp, an dem SDLUK haengt. Zweiter Haken: der Termin der Jahresmeldung ist NICHT belegt - Airbus veroeffentlicht die Auslieferungszahlen des Vorjahres erfahrungsgemaess in den ersten Januartagen
-    (Annahme aus dem Muster der Vorjahre, keine Quelle); ohne belegten Termin ist Punkt 2 nicht erfuellt. Ethik-Pruefung: Airbus, Safran und MTU haben Ruestungsanteile deutlich unter 30 % und kein Angriffswaffen-Kerngeschaeft, der Ausschluss greift nicht - der genaue Umsatzanteil ist in diesem Lauf nicht gegen die Geschaeftsberichte geprueft. Sektor Industrials, kein Klumpen mit dem Kern und keiner mit TDIP, aber Sektorgleichheit mit VDMAP und MASCH.'
+  note: 'Erste Crowdedness-Messung liegt vor: gate_pp +1,84 PP, Zone frisch, n=3. Die Jahresmeldung von Airbus zu den Auslieferungen 2026 steht in den naechsten Tagen an und entscheidet die These; zusaetzlich ist vor einer Karte der Ruestungsumsatzanteil von AIR.PA, SAF.PA und MTX.DE gegen die 30-%-Grenze zu pruefen, das ist bisher nicht geschehen.'
   historie:
   - date: '2026-12-26'
     verdikt: beobachten
     crowdedness_pp: null
     source: thesen-lauf
-updated: '2026-12-26T14:29:20+00:00'
+  - date: '2027-01-02'
+    verdikt: beobachten
+    crowdedness_pp: 1.84
+    source: thesen-lauf
+  crowdedness_pp: 1.84
+- id: WIND27
+  titel: Wind an Land Gebotstermin 2027-02-01 - 3,5 GW unter ausstehender Beihilfegenehmigung
+  verdikt: beobachten
+  re_check: '2027-02-06'
+  falsifikat: Die Beihilfegenehmigung der EU-Kommission fuer die Ausschreibungs- und Foerderbedingungen liegt am 2027-02-01 nicht vor, sodass die Bundesnetzagentur den Termin streicht und die Jahresmenge nach § 103 EEG gleichmaessig auf die Gebotstermine 2027-05-01 und 2027-11-01 verteilt, ODER das Ausschreibungs-volumen von 3.514.280 kW wird vor dem Gebotstermin deutlich gesenkt, ODER die Runde ist so stark ueberzeichnet, dass die Zuschlagswerte deutlich unter den Hoechstwert von 7,10 ct/kWh fallen und die Marge der Anlagenbauer statt der Menge folgt -> verworfen. Feststellbar aus den Ausschreibungsseiten der Bundesnetzagentur und aus EUR-Lex bzw. dem Beihilfenregister der Kommission.
+  ausdruecke:
+  - NDX1.DE
+  - VWS.CO
+  note: 'User-Idee NEIN, Kandidat aus Abschnitt C des Thesen-Laufs 2027-01-02. Quellengruppe: Auktions- und Vergabekalender, also Nicht-Kursdaten. MECHANIK: Die Bundesnetzagentur haelt am Gebotstermin 2027-02-01 fuer Windenergie an Land fest und schreibt 3.514.280 kW bei einem Hoechstwert von 7,10 ct/kWh aus; die Beihilfe-genehmigung der Kommission zur EEG-Novelle (verkuendet 2026-12-23, ueberwiegend in Kraft ab 2027-01-01, Bundestags-Drucksache 21/9691 vom 2026-12-09) steht noch aus, und § 104 Abs. 1 EEG stellt neue Foerderansprueche unter diesen Vorbehalt (netz-trends.de 2026-12-31 und bundesnetzagentur.de, Abruf 2027-01-02). ABWEICHUNG VOM KONSENS: der Markt liest die ausstehende Genehmigung als Risiko, der Verteilungsmechanismus des § 103 EEG bedeutet aber, dass die Menge nicht entfaellt, sondern nur auf Mai und November rutscht - eine Verschiebung, keine Streichung. NOCH OFFEN und vor einer Karte zu klaeren: welcher Anteil der 3,5 GW auf Nordex entfaellt, ist nicht gerechnet, und ein
+    Preis-Falsifikat fehlt.'
+  historie:
+  - date: '2027-01-02'
+    verdikt: beobachten
+    crowdedness_pp: null
+    source: thesen-lauf
+- id: ECMA27
+  titel: Export Controls Modernization Act 2026 - Pflicht-Chipsicherheitsmechanismen und Remote-Access-Lizenz
+  verdikt: beobachten
+  re_check: '2027-02-20'
+  falsifikat: Der Export Controls Modernization Act of 2026 (S. 6088) tritt nicht in Kraft oder seine Pflicht zu Chipsicherheitsmechanismen auf exportierten Rechenzentrums-Chips binnen eines Jahres wird gestrichen bzw. auf Selbstauskunft reduziert, ODER die BIS-Lizenzpflicht fuer Remote-Access-Bestandsbetreiber zum 2027-02-17 wird verschoben oder ausgesetzt, ODER RMBS und IFX.DE nennen in den Berichten zum Geschaeftsjahr 2026 keinen zusaetzlichen Auftragseingang aus Hardware-Sicherheits-IP bzw. Secure Elements -> verworfen. Feststellbar aus congress.gov, dem Federal Register und den Geschaeftsberichten.
+  ausdruecke:
+  - RMBS
+  - IFX.DE
+  note: 'User-Idee NEIN, Kandidat aus Abschnitt C des Thesen-Laufs 2027-01-02. Quellengruppe: Regulierungs- und Fristenkalender, also Nicht-Kursdaten. MECHANIK: Senat (2026-12-20, einstimmig) und Repraesentantenhaus (2026-12-21, 331:0) haben S. 6088 beschlossen; der Praesident hat am 2026-12-27 erklaert, weder zu unterzeichnen noch das Veto einzulegen, das Gesetz tritt damit zum 2027-01-01 ohne Unterschrift in Kraft. Es verlangt binnen eines Jahres Sicherheitsmechanismen auf exportierten Rechenzentrums-Chips und -Servern (Attestierung, Ping-basierte Standortpruefung, ausdruecklich keine Kill-Switches) und schreibt Lizenzen fuer Remote-Access oberhalb einer Schwelle vor, nach der BIS-Regel vom November 2026 fuer Bestandsbetreiber bis 2027-02-17 (chipsact.com, Stand 2026-12-28, Abruf 2027-01-02 - Sekundaerquelle, Gesetzestext nicht geprueft). ABWEICHUNG VOM KONSENS, UND SIE IST DUENN: der Markt liest das Gesetz als Exportbremse fuer NVDA und AMD; die Long-Lesart setzt darauf, dass eine gesetzliche
+    Attestierungspflicht Nachfrage nach Hardware-Sicherheits-IP erzeugt. Der Umsatzhebel bei RMBS und IFX.DE ist nicht gerechnet, und Punkt 6 wuerde an TDIP und SKYY fallen.'
+  historie:
+  - date: '2027-01-02'
+    verdikt: beobachten
+    crowdedness_pp: null
+    source: thesen-lauf
+- id: INSM27
+  titel: FDA-PDUFA 2027-01-28 ARIKAYCE-sNDA (Insmed) - Wegfall der Beschraenkung auf refraktaere Patienten
+  verdikt: beobachten
+  re_check: '2027-02-06'
+  falsifikat: Die FDA verschiebt das PDUFA-Zieldatum 2027-01-28 oder erteilt ein Complete Response Letter, ODER die Zulassung kommt mit einer Label-Einschraenkung, die die Beschraenkung auf refraktaere MAC-Patienten im Kern beibehaelt, ODER Insmed nennt im Q4-2026-Bericht keine Ausweitung der erstattungsfaehigen Verordnungsbasis -> verworfen. Feststellbar aus der FDA-Datenbank, den Insmed-Pressemitteilungen und dem Label.
+  ausdruecke:
+  - INSM
+  note: 'User-Idee NEIN, Kandidat aus Abschnitt C des Thesen-Laufs 2027-01-02. Quellengruppe: Regulierungs- und Fristenkalender, also Nicht-Kursdaten. MECHANIK: Das PDUFA-Zieldatum fuer die sNDA zu ARIKAYCE bei MAC-Lungenerkrankung liegt auf dem 2027-01-28, Priority Review wurde am 2026-09-21 gewaehrt (Radar-Zeile Z86). Anders als bei einer Erstzulassung geht es nicht um Marktzutritt, sondern um den Wegfall der Beschraenkung auf refraktaere Patienten bei einem bereits vermarkteten Produkt - das verbreitert die Verordnungsbasis, ohne dass Vertrieb oder Produktion neu aufgebaut werden muessen. ABWEICHUNG VOM KONSENS: binaere FDA-Termine werden als Lotterie gehandelt, hier ist der Abwaertsfall aber durch den bestehenden Umsatz gedeckelt. EINSCHRAENKUNG: Punkt 6 wuerde an XLV im Kern fallen, und ein Vehikel ausser der Direktaktie gibt es nicht.'
+  historie:
+  - date: '2027-01-02'
+    verdikt: beobachten
+    crowdedness_pp: null
+    source: thesen-lauf
+updated: '2027-01-02T14:52:43+00:00'
